@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-28T01:05:28.578749-05:00",
+ "last_run": "2026-11-28T13:58:58.215293-05:00",
  "accounts": {
   "instagram:uo.ebc": {
    "ok": true,
@@ -40,7 +40,7 @@
   "instagram:ieeeuottawa": {
    "ok": true,
    "posts": 15,
-   "new": 8,
+   "new": 7,
    "updates": 0
   },
   "instagram:uottawa_essaeg": {
@@ -70,7 +70,7 @@
   "instagram:food_bank_aliment": {
    "ok": true,
    "posts": 10,
-   "new": 6,
+   "new": 5,
    "updates": 0
   },
   "instagram:uo.bsa": {
@@ -95,6 +95,60 @@
    "ok": true,
    "posts": 15,
    "new": 8,
+   "updates": 0
+  },
+  "instagram:uottawaesports": {
+   "ok": true,
+   "posts": 14,
+   "new": 13,
+   "updates": 0
+  },
+  "instagram:lecteur_avidesuo": {
+   "ok": true,
+   "posts": 13,
+   "new": 11,
+   "updates": 0
+  },
+  "instagram:bioethics.uo": {
+   "ok": true,
+   "posts": 15,
+   "new": 11,
+   "updates": 0
+  },
+  "instagram:wiis.uo": {
+   "ok": true,
+   "posts": 15,
+   "new": 10,
+   "updates": 4
+  },
+  "instagram:uocupibond": {
+   "ok": true,
+   "posts": 4,
+   "new": 1,
+   "updates": 0
+  },
+  "instagram:uofreegratuit": {
+   "ok": true,
+   "posts": 10,
+   "new": 6,
+   "updates": 0
+  },
+  "instagram:uottawasustain": {
+   "ok": true,
+   "posts": 12,
+   "new": 6,
+   "updates": 0
+  },
+  "instagram:uottawacampus": {
+   "ok": true,
+   "posts": 14,
+   "new": 2,
+   "updates": 0
+  },
+  "instagram:geegeesrec": {
+   "ok": true,
+   "posts": 12,
+   "new": 4,
    "updates": 0
   }
  }

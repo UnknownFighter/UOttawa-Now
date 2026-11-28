@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T01:05:28.578749-05:00",
+ "generated_at": "2026-11-28T13:58:58.215293-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -45,6 +45,104 @@
  ],
  "events": [
   {
+   "id": "instagram:DdZ1LXpKtAJ",
+   "platform": "instagram",
+   "post_id": "DdZ1LXpKtAJ",
+   "post_url": "https://www.instagram.com/p/DdZ1LXpKtAJ/",
+   "posted_at": "2026-09-17T21:37:47+00:00",
+   "club": {
+    "handle": "bioethics.uo",
+    "name": {
+     "en": "uOttawa Bioethics Society",
+     "fr": "Société de bioéthique de l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "tags": [
+    "academic"
+   ],
+   "title": {
+    "en": "Your favorite series is back!",
+    "fr": "Your favorite series is back!"
+   },
+   "description": {
+    "en": "Your favorite series is back! ✨🧬\n\nUOBA’s Think About It Thursday series breaks down a new bioethical topic, case study, or paper each week, giving you something new to think about and discuss! 💭\n\nThis week, we’re diving into genome editing and the ethical questions that come with it. From treating genetic diseases to altering human traits, genome editing opens the door to an important question: how far should we go when it comes to editing our DNA? 🤔🧬\n\nInterested in gene editing and its implications? Join us for our gene editing-themed event on Monday, October 5th! Stay tuned for more details coming in the next few days. 👀✨",
+    "fr": "Your favorite series is back! ✨🧬\n\nUOBA’s Think About It Thursday series breaks down a new bioethical topic, case study, or paper each week, giving you something new to think about and discuss! 💭\n\nThis week, we’re diving into genome editing and the ethical questions that come with it. From treating genetic diseases to altering human traits, genome editing opens the door to an important question: how far should we go when it comes to editing our DNA? 🤔🧬\n\nInterested in gene editing and its implications? Join us for our gene editing-themed event on Monday, October 5th! Stay tuned for more details coming in the next few days. 👀✨"
+   },
+   "start": "2026-10-05T00:00:00-04:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": {
+    "freq": "weekly",
+    "until": "2027-04-30",
+    "until_assumed": true,
+    "occurrences": [
+     "2026-10-05T00:00:00-04:00",
+     "2026-10-12T00:00:00-04:00",
+     "2026-10-19T00:00:00-04:00",
+     "2026-10-26T00:00:00-04:00",
+     "2026-11-02T00:00:00-05:00",
+     "2026-11-09T00:00:00-05:00",
+     "2026-11-16T00:00:00-05:00",
+     "2026-11-23T00:00:00-05:00",
+     "2026-11-30T00:00:00-05:00",
+     "2026-12-07T00:00:00-05:00",
+     "2026-12-14T00:00:00-05:00",
+     "2026-12-21T00:00:00-05:00",
+     "2026-12-28T00:00:00-05:00",
+     "2027-01-04T00:00:00-05:00",
+     "2027-01-11T00:00:00-05:00",
+     "2027-01-18T00:00:00-05:00",
+     "2027-01-25T00:00:00-05:00",
+     "2027-02-01T00:00:00-05:00",
+     "2027-02-08T00:00:00-05:00",
+     "2027-02-15T00:00:00-05:00",
+     "2027-02-22T00:00:00-05:00",
+     "2027-03-01T00:00:00-05:00",
+     "2027-03-08T00:00:00-05:00",
+     "2027-03-15T00:00:00-04:00",
+     "2027-03-22T00:00:00-04:00",
+     "2027-03-29T00:00:00-04:00",
+     "2027-04-05T00:00:00-04:00",
+     "2027-04-12T00:00:00-04:00",
+     "2027-04-19T00:00:00-04:00",
+     "2027-04-26T00:00:00-04:00"
+    ]
+   },
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/cb2e3e4da5c7.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DdZ1LXpKtAJ",
+     "url": "https://www.instagram.com/p/DdZ1LXpKtAJ/",
+     "posted_at": "2026-09-17T21:37:47+00:00",
+     "is_reel": true,
+     "image": "data/posters/cb2e3e4da5c7.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:DfzzDgBlryp",
    "platform": "instagram",
    "post_id": "DfzzDgBlryp",
@@ -53,12 +151,12 @@
    "club": {
     "handle": "uo.bsa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Balkan Students’ Association",
+     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "UOBSA",
+     "fr": "UOBSA"
     },
     "avatar": null
    },
@@ -119,12 +217,12 @@
    "club": {
     "handle": "ieeeuottawa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE",
+     "fr": "IEEE"
     },
     "avatar": null
    },
@@ -177,6 +275,195 @@
    ]
   },
   {
+   "id": "instagram:Df5EKrCoZWs",
+   "platform": "instagram",
+   "post_id": "Df5EKrCoZWs",
+   "post_url": "https://www.instagram.com/p/Df5EKrCoZWs/",
+   "posted_at": "2026-11-18T17:41:02+00:00",
+   "club": {
+    "handle": "uottawaesports",
+    "name": {
+     "en": "uOttawa Esports",
+     "fr": "Esports uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "gaming",
+   "tags": [
+    "gaming"
+   ],
+   "title": {
+    "en": "Gaming fans unite!",
+    "fr": "Gaming fans unite!"
+   },
+   "description": {
+    "en": "Gaming fans unite! \nWhether you are a casual TFT enjoyer, to a Counter strike sweat, join us with Carleton esports in an exciting series of games across multiple platforms to truely see which school has the best gamers.\nGames will be happening Saturday through Sunday, 21st to 22nd, all (but smash) being streamed on the uOttawa esports twitch channel! Cheer on your school in this exciting tourney!\nTwitch.tv/uottawaesports\nTwitch.tv/uottawaesports",
+    "fr": "Gaming fans unite! \nTwitch.tv/uottawaesports\nFans de jeux vidéo, unissez!\nQue vous soyez un joueur occasionnel de TFT ou un passionné de Counter-Strike, rejoignez-nous avec Carleton Esports pour une série de matchs passionnants sur plusieurs plateformes afin de déterminer quelle université compte les meilleurs joueurs.\nLes matchs se dérouleront du samedi 21 au dimanche 22, et tous (à l’exception de Smash) seront diffusés en direct sur la chaîne Twitch d’uOttawa esports! Venez encourager votre école dans ce tournoi passionnant!\nTwitch.tv/uottawaesports"
+   },
+   "start": "2026-11-21T14:00:00-05:00",
+   "end": "2026-11-22T23:59:00-05:00",
+   "end_date": "2026-11-22",
+   "date_only": false,
+   "duration_min": 2039,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/200f82cfdf5e.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Df5EKrCoZWs",
+     "url": "https://www.instagram.com/p/Df5EKrCoZWs/",
+     "posted_at": "2026-11-18T17:41:02+00:00",
+     "is_reel": false,
+     "image": "data/posters/200f82cfdf5e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DfkOjfWlxlS",
+   "platform": "instagram",
+   "post_id": "DfkOjfWlxlS",
+   "post_url": "https://www.instagram.com/p/DfkOjfWlxlS/",
+   "posted_at": "2026-11-10T15:27:50+00:00",
+   "club": {
+    "handle": "uottawacampus",
+    "name": {
+     "en": "uOttawa Campus Life",
+     "fr": "Vie sur le campus uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "campus",
+   "tags": [
+    "campus"
+   ],
+   "title": {
+    "en": "Develop lifesaving skills with certification courses at uOttawa.",
+    "fr": "Développez vos habiletés pour sauver des vies avec une formation de certification."
+   },
+   "description": {
+    "en": "Develop lifesaving skills with certification courses at uOttawa. @GeeGeesRec offers certifications in first aid and lifeguard training. Check out our upcoming sessions and register today.",
+    "fr": "Développez vos habiletés pour sauver des vies avec une formation de certification. L'équipe des activités récréatives @GeeGeesRec offre des cours de secourisme et de sauvetage aquatique. Consultez le calendrier et inscrivez-vous dès aujourd'hui."
+   },
+   "start": "2026-11-21T21:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/8fb45a9a80fb.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DfkOjfWlxlS",
+     "url": "https://www.instagram.com/p/DfkOjfWlxlS/",
+     "posted_at": "2026-11-10T15:27:50+00:00",
+     "is_reel": false,
+     "image": "data/posters/8fb45a9a80fb.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgFjbDBl9iO",
+   "platform": "instagram",
+   "post_id": "DgFjbDBl9iO",
+   "post_url": "https://www.instagram.com/p/DgFjbDBl9iO/",
+   "posted_at": "2026-11-23T14:05:13+00:00",
+   "club": {
+    "handle": "uottawacampus",
+    "name": {
+     "en": "uOttawa Campus Life",
+     "fr": "Vie sur le campus uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "campus",
+   "tags": [
+    "campus"
+   ],
+   "title": {
+    "en": "It’s time to share your thoughts!",
+    "fr": "C’est le moment de partager votre avis!"
+   },
+   "description": {
+    "en": "It’s time to share your thoughts! 📣 Course evaluations are open from November 23 to December 4. Access the platform through the link in our bio, Brightspace, or uoZone.\n✏️ Your feedback helps improve the courses offered at uOttawa.",
+    "fr": "C’est le moment de partager votre avis! 📣 La période d’évaluation des cours est ouverte du 23 novembre au 4 décembre. Accédez à la plateforme via le lien dans notre bio, Brightspace ou uoZone.\n✏️ Vos commentaires contribuent directement à l’amélioration des cours offerts à uOttawa."
+   },
+   "start": "2026-11-23T00:00:00-05:00",
+   "end": "2026-12-04T23:59:00-05:00",
+   "end_date": "2026-12-04",
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/d36eefd542d0.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgFjbDBl9iO",
+     "url": "https://www.instagram.com/p/DgFjbDBl9iO/",
+     "posted_at": "2026-11-23T14:05:13+00:00",
+     "is_reel": false,
+     "image": "data/posters/d36eefd542d0.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:DflNYH3IAeZ",
    "platform": "instagram",
    "post_id": "DflNYH3IAeZ",
@@ -185,12 +472,12 @@
    "club": {
     "handle": "nsbeuottawa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa chapter of the National Society of Black Engineers",
+     "fr": "Société nationale des ingénieurs noirs chapitre de l'uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "NSBE",
+     "fr": "SNIN"
     },
     "avatar": null
    },
@@ -234,13 +521,6 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DflNYH3IAeZ",
-     "url": "https://www.instagram.com/p/DflNYH3IAeZ/",
-     "posted_at": "2026-11-11T00:36:42+00:00",
-     "is_reel": false,
-     "image": "data/posters/79d3e2ead0cc.jpg"
-    },
-    {
      "id": "instagram:DfpsvA7Ae45",
      "url": "https://www.instagram.com/p/DfpsvA7Ae45/",
      "posted_at": "2026-11-12T18:31:03+00:00",
@@ -253,6 +533,13 @@
      "posted_at": "2026-11-20T14:41:17+00:00",
      "is_reel": false,
      "image": null
+    },
+    {
+     "id": "instagram:DflNYH3IAeZ",
+     "url": "https://www.instagram.com/p/DflNYH3IAeZ/",
+     "posted_at": "2026-11-11T00:36:42+00:00",
+     "is_reel": false,
+     "image": "data/posters/79d3e2ead0cc.jpg"
     }
    ]
   },
@@ -265,12 +552,12 @@
    "club": {
     "handle": "uo.ebc",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "Engineering Business Club",
+     "fr": "Club de génie et commerce"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "UOEBC",
+     "fr": "CGCUO"
     },
     "avatar": null
    },
@@ -330,12 +617,12 @@
    "club": {
     "handle": "ieeeuottawa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE",
+     "fr": "IEEE"
     },
     "avatar": null
    },
@@ -384,6 +671,69 @@
      "posted_at": "2026-11-23T15:04:53+00:00",
      "is_reel": false,
      "image": "data/posters/91da26def37a.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Df18bA5oBqN",
+   "platform": "instagram",
+   "post_id": "Df18bA5oBqN",
+   "post_url": "https://www.instagram.com/p/Df18bA5oBqN/",
+   "posted_at": "2026-11-17T12:35:02+00:00",
+   "club": {
+    "handle": "wiis.uo",
+    "name": {
+     "en": "Women in International Security uOttawa",
+     "fr": "Femmes en sécurité internationale uOttawa"
+    },
+    "acronym": {
+     "en": "WIIS",
+     "fr": "WIIS"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "tags": [
+    "academic"
+   ],
+   "title": {
+    "en": "Think you know Feminist Foreign Policy?",
+    "fr": "Vous pensez en savoir sur la politique étrangère féministe?"
+   },
+   "description": {
+    "en": "🧠Think you know Feminist Foreign Policy? Join us for our final event of the semester as we put your knowledge to the test with a Trivia Night focused on Feminist Foreign Policy!\nBring your friends, enjoy some food and compete for prizes!!! \n🔗 RSVP through the link in our bio",
+    "fr": "🧠 Vous pensez en savoir sur la politique étrangère féministe? Joignez-vous à nous pour notre dernier événement du semestre pour mettre vos connaissances à l’épreuve lors d’une soirée quiz portant sur la politique étrangère féministe! \nInvitez vos amis et venez tenter votre chance pour remporter des prix!!! \n🔗 Confirmez votre présence en remplissant le formulaire dans notre bio"
+   },
+   "start": "2026-11-23T18:30:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/ae8e7199a79d.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Df18bA5oBqN",
+     "url": "https://www.instagram.com/p/Df18bA5oBqN/",
+     "posted_at": "2026-11-17T12:35:02+00:00",
+     "is_reel": false,
+     "image": "data/posters/ae8e7199a79d.jpg"
     }
    ]
   },
@@ -519,20 +869,20 @@
    ]
   },
   {
-   "id": "instagram:DgDP8zcSQci",
+   "id": "instagram:Df5zQpSGMQk",
    "platform": "instagram",
-   "post_id": "DgDP8zcSQci",
-   "post_url": "https://www.instagram.com/p/DgDP8zcSQci/",
-   "posted_at": "2026-11-22T16:37:22+00:00",
+   "post_id": "Df5zQpSGMQk",
+   "post_url": "https://www.instagram.com/p/Df5zQpSGMQk/",
+   "posted_at": "2026-11-19T00:32:32+00:00",
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "uOMSA",
+     "fr": "AÉMuO"
     },
     "avatar": null
    },
@@ -541,12 +891,12 @@
     "religion"
    ],
    "title": {
-    "en": "As-salamu alaykum!",
-    "fr": "Petit rappel pour notre atelier DÉVELOPPER L’AUTODISCIPLINE!"
+    "en": "As-salamu alaykum,",
+    "fr": "BUILDING SELF-DISCIPLINE"
    },
    "description": {
-    "en": "As-salamu alaykum! 🌷\n📣 A friendly reminder about our BUILDING SELF-DISCIPLINE workshop!\nJoin us for an interactive session with activities, practical resources, and reflection on building intentional habits for growth in our deen, studies, and personal lives. 🤍\nSee you there, InshaAllah!\nAs-salamu alaykum! 🌷",
-    "fr": "📣 Petit rappel pour notre atelier DÉVELOPPER L’AUTODISCIPLINE!\nJoignez-vous à nous pour des activités interactives, des ressources pratiques et un moment de réflexion afin de développer de bonnes habitudes dans notre deen, nos études et notre vie personnelle. 🤍\nAu plaisir de vous y voir, inshaAllah!"
+    "en": "As-salamu alaykum, \n🌷 BUILDING SELF-DISCIPLINE\nSmall steps, intentional habits, meaningful growth. 🤍\nJoin us for an interactive workshop featuring activities, practical resources, and personal reflection as we explore how to build habits that align with the person we aspire to become — in our deen, studies, personal lives, and beyond.\nSee you there, InshaAllah!\nAs-Salamu alaykum,",
+    "fr": "🌷 BUILDING SELF-DISCIPLINE\nSmall steps, intentional habits, meaningful growth. 🤍\n🌷 DÉVELOPPER L’AUTODISCIPLINE\nDe petits pas, des habitudes intentionnelles, une croissance significative. 🤍\nJoignez-vous à nous pour un atelier interactif comprenant des activités, des ressources pratiques et des moments de réflexion afin d’explorer comment développer des habitudes qui nous rapprochent de la personne que nous aspirons à devenir — dans notre deen, nos études, notre vie personnelle et bien plus encore.\nAu plaisir de vous y voir, InshaAllah !"
    },
    "start": "2026-11-24T18:00:00-05:00",
    "end": "2026-11-24T20:00:00-05:00",
@@ -572,15 +922,15 @@
    "dependency": null,
    "updates": [],
    "status": "active",
-   "image": "data/posters/ffa69f478e01.jpg",
-   "is_reel": true,
+   "image": "data/posters/7762ef6f07c2.jpg",
+   "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgDP8zcSQci",
-     "url": "https://www.instagram.com/p/DgDP8zcSQci/",
-     "posted_at": "2026-11-22T16:37:22+00:00",
-     "is_reel": true,
-     "image": "data/posters/ffa69f478e01.jpg"
+     "id": "instagram:Df5zQpSGMQk",
+     "url": "https://www.instagram.com/p/Df5zQpSGMQk/",
+     "posted_at": "2026-11-19T00:32:32+00:00",
+     "is_reel": false,
+     "image": "data/posters/7762ef6f07c2.jpg"
     },
     {
      "id": "instagram:DgF0pkyOjg7",
@@ -588,6 +938,145 @@
      "posted_at": "2026-11-23T16:41:57+00:00",
      "is_reel": true,
      "image": null
+    },
+    {
+     "id": "instagram:DgDP8zcSQci",
+     "url": "https://www.instagram.com/p/DgDP8zcSQci/",
+     "posted_at": "2026-11-22T16:37:22+00:00",
+     "is_reel": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgLFwKaluRh",
+   "platform": "instagram",
+   "post_id": "DgLFwKaluRh",
+   "post_url": "https://www.instagram.com/p/DgLFwKaluRh/",
+   "posted_at": "2026-11-25T17:41:13+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sports",
+   "tags": [
+    "sports"
+   ],
+   "title": {
+    "en": "Dow’s Lake Ducks",
+    "fr": "HOCKEY DU MERCREDI : SOYEZ SUR VOTRE !"
+   },
+   "description": {
+    "en": "- Dow’s Lake Ducks\n- Double-Double\n- King Edward Traffic\n- Snowplows\n🏒 WEDNESDAY HOCKEY: DRESS TO IMPRESS!\nLast week, the teams brought their best fits! Here are our FINAL FOUR:\nBEST DRESSED FINALISTS:\n- Dow’s Lake Ducks\n- Double-Double\n-King Edward Traffic\n- Snowplows\nNow it’s YOUR turn to vote for the best dressed team! 🗳️\nThe winning team takes home a gift card to The Nox or FNS!\n🤠 THIS WEEK’S THEME: COUNTRY!\nBring your best boots, hats, and country fits. Another prize is up for grabs!",
+    "fr": "🏒 HOCKEY DU MERCREDI : SOYEZ SUR VOTRE !\nLa semaine dernière, les équipes ont sorti leurs plus beaux looks ! Voici nos QUATRE FINALISTES :\nLES FINALISTES :\n- Dow’s Lake Ducks\n- Double-Double\n- King Edward Traffic\n- Snowplows\nC’est à VOUS de voter pour l’équipe la mieux habillée ! 🗳️\nL’équipe gagnante remportera une carte-cadeau chez The Nox ou FNS !\n🤠 THÈME DE CETTE SEMAINE : COUNTRY !\nSortez vos bottes, vos chapeaux et vos meilleurs looks western. Un autre prix est à gagner !\nBEST DRESSED FINALISTS:\n- Dow’s Lake Ducks\n- Double-Double\n-King Edward Traffic\n- Snowplows"
+   },
+   "start": "2026-11-25T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": {
+    "text": "Online",
+    "online": true
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/c117ee583e94.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgLFwKaluRh",
+     "url": "https://www.instagram.com/p/DgLFwKaluRh/",
+     "posted_at": "2026-11-25T17:41:13+00:00",
+     "is_reel": false,
+     "image": "data/posters/c117ee583e94.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgHN7C3RTow",
+   "platform": "instagram",
+   "post_id": "DgHN7C3RTow",
+   "post_url": "https://www.instagram.com/p/DgHN7C3RTow/",
+   "posted_at": "2026-11-24T05:35:41+00:00",
+   "club": {
+    "handle": "uocupibond",
+    "name": {
+     "en": "Cupibond uOttawa",
+     "fr": "Cupibond uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "social",
+   "tags": [
+    "social"
+   ],
+   "title": {
+    "en": "uOttawa’s First Dating Club!",
+    "fr": "uOttawa’s First Dating Club!"
+   },
+   "description": {
+    "en": "uOttawa’s First Dating Club!\n\nLooking to make genuine connections or maybe meet\nsomeone special? Join us for our first event in a fun,\nrelaxed atmosphere!\n\nao\" a wae aS\nWednesday, November 25\n\n© 12:00 PM — 4:00 PM\n© CRX 524\n\n12-1 PM: Dating quiz on Wooclap\n\nag 1-4 PM: Board games, socializing & free snacks\n) Chips, chocolates & pastries included!\n\nSA af, 7 D <a j\nIR ( ONS Se VY Fs a 7 ae x Ç ce UP\nWE DEIN HS TS a ON g\n\nete.\noS",
+    "fr": "uOttawa’s First Dating Club!\n\nLooking to make genuine connections or maybe meet\nsomeone special? Join us for our first event in a fun,\nrelaxed atmosphere!\n\nao\" a wae aS\nWednesday, November 25\n\n© 12:00 PM — 4:00 PM\n© CRX 524\n\n12-1 PM: Dating quiz on Wooclap\n\nag 1-4 PM: Board games, socializing & free snacks\n) Chips, chocolates & pastries included!\n\nSA af, 7 D <a j\nIR ( ONS Se VY Fs a 7 ae x Ç ce UP\nWE DEIN HS TS a ON g\n\nete.\noS"
+   },
+   "start": "2026-11-25T12:00:00-05:00",
+   "end": "2026-11-25T16:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 240,
+   "location": {
+    "text": "CRX 524",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/644162059e68.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgHN7C3RTow",
+     "url": "https://www.instagram.com/p/DgHN7C3RTow/",
+     "posted_at": "2026-11-24T05:35:41+00:00",
+     "is_reel": false,
+     "image": "data/posters/644162059e68.jpg"
     }
    ]
   },
@@ -600,12 +1089,12 @@
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "uOMSA",
+     "fr": "AÉMuO"
     },
     "avatar": null
    },
@@ -643,24 +1132,32 @@
    "translated_from": null,
    "recurrence": null,
    "dependency": null,
-   "updates": [],
+   "updates": [
+    {
+     "kind": "rescheduled",
+     "at": "2026-11-20T15:53:43+00:00",
+     "url": "https://www.instagram.com/p/Df-BeZOmyog/",
+     "old": "2026-11-25T15:00:00-05:00",
+     "new": "2026-11-12T15:00:00-05:00"
+    }
+   ],
    "status": "active",
    "image": "data/posters/e7c67a62a86c.jpg",
    "is_reel": false,
    "posts": [
-    {
-     "id": "instagram:Df-fOLMmMEn",
-     "url": "https://www.instagram.com/p/Df-fOLMmMEn/",
-     "posted_at": "2026-11-20T20:13:39+00:00",
-     "is_reel": false,
-     "image": "data/posters/e7c67a62a86c.jpg"
-    },
     {
      "id": "instagram:DgDtTjpuKgE",
      "url": "https://www.instagram.com/p/DgDtTjpuKgE/",
      "posted_at": "2026-11-22T20:57:09+00:00",
      "is_reel": true,
      "image": null
+    },
+    {
+     "id": "instagram:Df-fOLMmMEn",
+     "url": "https://www.instagram.com/p/Df-fOLMmMEn/",
+     "posted_at": "2026-11-20T20:13:39+00:00",
+     "is_reel": false,
+     "image": "data/posters/e7c67a62a86c.jpg"
     }
    ]
   },
@@ -673,12 +1170,12 @@
    "club": {
     "handle": "aeeippssa.uo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
+     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IPPSSA",
+     "fr": "AÉÉIP"
     },
     "avatar": null
    },
@@ -736,12 +1233,12 @@
    "club": {
     "handle": "ieeeuottawa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE",
+     "fr": "IEEE"
     },
     "avatar": null
    },
@@ -794,6 +1291,68 @@
    ]
   },
   {
+   "id": "instagram:DgN4EpCqwj-",
+   "platform": "instagram",
+   "post_id": "DgN4EpCqwj-",
+   "post_url": "https://www.instagram.com/p/DgN4EpCqwj-/",
+   "posted_at": "2026-11-26T19:40:38+00:00",
+   "club": {
+    "handle": "bioethics.uo",
+    "name": {
+     "en": "uOttawa Bioethics Society",
+     "fr": "Société de bioéthique de l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "tags": [
+    "academic"
+   ],
+   "title": {
+    "en": "Think About It Thursday",
+    "fr": "Drug Decriminalization"
+   },
+   "description": {
+    "en": "💭 Think About It Thursday | Drug Decriminalization\n\nShould drug use be treated as a criminal justice issue or a public health concern?\n\nThis week, we explore the ethical implications of drug decriminalization, the impact of stigma, and the importance of access to treatment and rehabilitation.\n\nCould shifting the focus from punishment to prevention and support lead to better health outcomes? How can we balance individual autonomy, public safety, and societal responsibility?\n\nShare your thoughts in the comments below! 👇",
+    "fr": "💭 Think About It Thursday | Drug Decriminalization\n\nShould drug use be treated as a criminal justice issue or a public health concern?\n\nThis week, we explore the ethical implications of drug decriminalization, the impact of stigma, and the importance of access to treatment and rehabilitation.\n\nCould shifting the focus from punishment to prevention and support lead to better health outcomes? How can we balance individual autonomy, public safety, and societal responsibility?\n\nShare your thoughts in the comments below! 👇"
+   },
+   "start": "2026-11-26T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/f533949225a1.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DgN4EpCqwj-",
+     "url": "https://www.instagram.com/p/DgN4EpCqwj-/",
+     "posted_at": "2026-11-26T19:40:38+00:00",
+     "is_reel": true,
+     "image": "data/posters/f533949225a1.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dfvc0d6OOug",
    "platform": "instagram",
    "post_id": "Dfvc0d6OOug",
@@ -802,12 +1361,12 @@
    "club": {
     "handle": "uottawa_essaeg",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "ESS",
+     "fr": "AÉG"
     },
     "avatar": null
    },
@@ -851,18 +1410,18 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:Dfvc0d6OOug",
-     "url": "https://www.instagram.com/p/Dfvc0d6OOug/",
-     "posted_at": "2026-11-15T00:07:43+00:00",
-     "is_reel": false,
-     "image": "data/posters/c1522a286414.jpg"
-    },
-    {
      "id": "instagram:DgJCzK3O4TJ",
      "url": "https://www.instagram.com/p/DgJCzK3O4TJ/",
      "posted_at": "2026-11-24T22:38:28+00:00",
      "is_reel": true,
      "image": null
+    },
+    {
+     "id": "instagram:Dfvc0d6OOug",
+     "url": "https://www.instagram.com/p/Dfvc0d6OOug/",
+     "posted_at": "2026-11-15T00:07:43+00:00",
+     "is_reel": false,
+     "image": "data/posters/c1522a286414.jpg"
     }
    ]
   },
@@ -875,12 +1434,12 @@
    "club": {
     "handle": "aeeippssa.uo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
+     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IPPSSA",
+     "fr": "AÉÉIP"
     },
     "avatar": null
    },
@@ -941,12 +1500,12 @@
    "club": {
     "handle": "rwsa.uottawa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "Rwandan Student Association",
+     "fr": "Association des étudiants rwandais"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "RWSA",
+     "fr": "AÉRW"
     },
     "avatar": null
    },
@@ -990,13 +1549,6 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgBhHWcOERq",
-     "url": "https://www.instagram.com/p/DgBhHWcOERq/",
-     "posted_at": "2026-11-22T00:28:41+00:00",
-     "is_reel": false,
-     "image": "data/posters/df11de0a7b23.jpg"
-    },
-    {
      "id": "instagram:DgEGM6JBqim",
      "url": "https://www.instagram.com/p/DgEGM6JBqim/",
      "posted_at": "2026-11-23T00:30:06+00:00",
@@ -1008,6 +1560,85 @@
      "url": "https://www.instagram.com/p/DgJJcmKOW00/",
      "posted_at": "2026-11-24T23:35:40+00:00",
      "is_reel": true,
+     "image": null
+    },
+    {
+     "id": "instagram:DgBhHWcOERq",
+     "url": "https://www.instagram.com/p/DgBhHWcOERq/",
+     "posted_at": "2026-11-22T00:28:41+00:00",
+     "is_reel": false,
+     "image": "data/posters/df11de0a7b23.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DfkCeb3xCit",
+   "platform": "instagram",
+   "post_id": "DfkCeb3xCit",
+   "post_url": "https://www.instagram.com/p/DfkCeb3xCit/",
+   "posted_at": "2026-11-10T13:43:05+00:00",
+   "club": {
+    "handle": "bioethics.uo",
+    "name": {
+     "en": "uOttawa Bioethics Society",
+     "fr": "Société de bioéthique de l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "tags": [
+    "academic"
+   ],
+   "title": {
+    "en": "Join us on Friday",
+    "fr": "Join us on Friday"
+   },
+   "description": {
+    "en": "Join us on Friday, November 27th for our second event of the year on organ donation! 🫁🫀\n\nBring your friends to learn more about organ donation, engage in activities, and enjoy free food and refreshments! Stay tuned for the event schedule.",
+    "fr": "Join us on Friday, November 27th for our second event of the year on organ donation! 🫁🫀\n\nBring your friends to learn more about organ donation, engage in activities, and enjoy free food and refreshments! Stay tuned for the event schedule."
+   },
+   "start": "2026-11-27T18:00:00-05:00",
+   "end": "2026-11-27T20:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 120,
+   "location": {
+    "text": "STM 101",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "donation",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/9ad009aca09b.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DfkCeb3xCit",
+     "url": "https://www.instagram.com/p/DfkCeb3xCit/",
+     "posted_at": "2026-11-10T13:43:05+00:00",
+     "is_reel": false,
+     "image": "data/posters/9ad009aca09b.jpg"
+    },
+    {
+     "id": "instagram:DgBtWK_RsTc",
+     "url": "https://www.instagram.com/p/DgBtWK_RsTc/",
+     "posted_at": "2026-11-22T02:17:04+00:00",
+     "is_reel": false,
      "image": null
     }
    ]
@@ -1070,13 +1701,6 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgAuJ_FFMqW",
-     "url": "https://www.instagram.com/p/DgAuJ_FFMqW/",
-     "posted_at": "2026-11-21T17:02:37+00:00",
-     "is_reel": false,
-     "image": "data/posters/a39a3e5b9e4b.jpg"
-    },
-    {
      "id": "instagram:DgGDtJjSt_2",
      "url": "https://www.instagram.com/p/DgGDtJjSt_2/",
      "posted_at": "2026-11-23T18:50:48+00:00",
@@ -1096,6 +1720,86 @@
      "posted_at": "2026-11-27T00:23:39+00:00",
      "is_reel": false,
      "image": null
+    },
+    {
+     "id": "instagram:DgAuJ_FFMqW",
+     "url": "https://www.instagram.com/p/DgAuJ_FFMqW/",
+     "posted_at": "2026-11-21T17:02:37+00:00",
+     "is_reel": false,
+     "image": "data/posters/a39a3e5b9e4b.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgBLTkTGgRw",
+   "platform": "instagram",
+   "post_id": "DgBLTkTGgRw",
+   "post_url": "https://www.instagram.com/p/DgBLTkTGgRw/",
+   "posted_at": "2026-11-21T21:17:20+00:00",
+   "club": {
+    "handle": "lecteur_avidesuo",
+    "name": {
+     "en": "Avid Readers Club",
+     "fr": "Club des lecteurs avides"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "culture",
+   "tags": [
+    "culture"
+   ],
+   "title": {
+    "en": "It’s time to dive into our November read: Carmilla by J. Sheridan Le Fanu!",
+    "fr": "​ Date: Friday"
+   },
+   "description": {
+    "en": "It’s time to dive into our November read: Carmilla by J. Sheridan Le Fanu! 🧛‍♀️🏰\nJoin us for a cozy evening to share your thoughts, explore the story’s themes, and enjoy some fun activities and games. \nHaven’t finished the book yet? No worries at all, everyone is welcome to come!😊\nSnacks will be provided! 🍿\n​📅 Date: Friday, Nov 27th\n​Sign up via the link in our bio! 🖊",
+    "fr": "​📅 Date: Friday, Nov 27th\nC’est le moment de plonger dans notre lecture de novembre : Carmilla de J. Sheridan Le Fanu ! 🧛‍♀️🏰\nRejoignez-nous pour une soirée conviviale afin de partager vos impressions, explorer les thèmes du récit et profiter d’activités et de jeux amusants.\nVous n’avez pas encore terminé le livre ? Aucun souci, tout le monde est le bienvenu ! 😊\nDes collations seront offertes ! 🍿\nInscrivez-vous via le lien dans notre bio ! 🖊"
+   },
+   "start": "2026-11-27T18:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Location: Tabaret Hall , Room 325",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/6c12b677bc5a.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgBLTkTGgRw",
+     "url": "https://www.instagram.com/p/DgBLTkTGgRw/",
+     "posted_at": "2026-11-21T21:17:20+00:00",
+     "is_reel": false,
+     "image": "data/posters/6c12b677bc5a.jpg"
+    },
+    {
+     "id": "instagram:DgKp1uckbFW",
+     "url": "https://www.instagram.com/p/DgKp1uckbFW/",
+     "posted_at": "2026-11-25T13:37:19+00:00",
+     "is_reel": false,
+     "image": null
     }
    ]
   },
@@ -1108,12 +1812,12 @@
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "uOMSA",
+     "fr": "AÉMuO"
     },
     "avatar": null
    },
@@ -1165,18 +1869,18 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgJVYj7mDkP",
-     "url": "https://www.instagram.com/p/DgJVYj7mDkP/",
-     "posted_at": "2026-11-25T01:19:20+00:00",
-     "is_reel": false,
-     "image": "data/posters/2278d97c6ffc.jpg"
-    },
-    {
      "id": "instagram:DgOSDYYhW-s",
      "url": "https://www.instagram.com/p/DgOSDYYhW-s/",
      "posted_at": "2026-11-26T23:29:07+00:00",
      "is_reel": true,
      "image": null
+    },
+    {
+     "id": "instagram:DgJVYj7mDkP",
+     "url": "https://www.instagram.com/p/DgJVYj7mDkP/",
+     "posted_at": "2026-11-25T01:19:20+00:00",
+     "is_reel": false,
+     "image": "data/posters/2278d97c6ffc.jpg"
     }
    ]
   },
@@ -1189,12 +1893,12 @@
    "club": {
     "handle": "ieeeuottawa",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IEEE",
+     "fr": "IEEE"
     },
     "avatar": null
    },
@@ -1255,12 +1959,12 @@
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "uOMSA",
+     "fr": "AÉMuO"
     },
     "avatar": null
    },
@@ -1349,12 +2053,12 @@
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "uOMSA",
+     "fr": "AÉMuO"
     },
     "avatar": null
    },
@@ -1415,12 +2119,12 @@
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "uOMSA",
+     "fr": "AÉMuO"
     },
     "avatar": null
    },
@@ -1481,12 +2185,12 @@
    "club": {
     "handle": "uo.ebc",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "Engineering Business Club",
+     "fr": "Club de génie et commerce"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "UOEBC",
+     "fr": "CGCUO"
     },
     "avatar": null
    },
@@ -1547,12 +2251,12 @@
    "club": {
     "handle": "aeeippssa.uo",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
+     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "IPPSSA",
+     "fr": "AÉÉIP"
     },
     "avatar": null
    },
@@ -1600,6 +2304,138 @@
    ]
   },
   {
+   "id": "instagram:DgGNBuShj7C",
+   "platform": "instagram",
+   "post_id": "DgGNBuShj7C",
+   "post_url": "https://www.instagram.com/p/DgGNBuShj7C/",
+   "posted_at": "2026-11-23T20:09:35+00:00",
+   "club": {
+    "handle": "uofreegratuit",
+    "name": {
+     "en": "uOttawa Free Store",
+     "fr": "Magasin gratuit de l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sustainability",
+   "tags": [
+    "sustainability"
+   ],
+   "title": {
+    "en": "The last day to shop at the Free Store this semester will be",
+    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…"
+   },
+   "description": {
+    "en": "The last day to shop at the Free Store this semester will be December 8th (10 to 2). We will re-open in January! ✨",
+    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à 14h). Nous ré-ouvrirons en janvier ! ✨"
+   },
+   "start": "2026-12-08T10:00:00-05:00",
+   "end": "2026-12-08T14:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 240,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/703ee9ddf815.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgGNBuShj7C",
+     "url": "https://www.instagram.com/p/DgGNBuShj7C/",
+     "posted_at": "2026-11-23T20:09:35+00:00",
+     "is_reel": false,
+     "image": "data/posters/703ee9ddf815.jpg"
+    },
+    {
+     "id": "instagram:DgGNL_oBEz3",
+     "url": "https://www.instagram.com/p/DgGNL_oBEz3/",
+     "posted_at": "2026-11-23T20:10:55+00:00",
+     "is_reel": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dfj6PkxCpWp",
+   "platform": "instagram",
+   "post_id": "Dfj6PkxCpWp",
+   "post_url": "https://www.instagram.com/p/Dfj6PkxCpWp/",
+   "posted_at": "2026-11-10T12:30:16+00:00",
+   "club": {
+    "handle": "uofreegratuit",
+    "name": {
+     "en": "uOttawa Free Store",
+     "fr": "Magasin gratuit de l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sustainability",
+   "tags": [
+    "sustainability"
+   ],
+   "title": {
+    "en": "Our 2025 Free Store impact report is here!",
+    "fr": "Our 2025 Free Store impact report is here!"
+   },
+   "description": {
+    "en": "Our 2025 Free Store impact report is here! 🎉\n\nHere's a glimpse of what our community achieved through the Free Store last year:\n\n197 volunteers\n1,100 volunteer hours\n10,000+ store visits\n21 tonnes of donations received and redistributed\n15 community organizations and charities partnered with to donate items to\n\nThank you to everyone who volunteered, donated, shopped, and supported the Free Store!",
+    "fr": "Our 2025 Free Store impact report is here! 🎉\n\nHere's a glimpse of what our community achieved through the Free Store last year:\n\n197 volunteers\n1,100 volunteer hours\n10,000+ store visits\n21 tonnes of donations received and redistributed\n15 community organizations and charities partnered with to donate items to\n\nThank you to everyone who volunteered, donated, shopped, and supported the Free Store!"
+   },
+   "start": "2026-12-20T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "donation",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/95a6a173b9e1.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dfj6PkxCpWp",
+     "url": "https://www.instagram.com/p/Dfj6PkxCpWp/",
+     "posted_at": "2026-11-10T12:30:16+00:00",
+     "is_reel": false,
+     "image": "data/posters/95a6a173b9e1.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Df_oxE2Fm6-",
    "platform": "instagram",
    "post_id": "Df_oxE2Fm6-",
@@ -1608,12 +2444,12 @@
    "club": {
     "handle": "uottawa_essaeg",
     "name": {
-     "en": "",
-     "fr": ""
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
     },
     "acronym": {
-     "en": "",
-     "fr": ""
+     "en": "ESS",
+     "fr": "AÉG"
     },
     "avatar": null
    },
@@ -1659,6 +2495,142 @@
      "posted_at": "2026-11-21T06:56:17+00:00",
      "is_reel": false,
      "image": "data/posters/84d6097bbd56.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgIgzHxljqw",
+   "platform": "instagram",
+   "post_id": "DgIgzHxljqw",
+   "post_url": "https://www.instagram.com/p/DgIgzHxljqw/",
+   "posted_at": "2026-11-24T17:39:50+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sports",
+   "tags": [
+    "sports"
+   ],
+   "title": {
+    "en": "Take your swimming to the next level this winter with the Learn to Train program!",
+    "fr": "C’est hiver, faites passer vos habilités en natation au niveau supérieur grâce au…"
+   },
+   "description": {
+    "en": "//\nTake your swimming to the next level this winter with the Learn to Train program! 🏊\nLed by Gee-Gees swimming coaches, the program is designed to help you improve your swimming technique, master technical skills, and learn how to train effectively in the pool. This course offers the perfect blend of instruction, practice, and personalized training.\nSpaces are limited so register today! We dive in on January 18!",
+    "fr": "C’est hiver, faites passer vos habilités en natation au niveau supérieur grâce au programme Savoir s’entraîner! 🏊 \nAnimé par des membres du personnel entraîneur de l’équipe de natation des Gee-Gees, le programme portera sur l’amélioration des techniques de nage, la maîtrise des compétences techniques et l’apprentissage d’une méthode d’entraînement efficace en piscine. Ce cours offre un mélange parfait d’enseignement, de pratique et d’entraînement personnalisé.\nInscrivez-vous dès aujourd’hui –  les places sont limitées! On commence le 18 janvier ! \n//"
+   },
+   "start": "2027-01-18T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/b1e3675ce17a.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgIgzHxljqw",
+     "url": "https://www.instagram.com/p/DgIgzHxljqw/",
+     "posted_at": "2026-11-24T17:39:50+00:00",
+     "is_reel": false,
+     "image": "data/posters/b1e3675ce17a.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DfFdpRlof_Z",
+   "platform": "instagram",
+   "post_id": "DfFdpRlof_Z",
+   "post_url": "https://www.instagram.com/p/DfFdpRlof_Z/",
+   "posted_at": "2026-10-29T16:43:09+00:00",
+   "club": {
+    "handle": "uottawaesports",
+    "name": {
+     "en": "uOttawa Esports",
+     "fr": "Esports uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "gaming",
+   "tags": [
+    "gaming"
+   ],
+   "title": {
+    "en": "Hello everyone! For stage two in our work with Gen.G",
+    "fr": "Bonjour à tous ! Deuxième étape de notre collaboration avec Gen.G"
+   },
+   "description": {
+    "en": "Hello everyone! For stage two in our work with Gen.G. \nFirst, this is the last call over the next couple of weeks to apply for the December Gen.G Academy abroad program.If it’s something you’re interested in, you should get your application submitted as soon as possible.  But it’s not the only opportunity. As a continuation of our work with Gen.G, we are happy to offer a second choice for travelling abroad with Gen.G Academy. \nStarting next year, from May 3rd – May 12th, we are happy to announce that we have secured a private trip to South Korea with Gen.G. This trip focus on industry projects, career mentorship, behind-the-scenes of esports and Korean cultural activities. \nIt is expected to cost $2,450 USD per student. Limited seats. Note that the flight is not included in this price. \nStudents will be selected on a first-come, first-served basis. \n(A french version of the geng infographic will be added)\nRegistration and more information can be found here: https://tinyurl.com/yeywv23s",
+    "fr": "Bonjour à tous ! Deuxième étape de notre collaboration avec Gen.G.\nTout d’abord, c’est votre dernière chance de candidater au programme à l’étranger de la Gen.G Academy en décembre. Si ce programme vous intéresse, nous vous encourageons à soumettre votre candidature au plus vite. Mais ce n’est pas votre seule opportunité ! Dans la continuité de notre partenariat avec Gen.G, nous sommes heureux de vous proposer une deuxième possibilité de voyage à l’étranger avec la Gen.G Academy.\nDu 3 au 12 mai prochain, nous avons le plaisir de vous annoncer que nous organisons un voyage privé en Corée du Sud avec Gen.G. Ce voyage sera axé sur des projets du secteur, du mentorat professionnel, une immersion dans les coulisses de l’e-sport et des activités culturelles coréennes.\nLe coût est estimé à 2 450 USD par étudiant. Les places sont limitées. Veuillez noter que le vol n’est pas inclus.\nLes étudiants seront sélectionnés selon le principe du premier arrivé, premier servi.\nVous trouverez l’inscription et plus d’informations ici : https://tinyurl.com/yeywv23s"
+   },
+   "start": "2027-05-03T00:00:00-04:00",
+   "end": "2027-05-12T23:59:00-04:00",
+   "end_date": "2027-05-12",
+   "date_only": true,
+   "duration_min": null,
+   "location": {
+    "text": "Online",
+    "online": true
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "paid",
+    "amount": "$2.45"
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/92d9cf800789.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DfFdpRlof_Z",
+     "url": "https://www.instagram.com/p/DfFdpRlof_Z/",
+     "posted_at": "2026-10-29T16:43:09+00:00",
+     "is_reel": false,
+     "image": "data/posters/92d9cf800789.jpg"
+    },
+    {
+     "id": "instagram:Dfddw86IUCQ",
+     "url": "https://www.instagram.com/p/Dfddw86IUCQ/",
+     "posted_at": "2026-11-08T00:25:59+00:00",
+     "is_reel": false,
+     "image": null
     }
    ]
   }
