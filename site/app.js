@@ -190,12 +190,37 @@ function card(i) {
         <span class="chip ${ev.rsvp_required ? "rsvp" : ""}">${t(ev.rsvp_required ? "rsvp_yes" : "rsvp_no")}</span>
         ${costChip(ev.cost)}
       </div>
-      ${desc ? `<div class="desc ${state.expanded.has(ev.id) ? "" : "clamp"}">${esc(desc)}</div><button class="more" data-more="${esc(ev.id)}" hidden>${t(state.expanded.has(ev.id) ? "show_less" : "show_more")}</button>` : ""}
+      ${desc ? `<div class="desc" data-id="${esc(ev.id)}" data-full="${esc(desc)}"></div>` : ""}
       ${notes.map((n) => `<div class="note">${esc(n)}</div>`).join("")}
       ${updates}
       <a class="link" href="${esc(safeUrl)}" target="_blank" rel="noopener">${t("view_post")}</a>
     </div></div></article>`;
 }
+
+// Description box: first 5 lines, then "… Show more" right after the last word (full text when expanded).
+const MAX_LINES = 5;
+function fitDescriptions() {
+  document.querySelectorAll(".desc").forEach((el) => {
+    const id = el.dataset.id, full = el.dataset.full;
+    const btn = (k) => `<button class="more" data-more="${esc(id)}">${t(k)}</button>`;
+    el.innerHTML = esc(full);
+    if (state.expanded.has(id)) { el.innerHTML = esc(full) + " " + btn("show_less"); return; }
+    if (!el.offsetParent) return;                                   // hidden (compact view)
+    const max = (parseFloat(getComputedStyle(el).lineHeight) || 20) * MAX_LINES + 2;
+    if (el.scrollHeight <= max) return;                             // short enough: no button needed
+    const build = (n) => esc(full.slice(0, n).trimEnd()) + "… " + btn("show_more");
+    let lo = 0, hi = full.length;                                   // longest prefix that still fits in 5 lines
+    while (lo < hi - 1) {
+      const mid = (lo + hi) >> 1;
+      el.innerHTML = build(mid);
+      if (el.scrollHeight > max) hi = mid; else lo = mid;
+    }
+    const cut = full.slice(0, lo), k = Math.max(cut.lastIndexOf(" "), cut.lastIndexOf("\n"));
+    el.innerHTML = build(k > lo * 0.6 ? k : lo);                    // prefer to cut between words
+  });
+}
+let resizeTimer;
+window.addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(fitDescriptions, 150); });
 
 function render() {
   if (!DATA) return;
@@ -222,10 +247,7 @@ function render() {
       : `<div class="empty">${t("empty_missed")}</div>`;
   }
   $("#list").innerHTML = html;
-  document.querySelectorAll(".desc").forEach((el) => {          // show the button only when the text is really cut off
-    const btn = el.nextElementSibling;
-    if (btn && btn.dataset.more) btn.hidden = el.classList.contains("clamp") ? !(el.scrollHeight > el.clientHeight + 1) : false;
-  });
+  fitDescriptions();
 
   // filter panel
   $("#filterBtn").textContent = t("filters");

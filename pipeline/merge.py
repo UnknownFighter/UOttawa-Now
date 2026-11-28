@@ -2,12 +2,13 @@
 The earliest post gives the title/description; the picture comes from the earliest STILL post
 (reels are only used when there is no still picture)."""
 import re
-from difflib import SequenceMatcher
+
+from .details import normalize_room, room_key
 
 
 def _place(ev):
     loc = ev.get("location")
-    return re.sub(r"[^a-z0-9]", "", (loc["text"] if loc else "").lower())
+    return room_key(loc["text"] if loc else "")
 
 
 def _same(a, b):
@@ -40,6 +41,9 @@ def _absorb(a, b):
             a[k] = b[k]
     if not a.get("location") and b.get("location"):
         a["location"] = b["location"]
+    elif a.get("location") and b.get("location") and len(b["location"]["text"]) > len(a["location"]["text"]) \
+            and room_key(a["location"]["text"]) in room_key(b["location"]["text"]):
+        a["location"] = b["location"]                          # same room, the other post is more precise ("CRX C524")
     if a["cost"]["type"] == "unknown" and b["cost"]["type"] != "unknown":
         a["cost"] = b["cost"]
     a["rsvp_required"] = a["rsvp_required"] or b["rsvp_required"]
@@ -60,6 +64,9 @@ def _absorb(a, b):
 def merge_events(events):
     """events: {id: event}. Returns a new dict with duplicates merged."""
     out = []
+    for e in events.values():                      # heal rooms saved by older versions ("CRX C524" -> "CRX 524")
+        if e.get("location") and not e["location"].get("online"):
+            e["location"]["text"] = normalize_room(e["location"]["text"])
     for e in sorted(events.values(), key=lambda e: e["posted_at"]):
         if not e.get("posts"):
             e["posts"] = [{"id": e["id"], "url": e["post_url"], "posted_at": e["posted_at"],

@@ -177,12 +177,14 @@ def split_bilingual_title(title):
 # --------------------------------------------------------------- location
 STOP_AT = re.compile(r"[\U0001F000-\U0001FAFF\u2600-\u27BF]|\s\|\s|\n")
 LOC_LABEL = re.compile(r"^\W*(?:location|where|venue|lieu|endroit|salle|local|ou|où|room)\s*[:\-]\s*(.+)$", re.I)
-VENUE = re.compile(r"\b(?:University Centre|UCU|Tabaret(?: Hall)?|Lamoureux(?: Hall)?|Minto|Colonel By|Learning Crossroads|"
-                   r"Morisset|Fauteux|Desmarais|Roger Guindon|Montpetit|Vanier|Marion|STEM Complex|Hamelin|Brunsfield|"
-                   r"Jock Turcot)\b(?:\s+(?:room\s+|salle\s+)?[A-Z]?\d{2,4}[A-Z]?)?", re.I)
+VENUE = re.compile(r"\b(?:University Centre|Centre universitaire|Jock Turcot|UCU|Tabaret(?: Hall)?|Lamoureux(?: Hall)?|Learning Crossroads|"
+                   r"Minto(?: Sports Complex)?|Colonel By(?: Hall)?|Morisset(?: Hall)?|Fauteux(?: Hall)?|Desmarais(?: Hall)?|"
+                   r"Roger[- ]Guindon(?: Hall)?|Montpetit(?: Hall)?|Vanier(?: Hall)?|Marion(?: Hall)?|STEM Complex|Hamelin(?: Hall)?|"
+                   r"Hagen(?: Hall)?|Simard(?: Hall)?|Louis[- ]Pasteur|Social Sciences Building|Biosciences Complex|Academic Hall|"
+                   r"Alex Trebek|Hyman Soloway|Thompson Residence|Brunsfield|Lees|Sacré-Cœur|99 Bank)\b"
+                   r"(?:,?\s+(?:room\s+|salle\s+|local\s+)?[A-Z]?\d{2,5}[A-Z]?)?", re.I)
 ROOM_LABEL = re.compile(r"\b(?:room|salle|local)\s+[A-Z]{0,4}\s?\d{2,4}[A-Z]?\b", re.I)
 ROOM_CODE = re.compile(r"(?:\bat|\bin|\bà|\bdans|@)\s+([A-Z]{2,5}\s?[A-Z]?\d{3,4}[A-Z]?)\b")
-BUILDING = re.compile(r"\b(?:CRX|STM|CBY|DMS|FSS|MRT|SITE|MNO|LMX|FTX|TBT|HRN|VNR|UCU|MCD|SMD)\s?[A-Z]?\d{2,4}[A-Z]?\b")  # extend this list if needed
 ONLINE = re.compile(r"\b(?:zoom|google meet|teams|online|en ligne|virtual|virtuel|discord)\b", re.I)
 
 
@@ -190,7 +192,56 @@ LOC_PHRASE = re.compile(r"\b(?:location|located|held|taking place|happening)\s+(
                         r"([A-Z][\w'’.\- ]{2,50}?)(?=[.,;)\n!]|\s+on\s|\s+at\s+\d|$)")
 
 
+# Official uOttawa building codes (uottawa.ca "Explore classrooms on campus" + building pages). Add new ones here.
+BUILDING_CODES = ["BSC", "CBY", "CRX", "DMS", "FSS", "FTX", "HGN", "HSY", "LEE", "LMX", "LPR", "MCE", "MHN", "MNO", "MNT",
+                  "MRN", "MRT", "RGN", "SCR", "SITE", "SMD", "SMN", "STE", "STM", "STT", "SWT", "TBK", "TBT", "THN", "UCU", "VNR", "WLD"]
+# Buildings whose official room numbers carry a letter (CBY A04, CRX C423, MNO E217, SITE J0106). Everywhere else a letter
+# stuck to a room number is dropped. Based on the official uOttawa room lists - add a code here if another building uses letters.
+LETTER_BUILDINGS = {"CBY", "CRX", "MNO", "STE", "SITE"}
+_CODES = "|".join(sorted(BUILDING_CODES, key=len, reverse=True))
+ROOM = re.compile(rf"\b({_CODES})[\s-]?([A-Z]?)(\d{{2,5}})\b")
+BUILDING = re.compile(rf"\b(?:{_CODES})\s?[A-Z]?\d{{2,5}}\b")   # code + room, e.g. CRX C524
+
+
+def normalize_room(text):
+    """'CRX C524' stays 'CRX C524'; 'STM B09' -> 'STM 09'; 'CRX524' -> 'CRX 524'."""
+    def fix(m):
+        building, letter, number = m.groups()
+        return f"{building} {letter + number if building in LETTER_BUILDINGS else number}"
+    return ROOM.sub(fix, text or "")
+
+
+def room_key(text):
+    """Letters ignored, so 'CRX 524' and 'CRX C524' count as the same room (used to merge duplicate posts)."""
+    return re.sub(r"[^a-z0-9]", "", ROOM.sub(lambda m: f"{m.group(1)} {m.group(3)}", text or "").lower())
+
+
+def _has_when(part):
+    from datetime import date
+    from . import dates
+    n = dates.norm(part)
+    return bool(dates.find_dates(n, date(2026, 1, 1)) or dates.find_times(n)[0])
+
+
+def _strip_when(seg):
+    """'Thursday, November 19th - 12-3 PM @ UCU Agora' -> 'UCU Agora' (keep only the place part)."""
+    for sep in ("@", " at ", " à ", " | ", " - ", ", "):
+        if sep in seg:
+            parts = [p.strip() for p in seg.split(sep)]
+            where = [p for p in parts if p and not _has_when(p)]
+            if where and len(where) < len(parts):
+                return where[-1]
+    return seg
+
+
 def find_location(raw):
+    loc = _find_location(raw)
+    if loc and not loc["online"]:
+        loc["text"] = normalize_room(_strip_when(loc["text"]))
+    return loc
+
+
+def _find_location(raw):
     """Return {'text':..., 'online':bool} or None. Tries pin emoji, 'Location:' labels, known venues, room codes."""
     for line in raw.splitlines():
         seg = None

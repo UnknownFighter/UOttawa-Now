@@ -34,7 +34,7 @@ MON = "|".join(sorted(MONTHS, key=len, reverse=True))
 WD = "|".join(sorted(WEEKDAYS, key=len, reverse=True))
 ORD = r"(?:st|nd|rd|th|er)?"
 RNG = r"\s*(?:-|\bto\b|\bthrough\b|\bthru\b|\bau\b|\ba\b)\s*"
-NOT_TIME = r"(?!\s*(?:h\b|:|[ap]\.?\s?m\b))"   # "Nov 28 - 6pm" must not be read as a day range
+NOT_TIME = r"(?!\s*(?:h\b|:|[ap]\.?\s?m\b|-\s*\d))"   # "Nov 28 - 6pm" must not be read as a day range
 YEAR = r"(?:\s*,?\s*(20\d\d))?"
 
 P_MD_RANGE = re.compile(rf"\b({MON})\.?\s+(\d{{1,2}}){ORD}{RNG}(?:({MON})\.?\s+)?(\d{{1,2}}){ORD}\b{NOT_TIME}{YEAR}")
@@ -98,8 +98,11 @@ def find_dates(t, ref, dmy=False):
     def add(m, s, e=None):
         if s is None or any(m.start() < b and a < m.end() for a, b in taken):
             return
-        if e is not None and e < s:
-            e = e.replace(year=e.year + 1)
+        if e is not None:
+            if e < s:                                    # only Dec -> Jan may roll into the next year
+                e = e.replace(year=e.year + 1) if e.month < s.month else None
+            if e is not None and (e - s).days > 21:      # an "event" spanning weeks is a misread, keep the first date only
+                e = None
         taken.append((m.start(), m.end()))
         hits.append(DateHit(s, e, m.start(), _classify(t, m.start())))
 

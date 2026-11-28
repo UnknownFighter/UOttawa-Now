@@ -65,8 +65,29 @@ def _keep(ev, now, cfg, tz):
     return end >= now - timedelta(days=cfg["missed_days"])
 
 
+def _repair(ev):
+    """Heal events saved by older versions: an end before the start (or weeks after it) was a parsing mistake."""
+    if ev.get("recurrence"):
+        return
+    start = datetime.fromisoformat(ev["start"])
+    end = datetime.fromisoformat(ev["end"]) if ev.get("end") else None
+    end_date = date.fromisoformat(ev["end_date"]) if ev.get("end_date") else None
+    bad = (end and (end < start or (end - start).days > 21)) or (end_date and (end_date < start.date() or (end_date - start.date()).days > 21))
+    if not bad:
+        return
+    ev["end_date"] = None
+    if ev["date_only"] or not end:
+        ev["end"] = ev["duration_min"] = None
+        return
+    fixed = start.replace(hour=end.hour, minute=end.minute)       # keep the time of day, on the start date
+    fixed = fixed + timedelta(days=1) if fixed <= start else fixed
+    ev["end"], ev["duration_min"] = fixed.isoformat(), int((fixed - start).total_seconds() // 60)
+
+
 def prune(events, now, cfg, tz):
     """Apply the deletion rules. Returns a new dict."""
+    for e in events.values():
+        _repair(e)
     keep = {i: e for i, e in events.items() if _keep(e, now, cfg, tz)}
     # numbered series ("Workshop 2 of 4"): once session 1 has started, later sessions are no longer joinable
     started = {e["dependency"]["series_key"] for e in keep.values()

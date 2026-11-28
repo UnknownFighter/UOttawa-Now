@@ -66,6 +66,5 @@ footer{max-width:880px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font
 @media (max-width:520px){.avatar{width:44px;height:44px}.row{padding:12px}}
 
 .desc{margin:8px 0 0;font-size:.9rem;white-space:pre-line;overflow-wrap:anywhere}
-.desc.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
-.more{background:none;border:0;color:var(--accent);padding:2px 0;font-weight:600;font-size:.85rem}
+.more{background:none;border:0;color:var(--accent);padding:0;font:inherit;font-weight:600;cursor:pointer}
 .compact .more{display:none}
