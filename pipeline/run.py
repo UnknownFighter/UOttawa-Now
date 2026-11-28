@@ -143,8 +143,19 @@ def main(demo=False):
         acct = accounts.get((ev["platform"], ev["club"]["handle"]))
         if acct:                                      # pick up edits made in config.yaml
             ev["club"].update(extract.club_names(acct))
-        if not ev.get("category"):
-            ev["category"] = (acct or {}).get("category", "other")
+        # Re-evaluate categories from saved caption/OCR or existing title/description
+        saved_post = ctx["posts"].get(ev["id"], {})
+        text_blob = "\n".join(filter(None, [
+            ev.get("title", {}).get("en"),
+            ev.get("title", {}).get("fr"),
+            ev.get("description", {}).get("en"),
+            ev.get("description", {}).get("fr"),
+            saved_post.get("ocr"),
+        ]))
+        cats = extract.classify_post(text_blob, acct or {"category": ev.get("category", "other")}, cfg)
+        ev["categories"] = cats
+        ev["tags"] = cats
+        ev["category"] = cats[0]
     events = storage.prune(merge_events(ctx["events"]), now, cfg, tz)
     payload = storage.public_payload(events, cfg, now)
     if demo:

@@ -36,6 +36,10 @@ def _absorb(a, b):
     """a = earlier post's event (kept), b = later duplicate."""
     known = {m["id"] for m in a["posts"]}
     a["posts"] += [m for m in b["posts"] if m["id"] not in known]
+    cats = list(dict.fromkeys((a.get("categories") or [a.get("category", "other")]) + (b.get("categories") or [b.get("category", "other")])))
+    a["categories"] = cats[:4]
+    a["tags"] = a["categories"]
+    a["category"] = a["categories"][0]
     if a["date_only"] and not b["date_only"]:                   # the other post knows the time
         for k in ("start", "end", "duration_min", "date_only"):
             a[k] = b[k]
