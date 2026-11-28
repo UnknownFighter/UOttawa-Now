@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:58:58.215293-05:00",
+ "generated_at": "2026-11-28T16:06:57.473885-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -139,72 +139,6 @@
      "posted_at": "2026-09-17T21:37:47+00:00",
      "is_reel": true,
      "image": "data/posters/cb2e3e4da5c7.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DfzzDgBlryp",
-   "platform": "instagram",
-   "post_id": "DfzzDgBlryp",
-   "post_url": "https://www.instagram.com/p/DfzzDgBlryp/",
-   "posted_at": "2026-11-16T16:35:02+00:00",
-   "club": {
-    "handle": "uo.bsa",
-    "name": {
-     "en": "uOttawa Balkan Students’ Association",
-     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "UOBSA",
-     "fr": "UOBSA"
-    },
-    "avatar": null
-   },
-   "category": "culture",
-   "tags": [
-    "culture"
-   ],
-   "title": {
-    "en": "Find us on Thursday at Global Village!",
-    "fr": "Retrouvez-nous ce jeudi au « Village Mondial » de !"
-   },
-   "description": {
-    "en": "Find us on Thursday at @maison_i_house‘s Global Village! Cheer and support our Balkan members who will model in traditional attire for the cultural fashion show! Cultural dishes and snacks will be provided ✨\n🌟VOTE THE BALKAN TEAM!🌟",
-    "fr": "Retrouvez-nous ce jeudi au « Village Mondial » de @maison_i_house ! Venez encourager nos membres des Balkans qui défileront en tenues traditionnelles lors du défilé de mode culturel ! Des plats et des collations typiques seront proposés ✨"
-   },
-   "start": "2026-11-19T12:00:00-05:00",
-   "end": "2027-11-12T15:00:00-05:00",
-   "end_date": "2027-11-12",
-   "date_only": false,
-   "duration_min": 515700,
-   "location": {
-    "text": "Thursday, November 19th - 12-3:00 PM @ UCU Agora",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/1ae4726d842d.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DfzzDgBlryp",
-     "url": "https://www.instagram.com/p/DfzzDgBlryp/",
-     "posted_at": "2026-11-16T16:35:02+00:00",
-     "is_reel": false,
-     "image": "data/posters/1ae4726d842d.jpg"
     }
    ]
   },
@@ -709,7 +643,10 @@
    "end_date": null,
    "date_only": false,
    "duration_min": null,
-   "location": null,
+   "location": {
+    "text": "Simard 221",
+    "online": false
+   },
    "rsvp_required": true,
    "cost": {
     "type": "unknown",
@@ -773,7 +710,7 @@
    "date_only": false,
    "duration_min": 180,
    "location": {
-    "text": "CRX 524",
+    "text": "CRX C524",
     "online": false
    },
    "rsvp_required": false,
@@ -800,80 +737,22 @@
      "posted_at": "2026-11-20T20:15:41+00:00",
      "is_reel": false,
      "image": "data/posters/f051b9fdcec5.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Df-f6i4SfXY",
-   "platform": "instagram",
-   "post_id": "Df-f6i4SfXY",
-   "post_url": "https://www.instagram.com/p/Df-f6i4SfXY/",
-   "posted_at": "2026-11-20T20:21:18+00:00",
-   "club": {
-    "handle": "uottawa.susa",
-    "name": {
-     "en": "Sudanese Students Association",
-     "fr": "Association des étudiants soudanais"
     },
-    "acronym": {
-     "en": "SUSA",
-     "fr": "AÉS"
-    },
-    "avatar": null
-   },
-   "category": "culture",
-   "tags": [
-    "culture"
-   ],
-   "title": {
-    "en": "Come grab some sweet treats and support us!!",
-    "fr": "Come grab some sweet treats and support us!!"
-   },
-   "description": {
-    "en": "Come grab some sweet treats and support us!!",
-    "fr": "Come grab some sweet treats and support us!!"
-   },
-   "start": "2026-11-24T13:00:00-05:00",
-   "end": "2026-11-24T16:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 180,
-   "location": {
-    "text": "CRX C524",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en"
-   ],
-   "language_note": "maybe_en",
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/78b9bcc15ded.jpg",
-   "is_reel": true,
-   "posts": [
     {
      "id": "instagram:Df-f6i4SfXY",
      "url": "https://www.instagram.com/p/Df-f6i4SfXY/",
      "posted_at": "2026-11-20T20:21:18+00:00",
      "is_reel": true,
-     "image": "data/posters/78b9bcc15ded.jpg"
+     "image": null
     }
    ]
   },
   {
-   "id": "instagram:Df5zQpSGMQk",
+   "id": "instagram:DgDP8zcSQci",
    "platform": "instagram",
-   "post_id": "Df5zQpSGMQk",
-   "post_url": "https://www.instagram.com/p/Df5zQpSGMQk/",
-   "posted_at": "2026-11-19T00:32:32+00:00",
+   "post_id": "DgDP8zcSQci",
+   "post_url": "https://www.instagram.com/p/DgDP8zcSQci/",
+   "posted_at": "2026-11-22T16:37:22+00:00",
    "club": {
     "handle": "uomsa.aemuo",
     "name": {
@@ -891,12 +770,12 @@
     "religion"
    ],
    "title": {
-    "en": "As-salamu alaykum,",
-    "fr": "BUILDING SELF-DISCIPLINE"
+    "en": "As-salamu alaykum!",
+    "fr": "Petit rappel pour notre atelier DÉVELOPPER L’AUTODISCIPLINE!"
    },
    "description": {
-    "en": "As-salamu alaykum, \n🌷 BUILDING SELF-DISCIPLINE\nSmall steps, intentional habits, meaningful growth. 🤍\nJoin us for an interactive workshop featuring activities, practical resources, and personal reflection as we explore how to build habits that align with the person we aspire to become — in our deen, studies, personal lives, and beyond.\nSee you there, InshaAllah!\nAs-Salamu alaykum,",
-    "fr": "🌷 BUILDING SELF-DISCIPLINE\nSmall steps, intentional habits, meaningful growth. 🤍\n🌷 DÉVELOPPER L’AUTODISCIPLINE\nDe petits pas, des habitudes intentionnelles, une croissance significative. 🤍\nJoignez-vous à nous pour un atelier interactif comprenant des activités, des ressources pratiques et des moments de réflexion afin d’explorer comment développer des habitudes qui nous rapprochent de la personne que nous aspirons à devenir — dans notre deen, nos études, notre vie personnelle et bien plus encore.\nAu plaisir de vous y voir, InshaAllah !"
+    "en": "As-salamu alaykum! 🌷\n📣 A friendly reminder about our BUILDING SELF-DISCIPLINE workshop!\nJoin us for an interactive session with activities, practical resources, and reflection on building intentional habits for growth in our deen, studies, and personal lives. 🤍\nSee you there, InshaAllah!\nAs-salamu alaykum! 🌷",
+    "fr": "📣 Petit rappel pour notre atelier DÉVELOPPER L’AUTODISCIPLINE!\nJoignez-vous à nous pour des activités interactives, des ressources pratiques et un moment de réflexion afin de développer de bonnes habitudes dans notre deen, nos études et notre vie personnelle. 🤍\nAu plaisir de vous y voir, inshaAllah!"
    },
    "start": "2026-11-24T18:00:00-05:00",
    "end": "2026-11-24T20:00:00-05:00",
@@ -922,27 +801,20 @@
    "dependency": null,
    "updates": [],
    "status": "active",
-   "image": "data/posters/7762ef6f07c2.jpg",
-   "is_reel": false,
+   "image": "data/posters/ffa69f478e01.jpg",
+   "is_reel": true,
    "posts": [
     {
-     "id": "instagram:Df5zQpSGMQk",
-     "url": "https://www.instagram.com/p/Df5zQpSGMQk/",
-     "posted_at": "2026-11-19T00:32:32+00:00",
-     "is_reel": false,
-     "image": "data/posters/7762ef6f07c2.jpg"
+     "id": "instagram:DgDP8zcSQci",
+     "url": "https://www.instagram.com/p/DgDP8zcSQci/",
+     "posted_at": "2026-11-22T16:37:22+00:00",
+     "is_reel": true,
+     "image": "data/posters/ffa69f478e01.jpg"
     },
     {
      "id": "instagram:DgF0pkyOjg7",
      "url": "https://www.instagram.com/p/DgF0pkyOjg7/",
      "posted_at": "2026-11-23T16:41:57+00:00",
-     "is_reel": true,
-     "image": null
-    },
-    {
-     "id": "instagram:DgDP8zcSQci",
-     "url": "https://www.instagram.com/p/DgDP8zcSQci/",
-     "posted_at": "2026-11-22T16:37:22+00:00",
      "is_reel": true,
      "image": null
     }
@@ -1628,18 +1500,18 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DfkCeb3xCit",
-     "url": "https://www.instagram.com/p/DfkCeb3xCit/",
-     "posted_at": "2026-11-10T13:43:05+00:00",
-     "is_reel": false,
-     "image": "data/posters/9ad009aca09b.jpg"
-    },
-    {
      "id": "instagram:DgBtWK_RsTc",
      "url": "https://www.instagram.com/p/DgBtWK_RsTc/",
      "posted_at": "2026-11-22T02:17:04+00:00",
      "is_reel": false,
      "image": null
+    },
+    {
+     "id": "instagram:DfkCeb3xCit",
+     "url": "https://www.instagram.com/p/DfkCeb3xCit/",
+     "posted_at": "2026-11-10T13:43:05+00:00",
+     "is_reel": false,
+     "image": "data/posters/9ad009aca09b.jpg"
     }
    ]
   },
@@ -1679,7 +1551,7 @@
    "date_only": false,
    "duration_min": 180,
    "location": {
-    "text": "CRX 140",
+    "text": "CRX 140, University of Ottawa",
     "online": false
    },
    "rsvp_required": false,
@@ -1788,18 +1660,18 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgBLTkTGgRw",
-     "url": "https://www.instagram.com/p/DgBLTkTGgRw/",
-     "posted_at": "2026-11-21T21:17:20+00:00",
-     "is_reel": false,
-     "image": "data/posters/6c12b677bc5a.jpg"
-    },
-    {
      "id": "instagram:DgKp1uckbFW",
      "url": "https://www.instagram.com/p/DgKp1uckbFW/",
      "posted_at": "2026-11-25T13:37:19+00:00",
      "is_reel": false,
      "image": null
+    },
+    {
+     "id": "instagram:DgBLTkTGgRw",
+     "url": "https://www.instagram.com/p/DgBLTkTGgRw/",
+     "posted_at": "2026-11-21T21:17:20+00:00",
+     "is_reel": false,
+     "image": "data/posters/6c12b677bc5a.jpg"
     }
    ]
   },
@@ -2358,18 +2230,18 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgGNBuShj7C",
-     "url": "https://www.instagram.com/p/DgGNBuShj7C/",
-     "posted_at": "2026-11-23T20:09:35+00:00",
-     "is_reel": false,
-     "image": "data/posters/703ee9ddf815.jpg"
-    },
-    {
      "id": "instagram:DgGNL_oBEz3",
      "url": "https://www.instagram.com/p/DgGNL_oBEz3/",
      "posted_at": "2026-11-23T20:10:55+00:00",
      "is_reel": false,
      "image": null
+    },
+    {
+     "id": "instagram:DgGNBuShj7C",
+     "url": "https://www.instagram.com/p/DgGNBuShj7C/",
+     "posted_at": "2026-11-23T20:09:35+00:00",
+     "is_reel": false,
+     "image": "data/posters/703ee9ddf815.jpg"
     }
    ]
   },
@@ -2619,18 +2491,18 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DfFdpRlof_Z",
-     "url": "https://www.instagram.com/p/DfFdpRlof_Z/",
-     "posted_at": "2026-10-29T16:43:09+00:00",
-     "is_reel": false,
-     "image": "data/posters/92d9cf800789.jpg"
-    },
-    {
      "id": "instagram:Dfddw86IUCQ",
      "url": "https://www.instagram.com/p/Dfddw86IUCQ/",
      "posted_at": "2026-11-08T00:25:59+00:00",
      "is_reel": false,
      "image": null
+    },
+    {
+     "id": "instagram:DfFdpRlof_Z",
+     "url": "https://www.instagram.com/p/DfFdpRlof_Z/",
+     "posted_at": "2026-10-29T16:43:09+00:00",
+     "is_reel": false,
+     "image": "data/posters/92d9cf800789.jpg"
     }
    ]
   }
