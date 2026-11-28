@@ -64,6 +64,7 @@ const state = {
 };
 let DATA = null, TZ = "America/Toronto";
 const t = (k, vars = {}) => (T[state.lang][k] ?? k).replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? "");
+const MAX_NOTES = 2;
 
 // ---------- dates (always shown in Ottawa time)
 const loc = () => (state.lang === "fr" ? "fr-CA" : "en-CA");
@@ -157,18 +158,22 @@ function costChip(c) {
 function card(i) {
   const ev = i.ev, L = state.lang, rec = ev.recurrence;
   const name = clubName(ev.club);
+  const initials = esc((byLang(ev.club.acronym) || ev.club.handle).slice(0, 2).toUpperCase());
+  const fallbackAvatar = `<div class="avatar" aria-hidden="true">${initials}</div>`;
   const avatar = ev.club.avatar
-    ? `<img class="avatar" src="${esc(ev.club.avatar)}" alt="" loading="lazy">`
-    : `<div class="avatar" aria-hidden="true">${esc((byLang(ev.club.acronym) || ev.club.handle).slice(0, 2).toUpperCase())}</div>`;
+    ? `<img class="avatar" src="${esc(ev.club.avatar)}" alt="" loading="lazy" onerror="this.outerHTML=${JSON.stringify(fallbackAvatar).replace(/"/g, "&quot;")}">`
+    : fallbackAvatar;
   const place = ev.location ? (ev.location.online ? t("online") + (ev.location.text !== "Online" ? " – " + esc(ev.location.text) : "") : esc(ev.location.text)) : t("loc_unknown");
   const notes = [];
+  if (rec) {
+    let rNote = t(rec.freq, { d: fDay(rec.until) });
+    if (rec.until_assumed) rNote += " " + t("assumed", { d: fDay(rec.until) });
+    notes.push(rNote);
+  }
   if (ev.language_note) notes.push(t(ev.language_note));
   if (ev.translated_from) notes.push(t("translated_" + L));
-  if (rec) {
-    notes.push(t(rec.freq, { d: fDay(rec.until) }));
-    if (rec.until_assumed) notes.push(t("assumed", { d: fDay(rec.until) }));
-  }
   if (ev.date_only && !ev.location) notes.push(t("unclear"));
+  const shownNotes = notes.slice(0, MAX_NOTES);
   const desc = (ev.description[L] || "").trim();
   const safeUrl = /^https:\/\//.test(ev.post_url) ? ev.post_url : "#";
   const updates = (ev.updates || []).map((u) =>
@@ -191,7 +196,7 @@ function card(i) {
         ${costChip(ev.cost)}
       </div>
       ${desc ? `<div class="desc" data-id="${esc(ev.id)}" data-full="${esc(desc)}"></div>` : ""}
-      ${notes.map((n) => `<div class="note">${esc(n)}</div>`).join("")}
+      ${shownNotes.map((n) => `<div class="note">${esc(n)}</div>`).join("")}
       ${updates}
       <a class="link" href="${esc(safeUrl)}" target="_blank" rel="noopener">${t("view_post")}</a>
     </div></div></article>`;

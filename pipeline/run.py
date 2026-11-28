@@ -143,7 +143,8 @@ def main(demo=False):
         acct = accounts.get((ev["platform"], ev["club"]["handle"]))
         if acct:                                      # pick up edits made in config.yaml
             ev["club"].update(extract.club_names(acct))
-            ev["category"] = acct.get("category", "other")
+        if not ev.get("category"):
+            ev["category"] = (acct or {}).get("category", "other")
     events = storage.prune(merge_events(ctx["events"]), now, cfg, tz)
     payload = storage.public_payload(events, cfg, now)
     if demo:
