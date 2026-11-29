@@ -100,7 +100,7 @@ def club_names(account):
     return {"name": pick("name"), "acronym": pick("acronym")}
 
 
-def classify_post(text, account, cfg, title=""):
+def classify_post(text, account, cfg, title="", with_source=False):
     """Return ordered list of matching category IDs for a post (up to 4), falling back to account default."""
     valid_list = [c["id"] for c in (cfg.get("categories") or []) if c.get("id")]
     valid = set(valid_list)
@@ -113,20 +113,23 @@ def classify_post(text, account, cfg, title=""):
     if "other" not in allowed and (not valid or "other" in valid):
         allowed.append("other")
 
-    tags = llm_classify.classify_with_llm(
+    club = (account or {}).get("name_en") or (account or {}).get("handle") or ""
+    tags, source = llm_classify.classify(          # source is "llm" or "keywords" (the fallback)
         title=title,
         body=text or "",
         account_default=default_cat,
         allowed_ids=allowed,
+        club=club,
     )
     cleaned = [LEGACY_CATEGORY_MAP.get(c, c) for c in (tags or [])]
-    cleaned = [c for c in dict.fromkeys(cleaned) if not valid or c in valid][:4]
+    cleaned = [c for c in dict.fromkeys(cleaned) if not valid or c in valid][:3]
 
     if default_cat == "spiritual" and (not valid or "spiritual" in valid):
         cleaned = ["spiritual"] + [c for c in cleaned if c != "spiritual"]
-        cleaned = cleaned[:4]
+        cleaned = cleaned[:3]
 
-    return cleaned or [default_cat]
+    result = cleaned or [default_cat]
+    return (result, source) if with_source else result
 
 
 def apply_event_overrides(ev, cfg):
@@ -264,14 +267,14 @@ def build_event(post, ocr_text, account, terms, cfg):
             else:
                 title_en, desc_en = tt or title, dd or desc
 
-    categories = classify_post(raw, account, cfg, title=title)
+    categories, category_src = classify_post(raw, account, cfg, title=title, with_source=True)
 
     event = {
         "id": f"{post.platform}:{post.post_id}",
         "platform": post.platform, "post_id": post.post_id, "post_url": post.url,
         "posted_at": post.taken_at.isoformat(),
         "club": {"handle": account["handle"], **club_names(account), "avatar": None},
-        "category": categories[0], "categories": categories, "tags": categories,
+        "category": categories[0], "categories": categories, "tags": categories, "category_src": category_src,
         "title": {"en": title_en, "fr": title_fr},
         "description": {"en": desc_en, "fr": desc_fr},
         "start": start.isoformat(), "end": end.isoformat() if end else None,

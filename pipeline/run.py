@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import dates, details, extract, ocr, storage, updates
+from . import dates, details, extract, llm_classify, ocr, storage, updates
 from .merge import merge_events
 from . import terms as terms_mod
 from .sources import get_source
@@ -80,6 +80,7 @@ def main(demo=False):
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
     tz = ZoneInfo(cfg["timezone"])
     now = datetime.now(tz)
+    llm_classify.reset_stats()                        # counts LLM calls for this whole run
     accounts = {(p, a["handle"]): a for p, lst in cfg["accounts"].items() for a in (lst or [])}
     avatars = ROOT / "site" / "data" / "avatars"
 
@@ -140,14 +141,18 @@ def main(demo=False):
                     status[skey]["note"] = info["note"]
                 print(f"  [{skey}] ok: {status[skey]}")
 
-    # club avatars + prune + write
+    # club avatars + categories + prune + write
+    valid_ids = {c["id"] for c in (cfg.get("categories") or [])}
     for ev in ctx["events"].values():
         f = avatars / f"{ev['club']['handle']}.jpg"
         ev["club"]["avatar"] = f"data/avatars/{ev['club']['handle']}.jpg" if f.exists() else None
         acct = accounts.get((ev["platform"], ev["club"]["handle"]))
         if acct:                                      # pick up edits made in config.yaml
             ev["club"].update(extract.club_names(acct))
-        # Re-evaluate categories from saved caption/OCR or existing title/description
+        # Categories: only events that never got an LLM answer (or use a category removed from config.yaml) are classified again.
+        # Events labelled by the LLM keep their labels, so a run never asks the LLM the same question twice.
+        if ev.get("category_src") == "llm" and ev.get("categories") and all(c in valid_ids for c in ev["categories"]):
+            continue
         saved_post = ctx["posts"].get(ev["id"], {})
         text_blob = "\n".join(filter(None, [
             ev.get("title", {}).get("en"),
@@ -157,15 +162,20 @@ def main(demo=False):
             saved_post.get("ocr"),
         ]))
         title_text = ev.get("title", {}).get("en") or ev.get("title", {}).get("fr") or ""
-        cats = extract.classify_post(
+        cats, src = extract.classify_post(
             text_blob,
             acct or {"category": ev.get("category", "other")},
             cfg,
             title=title_text,
+            with_source=True,
         )
         ev["categories"] = cats
         ev["tags"] = cats
         ev["category"] = cats[0]
+        ev["category_src"] = src
+    stats = llm_classify.get_stats()
+    print(f"categories: {stats['llm_calls']} LLM calls, {stats['cache_hits']} from cache, {stats['keyword_fallbacks']} by keywords"
+          + (f", last problem: {stats['last_error']}" if stats["last_error"] else ""))
     events = storage.prune(merge_events(ctx["events"]), now, cfg, tz)
     overridden = {}
     for eid, ev in events.items():
@@ -179,7 +189,7 @@ def main(demo=False):
         print(f"demo: wrote {len(events)} events to site/data/events.demo.json")
         return
     storage.write_json(EVENTS_FILE, payload)
-    storage.write_json(ROOT / "site" / "data" / "status.json", {"last_run": now.isoformat(), "accounts": status})
+    storage.write_json(ROOT / "site" / "data" / "status.json", {"last_run": now.isoformat(), "accounts": status, "llm": stats})
     storage.write_json(ROOT / "data" / "state.json", state)
     keep_after = now.date().toordinal() - 120
     ctx["posts"] = {k: v for k, v in ctx["posts"].items() if datetime.fromisoformat(v["seen"]).toordinal() >= keep_after}

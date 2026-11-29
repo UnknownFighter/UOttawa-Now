@@ -1,0 +1,36 @@
+"""Labelled examples for tools/eval_categories.py.
+Each line:  (post text,  {categories that are acceptable as an answer},  {categories that must NOT appear})
+ADD YOUR OWN: copy real captions from your site whose category looked wrong, and say what the right answer is.
+The more real examples you add, the more you can trust a change to the prompt or the model."""
+CASES = [
+ ("WORKSHOP: ESPecially Connected! Join us to explore ESP32 microcontrollers, learn how to connect them through hands-on experience with embedded electronics. Friday Nov 27 6-8pm STM 364. Register at the link in our bio.", {"workshops"}, {"freebies","food"}),
+ ("TOMORROW! Join us for an evening celebrating Sudanese voices, culture and heritage! CRX 140, 6 PM - 9 PM", {"cultural"}, {"sports","freebies"}),
+ ("THE EVENT OF THE YEAR IS ALMOST HERE! General Assembly. Friday Nov 27, 5-8pm CRX 240. One night. The whole Rwandan family together.", {"campus","cultural","social"}, {"sports"}),
+ ("The stage is yours! Open Mic Night in support of the Ottawa Food Bank. Entry by donation (suggested $5) or a non-perishable food item. Nov 26 7-9pm UCU Agora", {"arts","fundraising"}, {"sports"}),
+ ("ONE LAST GAME NIGHT BEFORE EXAM SEASON! Board games, card games, UNO and friendly competitions. Snacks and refreshments. Free event, open to all students. Monday Nov 23 5:30-7:30 PM CBY A04. Self-care giveaways & prizes", {"gaming","social"}, {"sports"}),
+ ("Join IPPSSA for a guided tour of Canada's Supreme Court on November 27. Fill out the form at the link in our bio, participants selected first-come first-serve", {"academic","career","other","outdoors"}, {"sports","freebies"}),
+ ("Study session tonight 7pm @ MRT 252. Free pizza! Come study for the midterms with us", {"study"}, {"freebies"}),
+ ("Come grab some sweet treats and support us!! Bake sale Tue Nov 24, 1-4pm CRX C524", {"fundraising","food"}, {"sports"}),
+ ("Find us on Thursday at Global Village! Cheer and support our Balkan members who will model in traditional attire for the cultural fashion show! Cultural dishes and snacks will be provided", {"cultural"}, {"sports"}),
+ ("Friday Q&A session with our imam. Jumuah prayer at 1pm UCU 207. Everyone is welcome", {"spiritual"}, set()),
+ ("Intramural basketball registration closes Dec 10. Games start Dec 14 at 7pm at the Minto gym. Sign up your team now!", {"sports"}, {"freebies"}),
+ ("Resume Workshop | Atelier de CV. Learn how to write a CV that stands out. March 3, 6-8 PM STM 464. Free!", {"career","workshops"}, {"activism","freebies"}),
+ ("Networking night with industry professionals and alumni. Coffee and snacks. Thursday 6pm", {"networking"}, set()),
+ ("Hackathon 2026! 24 hours, $2000 in prizes. Teams of 4. Register by Dec 1", {"competitions"}, {"freebies"}),
+ ("Join us for a hike in Gatineau Park this Saturday! Bring water and good shoes. Carpool from campus at 9am", {"outdoors"}, set()),
+ ("Mental health awareness week: therapy dogs, mindfulness and free tea in the UCU Agora", {"wellness"}, {"freebies"}),
+ ("Free Store open this week! Come grab free clothes, books and household items. No cost, everyone welcome", {"freebies","sustainability"}, set()),
+ ("Clothing swap and repair cafe. Give your clothes a second life! Zero waste event on campus", {"sustainability"}, set()),
+ ("Food drive for the Ottawa Food Bank - bring non-perishable items. Volunteers needed Saturday 10am", {"volunteering"}, set()),
+ ("Soirée de jeux 🎲 Rejoignez-nous le 30 novembre à 19h30 au local UCU 202! Gratuit pour tous. Jeux de société et collations", {"gaming","social"}, set()),
+ ("Séance d'étude pour les examens de mi-session. Groupe d'étude le mardi à 18h, local FSS 4007", {"study"}, set()),
+ ("Panel discussion: careers in public service. Guest speakers from Global Affairs Canada. RSVP required. Nov 28 5:30pm Tabaret Hall", {"career","academic"}, set()),
+ ("Film screening and discussion: Black History Month documentary. Popcorn provided. Feb 12 7pm", {"arts","cultural"}, set()),
+ ("Annual general meeting and executive elections. Vote for your new exec team! Dec 2, 6pm", {"campus"}, {"sports"}),
+ ("Rally for climate justice on Parliament Hill. Meet at the UCU at noon, bring signs", {"activism","sustainability"}, set()),
+ ("Weekly coding night every Thursday 7-9pm CBY B205. Bring your laptop. Drop-in!", {"workshops","academic","social"}, {"sports"}),
+ ("Yoga and pilates session at the Minto Sports Complex. Beginners welcome. Wed 6pm", {"sports","wellness"}, set()),
+ ("Karaoke night and pub social! Wear your favourite costume. Friday 8pm", {"social"}, {"sports"}),
+ ("Esports tournament: Smash Bros and Mario Kart. LAN party in CRX 240. Prize pool $100. Saturday 2pm", {"gaming","competitions"}, set()),
+ ("Join us on March 15 for our annual gala. Formal attire. Tickets $25", {"social"}, {"activism","freebies"}),
+]
