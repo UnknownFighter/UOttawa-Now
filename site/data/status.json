@@ -1,105 +1,112 @@
 {
- "last_run": "2026-11-29T02:23:18.471035-05:00",
+ "last_run": "2026-11-29T02:42:40.354963-05:00",
  "accounts": {
   "instagram:uo.ebc": {
-   "ok": false,
-   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
+   "ok": true,
+   "posts": 9,
+   "new": 4,
+   "updates": 0
   },
   "instagram:mtlbsauo": {
-   "ok": false,
-   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
+   "ok": true,
+   "posts": 15,
+   "new": 4,
+   "updates": 0
   },
   "instagram:rwsa.uottawa": {
    "ok": false,
-   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
+   "posts": 5,
+   "new": 3,
+   "updates": 0,
+   "note": "Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:nsbeuottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uossa.aesuo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:maison_i_house": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:ieeeuottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawa_essaeg": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:genie_engineering_uottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uomsa.aemuo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:aeeippssa.uo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:food_bank_aliment": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uo.bsa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uo_ysa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:tsa.uottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawa.susa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawaesports": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:lecteur_avidesuo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:bioethics.uo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:wiis.uo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uocupibond": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uofreegratuit": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawasustain": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawacampus": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:geegeesrec": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   }
  }
 }

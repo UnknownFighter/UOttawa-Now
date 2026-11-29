@@ -120,9 +120,17 @@ def classify_with_llm(title, body, account_default="other", allowed_ids=None, ca
     if not providers:
         return classify_event(title, body, account_default=account_default, allowed_ids=valid)
 
+    rules = (
+        "Rules:\n"
+        "- Use 'gaming' ONLY for video games, esports, LANs, or tabletop/board-game club play—do NOT use 'gaming' for sports matches or casual icebreaker/group games.\n"
+        "- Use 'sports' for athletics, intramurals, soccer/basketball/hockey, and physical tournaments.\n"
+        "- Use 'wellness' ONLY for mental health, mindfulness, stress relief, counseling, or health/wellbeing initiatives—not general socializing or unrelated events.\n"
+        "- Only pick categories clearly supported by the event; prefer 1 to 3 tags."
+    )
     prompt = (
         f"Pick 1 to 4 categories from [{', '.join(valid)}] that best fit this university club event. "
         "Order from most relevant to least relevant. Output ONLY a JSON array.\n"
+        f"{rules}\n"
         f"Title: {title}\nText: {(body or '')[:1200]}"
     )
 

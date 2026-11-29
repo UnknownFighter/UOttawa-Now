@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:23:18.471035-05:00",
+ "generated_at": "2026-11-29T02:42:40.354963-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -463,6 +463,12 @@
     "avatar": null
    },
    "category": "gaming",
+   "categories": [
+    "gaming",
+    "social",
+    "competitions",
+    "wellness"
+   ],
    "tags": [
     "gaming",
     "social",
@@ -510,12 +516,6 @@
      "is_reel": false,
      "image": "data/posters/b6faa10aef70.jpg"
     }
-   ],
-   "categories": [
-    "gaming",
-    "social",
-    "competitions",
-    "wellness"
    ]
   },
   {
@@ -1463,7 +1463,8 @@
    "tags": [
     "campus",
     "academic",
-    "social"
+    "social",
+    "cultural"
    ],
    "title": {
     "en": "One night only. The whole RwSA family in one room",
@@ -1525,7 +1526,8 @@
    "categories": [
     "campus",
     "academic",
-    "social"
+    "social",
+    "cultural"
    ]
   },
   {
@@ -2200,6 +2202,82 @@
    ]
   },
   {
+   "id": "instagram:DgQrBKGhkyd",
+   "platform": "instagram",
+   "post_id": "DgQrBKGhkyd",
+   "post_url": "https://www.instagram.com/p/DgQrBKGhkyd/",
+   "posted_at": "2026-11-27T21:45:45+00:00",
+   "club": {
+    "handle": "rwsa.uottawa",
+    "name": {
+     "en": "Rwandan Student Association",
+     "fr": "Association des étudiants rwandais"
+    },
+    "acronym": {
+     "en": "RWSA",
+     "fr": "AÉRW"
+    },
+    "avatar": null
+   },
+   "category": "cultural",
+   "categories": [
+    "cultural"
+   ],
+   "tags": [
+    "cultural"
+   ],
+   "title": {
+    "en": "December 2 | 7–9 PM | Lees 142",
+    "fr": "Le 2 décembre | 19 h à 21 h | Lees 142"
+   },
+   "description": {
+    "en": "When you’ve seen our Cultural Hot Seat posters around campus one too many times, take it as your sign to finally come! 👀\nDecember 2 | 7–9 PM | Lees 142\nWe better see you there! 💙🌎",
+    "fr": "Quand tu vois les affiches de notre Cultural Hot Seat partout sur le campus… prends ça comme un signe qu’il faut venir! 👀\nLe 2 décembre | 19 h à 21 h | Lees 142\nOn espère vous y voir! 💙🌎\nDecember 2 | 7–9 PM | Lees 142"
+   },
+   "start": "2026-12-02T19:00:00-05:00",
+   "end": "2026-12-02T21:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 120,
+   "location": {
+    "text": "Lees 142",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/52bfd8d0be33.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DgQrBKGhkyd",
+     "url": "https://www.instagram.com/p/DgQrBKGhkyd/",
+     "posted_at": "2026-11-27T21:45:45+00:00",
+     "is_reel": true,
+     "image": "data/posters/52bfd8d0be33.jpg"
+    },
+    {
+     "id": "instagram:DgTFmc7hKqk",
+     "url": "https://www.instagram.com/p/DgTFmc7hKqk/",
+     "posted_at": "2026-11-28T20:14:31+00:00",
+     "is_reel": true,
+     "image": null
+    }
+   ]
+  },
+  {
    "id": "instagram:DgRJUzHFOuh",
    "platform": "instagram",
    "post_id": "DgRJUzHFOuh",
@@ -2218,11 +2296,13 @@
     "avatar": null
    },
    "category": "study",
+   "categories": [
+    "study",
+    "academic"
+   ],
    "tags": [
     "study",
-    "freebies",
-    "social",
-    "wellness"
+    "academic"
    ],
    "title": {
     "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
@@ -2266,12 +2346,6 @@
      "is_reel": false,
      "image": "data/posters/61a94d42b92a.jpg"
     }
-   ],
-   "categories": [
-    "study",
-    "freebies",
-    "social",
-    "wellness"
    ]
   },
   {
