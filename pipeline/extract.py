@@ -104,7 +104,7 @@ def classify_post(text, account, cfg, title=""):
     """Return ordered list of matching category IDs for a post (up to 4), falling back to account default."""
     valid_list = [c["id"] for c in (cfg.get("categories") or []) if c.get("id")]
     valid = set(valid_list)
-    raw_default = account.get("category") or "other"
+    raw_default = (account or {}).get("category") or "other"
     default_cat = LEGACY_CATEGORY_MAP.get(raw_default, raw_default)
     if valid and default_cat not in valid:
         default_cat = "other" if "other" in valid else next(iter(valid))
@@ -121,6 +121,11 @@ def classify_post(text, account, cfg, title=""):
     )
     cleaned = [LEGACY_CATEGORY_MAP.get(c, c) for c in (tags or [])]
     cleaned = [c for c in dict.fromkeys(cleaned) if not valid or c in valid][:4]
+
+    if default_cat == "spiritual" and (not valid or "spiritual" in valid):
+        cleaned = ["spiritual"] + [c for c in cleaned if c != "spiritual"]
+        cleaned = cleaned[:4]
+
     return cleaned or [default_cat]
 
 
