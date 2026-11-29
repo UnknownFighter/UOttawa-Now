@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:16:02.530736-05:00",
+ "generated_at": "2026-11-29T14:36:30.626968-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -134,9 +134,7 @@
    },
    "category": "academic",
    "tags": [
-    "academic",
-    "study",
-    "workshops"
+    "academic"
    ],
    "title": {
     "en": "Your favorite series is back!",
@@ -214,10 +212,9 @@
     }
    ],
    "categories": [
-    "academic",
-    "study",
-    "workshops"
-   ]
+    "academic"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df5EKrCoZWs",
@@ -239,10 +236,7 @@
    },
    "category": "gaming",
    "tags": [
-    "gaming",
-    "competitions",
-    "sports",
-    "campus"
+    "gaming"
    ],
    "title": {
     "en": "Gaming fans unite!",
@@ -285,79 +279,9 @@
     }
    ],
    "categories": [
-    "gaming",
-    "competitions",
-    "sports",
-    "campus"
-   ]
-  },
-  {
-   "id": "instagram:DgFjbDBl9iO",
-   "platform": "instagram",
-   "post_id": "DgFjbDBl9iO",
-   "post_url": "https://www.instagram.com/p/DgFjbDBl9iO/",
-   "posted_at": "2026-11-23T14:05:13+00:00",
-   "club": {
-    "handle": "uottawacampus",
-    "name": {
-     "en": "uOttawa Campus Life",
-     "fr": "Vie sur le campus uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "academic",
-   "tags": [
-    "academic",
-    "study"
+    "gaming"
    ],
-   "title": {
-    "en": "It’s time to share your thoughts!",
-    "fr": "C’est le moment de partager votre avis!"
-   },
-   "description": {
-    "en": "It’s time to share your thoughts! 📣 Course evaluations are open from November 23 to December 4. Access the platform through the link in our bio, Brightspace, or uoZone.\n✏️ Your feedback helps improve the courses offered at uOttawa.",
-    "fr": "C’est le moment de partager votre avis! 📣 La période d’évaluation des cours est ouverte du 23 novembre au 4 décembre. Accédez à la plateforme via le lien dans notre bio, Brightspace ou uoZone.\n✏️ Vos commentaires contribuent directement à l’amélioration des cours offerts à uOttawa."
-   },
-   "start": "2026-11-23T00:00:00-05:00",
-   "end": "2026-12-04T23:59:00-05:00",
-   "end_date": "2026-12-04",
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/d36eefd542d0.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgFjbDBl9iO",
-     "url": "https://www.instagram.com/p/DgFjbDBl9iO/",
-     "posted_at": "2026-11-23T14:05:13+00:00",
-     "is_reel": false,
-     "image": "data/posters/d36eefd542d0.jpg"
-    }
-   ],
-   "categories": [
-    "academic",
-    "study"
-   ]
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DflNYH3IAeZ",
@@ -377,10 +301,10 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "career",
    "tags": [
-    "networking",
-    "career"
+    "career",
+    "networking"
    ],
    "title": {
     "en": "HEADSHOTS & HANDSHAKES",
@@ -440,9 +364,10 @@
     }
    ],
    "categories": [
-    "networking",
-    "career"
-   ]
+    "career",
+    "networking"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df-8CyugOAt",
@@ -465,15 +390,13 @@
    "category": "gaming",
    "categories": [
     "gaming",
-    "social",
-    "competitions",
-    "wellness"
+    "wellness",
+    "food"
    ],
    "tags": [
     "gaming",
-    "social",
-    "competitions",
-    "wellness"
+    "wellness",
+    "food"
    ],
    "title": {
     "en": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!",
@@ -516,7 +439,8 @@
      "is_reel": false,
      "image": "data/posters/b6faa10aef70.jpg"
     }
-   ]
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgFqRabFbS0",
@@ -538,9 +462,7 @@
    },
    "category": "workshops",
    "tags": [
-    "workshops",
-    "academic",
-    "study"
+    "workshops"
    ],
    "title": {
     "en": "WORKSHOP BEYOND THE BREADBOARD",
@@ -586,10 +508,9 @@
     }
    ],
    "categories": [
-    "workshops",
-    "academic",
-    "study"
-   ]
+    "workshops"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df18bA5oBqN",
@@ -609,12 +530,10 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "social",
    "tags": [
-    "academic",
-    "competitions",
     "social",
-    "food"
+    "competitions"
    ],
    "title": {
     "en": "Think you know Feminist Foreign Policy?",
@@ -660,11 +579,10 @@
     }
    ],
    "categories": [
-    "academic",
-    "competitions",
     "social",
-    "food"
-   ]
+    "competitions"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df-fdFXlDaj",
@@ -684,11 +602,9 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "fundraising",
    "tags": [
-    "food",
-    "social",
-    "freebies"
+    "fundraising"
    ],
    "title": {
     "en": "Join us for our Bake Sale!",
@@ -741,10 +657,9 @@
     }
    ],
    "categories": [
-    "food",
-    "social",
-    "freebies"
-   ]
+    "fundraising"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgDP8zcSQci",
@@ -767,9 +682,7 @@
    "category": "spiritual",
    "tags": [
     "spiritual",
-    "workshops",
-    "wellness",
-    "study"
+    "workshops"
    ],
    "title": {
     "en": "As-salamu alaykum!",
@@ -823,10 +736,9 @@
    ],
    "categories": [
     "spiritual",
-    "workshops",
-    "wellness",
-    "study"
-   ]
+    "workshops"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgLFwKaluRh",
@@ -848,10 +760,7 @@
    },
    "category": "sports",
    "tags": [
-    "sports",
-    "social",
-    "competitions",
-    "campus"
+    "sports"
    ],
    "title": {
     "en": "Dow’s Lake Ducks",
@@ -897,11 +806,9 @@
     }
    ],
    "categories": [
-    "sports",
-    "social",
-    "competitions",
-    "campus"
-   ]
+    "sports"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgHN7C3RTow",
@@ -921,12 +828,11 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "gaming",
    "tags": [
-    "social",
-    "networking",
+    "gaming",
     "food",
-    "gaming"
+    "campus"
    ],
    "title": {
     "en": "uOttawa’s First Dating Club!",
@@ -972,11 +878,11 @@
     }
    ],
    "categories": [
-    "social",
-    "networking",
+    "gaming",
     "food",
-    "gaming"
-   ]
+    "campus"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df-fOLMmMEn",
@@ -999,9 +905,7 @@
    "category": "spiritual",
    "tags": [
     "spiritual",
-    "sports",
-    "competitions",
-    "social"
+    "sports"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1063,10 +967,9 @@
    ],
    "categories": [
     "spiritual",
-    "sports",
-    "competitions",
-    "social"
-   ]
+    "sports"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgIyyl7SHat",
@@ -1086,12 +989,9 @@
     },
     "avatar": null
    },
-   "category": "wellness",
+   "category": "food",
    "tags": [
-    "wellness",
-    "social",
-    "spiritual",
-    "campus"
+    "food"
    ],
    "title": {
     "en": "Take a pause from the busy season and join us for a cozy evening of tea, reflection",
@@ -1134,11 +1034,9 @@
     }
    ],
    "categories": [
-    "wellness",
-    "social",
-    "spiritual",
-    "campus"
-   ]
+    "food"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgKxOpCFQEb",
@@ -1160,10 +1058,7 @@
    },
    "category": "workshops",
    "tags": [
-    "workshops",
-    "academic",
-    "career",
-    "networking"
+    "workshops"
    ],
    "title": {
     "en": "WORKSHOP # 5: OPEN SOURCE!",
@@ -1209,11 +1104,9 @@
     }
    ],
    "categories": [
-    "workshops",
-    "academic",
-    "career",
-    "networking"
-   ]
+    "workshops"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgN4EpCqwj-",
@@ -1233,12 +1126,9 @@
     },
     "avatar": null
    },
-   "category": "activism",
+   "category": "academic",
    "tags": [
-    "activism",
-    "wellness",
-    "academic",
-    "social"
+    "academic"
    ],
    "title": {
     "en": "Think About It Thursday",
@@ -1280,11 +1170,9 @@
     }
    ],
    "categories": [
-    "activism",
-    "wellness",
-    "academic",
-    "social"
-   ]
+    "academic"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Dfvc0d6OOug",
@@ -1304,12 +1192,10 @@
     },
     "avatar": null
    },
-   "category": "arts",
+   "category": "food",
    "tags": [
-    "arts",
-    "fundraising",
     "food",
-    "campus"
+    "fundraising"
    ],
    "title": {
     "en": "The stage is yours!",
@@ -1362,11 +1248,10 @@
     }
    ],
    "categories": [
-    "arts",
-    "fundraising",
     "food",
-    "campus"
-   ]
+    "fundraising"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df0fxufyodQ",
@@ -1388,9 +1273,7 @@
    },
    "category": "academic",
    "tags": [
-    "academic",
-    "study",
-    "campus"
+    "academic"
    ],
    "title": {
     "en": "Join IPPSSA for a guided tour of Canada’s Supreme Court (in its temporary location at the…",
@@ -1436,10 +1319,9 @@
     }
    ],
    "categories": [
-    "academic",
-    "study",
-    "campus"
-   ]
+    "academic"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgBhHWcOERq",
@@ -1461,9 +1343,7 @@
    },
    "category": "campus",
    "tags": [
-    "campus",
-    "academic",
-    "social"
+    "campus"
    ],
    "title": {
     "en": "One night only. The whole RwSA family in one room",
@@ -1523,10 +1403,9 @@
     }
    ],
    "categories": [
-    "campus",
-    "academic",
-    "social"
-   ]
+    "campus"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DfkCeb3xCit",
@@ -1546,12 +1425,10 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "fundraising",
    "tags": [
-    "social",
-    "food",
-    "freebies",
-    "volunteering"
+    "fundraising",
+    "food"
    ],
    "title": {
     "en": "Join us on Friday",
@@ -1603,11 +1480,10 @@
     }
    ],
    "categories": [
-    "social",
-    "food",
-    "freebies",
-    "volunteering"
-   ]
+    "fundraising",
+    "food"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgAuJ_FFMqW",
@@ -1627,12 +1503,11 @@
     },
     "avatar": null
    },
-   "category": "cultural",
+   "category": "food",
    "tags": [
-    "cultural",
-    "social",
     "food",
-    "arts"
+    "social",
+    "cultural"
    ],
    "title": {
     "en": "SAWT AL-SUDAN | صوت السودان",
@@ -1699,11 +1574,11 @@
     }
    ],
    "categories": [
-    "cultural",
-    "social",
     "food",
-    "arts"
-   ]
+    "social",
+    "cultural"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgBLTkTGgRw",
@@ -1723,12 +1598,11 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "food",
    "tags": [
+    "food",
     "academic",
-    "social",
-    "cultural",
-    "food"
+    "social"
    ],
    "title": {
     "en": "It’s time to dive into our November read: Carmilla by J. Sheridan Le Fanu!",
@@ -1781,11 +1655,11 @@
     }
    ],
    "categories": [
+    "food",
     "academic",
-    "social",
-    "cultural",
-    "food"
-   ]
+    "social"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgJVYj7mDkP",
@@ -1809,7 +1683,6 @@
    "tags": [
     "spiritual",
     "workshops",
-    "social",
     "food"
    ],
    "title": {
@@ -1873,9 +1746,9 @@
    "categories": [
     "spiritual",
     "workshops",
-    "social",
     "food"
-   ]
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgP-yvvlfNe",
@@ -1897,8 +1770,7 @@
    },
    "category": "workshops",
    "tags": [
-    "workshops",
-    "academic"
+    "workshops"
    ],
    "title": {
     "en": "WORKSHOP ESPecially Connected!",
@@ -1944,9 +1816,9 @@
     }
    ],
    "categories": [
-    "workshops",
-    "academic"
-   ]
+    "workshops"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgQGoEOvwYy",
@@ -1968,10 +1840,7 @@
    },
    "category": "spiritual",
    "tags": [
-    "spiritual",
-    "cultural",
-    "social",
-    "campus"
+    "spiritual"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -2045,11 +1914,9 @@
     }
    ],
    "categories": [
-    "spiritual",
-    "cultural",
-    "social",
-    "campus"
-   ]
+    "spiritual"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgBBqrdmMqQ",
@@ -2072,9 +1939,7 @@
    "category": "spiritual",
    "tags": [
     "spiritual",
-    "social",
-    "networking",
-    "gaming"
+    "social"
    ],
    "title": {
     "en": "As-salamu alaykum!",
@@ -2121,10 +1986,9 @@
    ],
    "categories": [
     "spiritual",
-    "social",
-    "networking",
-    "gaming"
-   ]
+    "social"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgBYTtXmJiU",
@@ -2147,8 +2011,7 @@
    "category": "spiritual",
    "tags": [
     "spiritual",
-    "social",
-    "cultural"
+    "social"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -2195,9 +2058,9 @@
    ],
    "categories": [
     "spiritual",
-    "social",
-    "cultural"
-   ]
+    "social"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgQrBKGhkyd",
@@ -2273,7 +2136,8 @@
      "is_reel": true,
      "image": null
     }
-   ]
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgRJUzHFOuh",
@@ -2293,14 +2157,12 @@
     },
     "avatar": null
    },
-   "category": "study",
+   "category": "food",
    "categories": [
-    "study",
-    "academic"
+    "food"
    ],
    "tags": [
-    "study",
-    "academic"
+    "food"
    ],
    "title": {
     "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
@@ -2344,7 +2206,8 @@
      "is_reel": false,
      "image": "data/posters/61a94d42b92a.jpg"
     }
-   ]
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgQUjh0oncc",
@@ -2366,10 +2229,7 @@
    },
    "category": "academic",
    "tags": [
-    "academic",
-    "career",
-    "networking",
-    "cultural"
+    "academic"
    ],
    "title": {
     "en": "(English follows)",
@@ -2410,159 +2270,9 @@
     }
    ],
    "categories": [
-    "academic",
-    "career",
-    "networking",
-    "cultural"
-   ]
-  },
-  {
-   "id": "instagram:DgGNBuShj7C",
-   "platform": "instagram",
-   "post_id": "DgGNBuShj7C",
-   "post_url": "https://www.instagram.com/p/DgGNBuShj7C/",
-   "posted_at": "2026-11-23T20:09:35+00:00",
-   "club": {
-    "handle": "uofreegratuit",
-    "name": {
-     "en": "uOttawa Free Store",
-     "fr": "Magasin gratuit de l'uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "freebies",
-   "tags": [
-    "freebies",
-    "sustainability",
-    "campus"
+    "academic"
    ],
-   "title": {
-    "en": "The last day to shop at the Free Store this semester will be",
-    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…"
-   },
-   "description": {
-    "en": "The last day to shop at the Free Store this semester will be December 8th (10 to 2). We will re-open in January! ✨",
-    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à 14h). Nous ré-ouvrirons en janvier ! ✨"
-   },
-   "start": "2026-12-08T10:00:00-05:00",
-   "end": "2026-12-08T14:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 240,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/703ee9ddf815.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgGNL_oBEz3",
-     "url": "https://www.instagram.com/p/DgGNL_oBEz3/",
-     "posted_at": "2026-11-23T20:10:55+00:00",
-     "is_reel": false,
-     "image": null
-    },
-    {
-     "id": "instagram:DgGNBuShj7C",
-     "url": "https://www.instagram.com/p/DgGNBuShj7C/",
-     "posted_at": "2026-11-23T20:09:35+00:00",
-     "is_reel": false,
-     "image": "data/posters/703ee9ddf815.jpg"
-    }
-   ],
-   "categories": [
-    "freebies",
-    "sustainability",
-    "campus"
-   ]
-  },
-  {
-   "id": "instagram:Dfj6PkxCpWp",
-   "platform": "instagram",
-   "post_id": "Dfj6PkxCpWp",
-   "post_url": "https://www.instagram.com/p/Dfj6PkxCpWp/",
-   "posted_at": "2026-11-10T12:30:16+00:00",
-   "club": {
-    "handle": "uofreegratuit",
-    "name": {
-     "en": "uOttawa Free Store",
-     "fr": "Magasin gratuit de l'uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "freebies",
-   "tags": [
-    "freebies",
-    "volunteering",
-    "fundraising",
-    "campus"
-   ],
-   "title": {
-    "en": "Our 2025 Free Store impact report is here!",
-    "fr": "Our 2025 Free Store impact report is here!"
-   },
-   "description": {
-    "en": "Our 2025 Free Store impact report is here! 🎉\n\nHere's a glimpse of what our community achieved through the Free Store last year:\n\n197 volunteers\n1,100 volunteer hours\n10,000+ store visits\n21 tonnes of donations received and redistributed\n15 community organizations and charities partnered with to donate items to\n\nThank you to everyone who volunteered, donated, shopped, and supported the Free Store!",
-    "fr": "Our 2025 Free Store impact report is here! 🎉\n\nHere's a glimpse of what our community achieved through the Free Store last year:\n\n197 volunteers\n1,100 volunteer hours\n10,000+ store visits\n21 tonnes of donations received and redistributed\n15 community organizations and charities partnered with to donate items to\n\nThank you to everyone who volunteered, donated, shopped, and supported the Free Store!"
-   },
-   "start": "2026-12-20T00:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "donation",
-    "amount": null
-   },
-   "languages": [
-    "en"
-   ],
-   "language_note": "maybe_en",
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/95a6a173b9e1.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dfj6PkxCpWp",
-     "url": "https://www.instagram.com/p/Dfj6PkxCpWp/",
-     "posted_at": "2026-11-10T12:30:16+00:00",
-     "is_reel": false,
-     "image": "data/posters/95a6a173b9e1.jpg"
-    }
-   ],
-   "categories": [
-    "freebies",
-    "volunteering",
-    "fundraising",
-    "campus"
-   ]
+   "category_src": "keywords"
   },
   {
    "id": "instagram:Df_oxE2Fm6-",
@@ -2582,12 +2292,9 @@
     },
     "avatar": null
    },
-   "category": "gaming",
+   "category": "social",
    "tags": [
-    "gaming",
-    "social",
-    "arts",
-    "campus"
+    "social"
    ],
    "title": {
     "en": "Need a killer outfit for DUSTED?",
@@ -2630,11 +2337,9 @@
     }
    ],
    "categories": [
-    "gaming",
-    "social",
-    "arts",
-    "campus"
-   ]
+    "social"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DgIgzHxljqw",
@@ -2656,10 +2361,7 @@
    },
    "category": "sports",
    "tags": [
-    "sports",
-    "wellness",
-    "workshops",
-    "campus"
+    "sports"
    ],
    "title": {
     "en": "Take your swimming to the next level this winter with the Learn to Train program!",
@@ -2702,11 +2404,9 @@
     }
    ],
    "categories": [
-    "sports",
-    "wellness",
-    "workshops",
-    "campus"
-   ]
+    "sports"
+   ],
+   "category_src": "keywords"
   },
   {
    "id": "instagram:DfFdpRlof_Z",
@@ -2729,9 +2429,8 @@
    "category": "career",
    "tags": [
     "career",
-    "gaming",
     "cultural",
-    "academic"
+    "gaming"
    ],
    "title": {
     "en": "Hello everyone! For stage two in our work with Gen.G",
@@ -2785,10 +2484,10 @@
    ],
    "categories": [
     "career",
-    "gaming",
     "cultural",
-    "academic"
-   ]
+    "gaming"
+   ],
+   "category_src": "keywords"
   }
  ]
 }
