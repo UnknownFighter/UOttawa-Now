@@ -3,7 +3,7 @@ import re
 from datetime import datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from . import dates, details
+from . import categorize, dates, details, llm_classify
 from . import terms as terms_mod
 from .translate import translate
 
@@ -100,27 +100,59 @@ def club_names(account):
     return {"name": pick("name"), "acronym": pick("acronym")}
 
 
-def classify_post(text, account, cfg):
+def classify_post(text, account, cfg, title=""):
     """Return ordered list of matching category IDs for a post (up to 4), falling back to account default."""
-    valid = {c["id"] for c in (cfg.get("categories") or []) if c.get("id")}
+    valid_list = [c["id"] for c in (cfg.get("categories") or []) if c.get("id")]
+    valid = set(valid_list)
     raw_default = account.get("category") or "other"
     default_cat = LEGACY_CATEGORY_MAP.get(raw_default, raw_default)
     if valid and default_cat not in valid:
         default_cat = "other" if "other" in valid else next(iter(valid))
 
-    scores = {}
-    for cat_id, rx in CATEGORY_KEYWORDS.items():
-        if valid and cat_id not in valid:
-            continue
-        hits = len(rx.findall(text or ""))
-        if hits:
-            scores[cat_id] = hits
+    allowed = [cid for cid in categorize.CATEGORY_SPECS if not valid or cid in valid]
+    if "other" not in allowed and (not valid or "other" in valid):
+        allowed.append("other")
 
-    if not scores:
-        return [default_cat]
+    tags = llm_classify.classify_with_llm(
+        title=title,
+        body=text or "",
+        account_default=default_cat,
+        allowed_ids=allowed,
+    )
+    cleaned = [LEGACY_CATEGORY_MAP.get(c, c) for c in (tags or [])]
+    cleaned = [c for c in dict.fromkeys(cleaned) if not valid or c in valid][:4]
+    return cleaned or [default_cat]
 
-    ranked = [cat_id for cat_id, _ in sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))]
-    return ranked[:4]
+
+def apply_event_overrides(ev, cfg):
+    """Apply manual overrides from config.yaml keyed by event id or post_url."""
+    overrides = cfg.get("overrides") or {}
+    if not isinstance(overrides, dict) or not ev:
+        return ev
+
+    ov = overrides.get(ev.get("id")) or overrides.get(ev.get("post_url"))
+    if not isinstance(ov, dict):
+        return ev
+
+    if ov.get("hidden") is True:
+        return None
+
+    for key in ("title", "description", "location", "start", "end", "end_date", "cost", "status", "image"):
+        if key in ov and ov[key] is not None:
+            if key in ("title", "description") and isinstance(ov[key], str):
+                ev[key] = {"en": ov[key], "fr": ov[key]}
+            else:
+                ev[key] = ov[key]
+
+    if "categories" in ov and isinstance(ov["categories"], list) and ov["categories"]:
+        cats = [LEGACY_CATEGORY_MAP.get(c, c) for c in ov["categories"] if isinstance(c, str)]
+        cats = list(dict.fromkeys(cats))[:4]
+        if cats:
+            ev["categories"] = cats
+            ev["tags"] = cats
+            ev["category"] = cats[0]
+
+    return ev
 
 
 def _is_non_event(text, has_time, has_location):
@@ -227,9 +259,9 @@ def build_event(post, ocr_text, account, terms, cfg):
             else:
                 title_en, desc_en = tt or title, dd or desc
 
-    categories = classify_post(raw, account, cfg)
+    categories = classify_post(raw, account, cfg, title=title)
 
-    return {
+    event = {
         "id": f"{post.platform}:{post.post_id}",
         "platform": post.platform, "post_id": post.post_id, "post_url": post.url,
         "posted_at": post.taken_at.isoformat(),
@@ -247,3 +279,4 @@ def build_event(post, ocr_text, account, terms, cfg):
         "recurrence": recurrence, "dependency": dep or None,
         "updates": [], "status": "active", "image": None, "is_reel": post.is_video, "posts": [],
     }
+    return apply_event_overrides(event, cfg)

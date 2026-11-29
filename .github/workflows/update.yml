@@ -39,6 +39,9 @@ jobs:
         run: python -c "import instaloader, inspect; print(instaloader.__version__, '| patched:', 'get_page_data' in inspect.getsource(instaloader.Post._obtain_metadata))"
 
       - name: Scrape, OCR, extract events        # no passwords or tokens needed
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python -m pipeline.run
 
       - name: Save new data to the repository

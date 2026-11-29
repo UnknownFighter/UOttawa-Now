@@ -156,11 +156,23 @@ def main(demo=False):
             ev.get("description", {}).get("fr"),
             saved_post.get("ocr"),
         ]))
-        cats = extract.classify_post(text_blob, acct or {"category": ev.get("category", "other")}, cfg)
+        title_text = ev.get("title", {}).get("en") or ev.get("title", {}).get("fr") or ""
+        cats = extract.classify_post(
+            text_blob,
+            acct or {"category": ev.get("category", "other")},
+            cfg,
+            title=title_text,
+        )
         ev["categories"] = cats
         ev["tags"] = cats
         ev["category"] = cats[0]
     events = storage.prune(merge_events(ctx["events"]), now, cfg, tz)
+    overridden = {}
+    for eid, ev in events.items():
+        fixed = extract.apply_event_overrides(ev, cfg)
+        if fixed is not None:
+            overridden[fixed["id"]] = fixed
+    events = overridden
     payload = storage.public_payload(events, cfg, now)
     if demo:
         storage.write_json(ROOT / "site" / "data" / "events.demo.json", payload)

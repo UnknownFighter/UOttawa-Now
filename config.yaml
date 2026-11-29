@@ -7,68 +7,79 @@ posts_first_run: 15      # posts fetched the very first time an account is scrap
 missed_days: 7           # how long past events stay in the "Missed" tab
 upcoming_days: 31        # how far ahead the site shows events
 
-# Categories shown in the filter menu. 'religion' is hidden by default (handled in site/app.js).
+# Categories shown in the filter menu. 'spiritual' is hidden by default (handled in site/app.js).
 categories:
-  - {id: sustainability, en: Sustainability, fr: Développement durable}
-  - {id: campus, en: Campus life, fr: Vie sur le campus}
-  - {id: academic, en: Academic, fr: Études}
-  - {id: workshops, en: Workshops, fr: Ateliers}
-  - {id: networking, en: Networking, fr: Réseautage}
-  - {id: social, en: Social, fr: Social}
-  - {id: cultural, en: Cultural, fr: Culturel}
-  - {id: arts, en: Arts, fr: Arts}
-  - {id: sports, en: Sports, fr: Sports}
-  - {id: gaming, en: Gaming, fr: Jeux vidéo & société}
-  - {id: outdoors, en: Outdoors, fr: Plein air}
-  - {id: wellness, en: Wellness, fr: Bien-être}
-  - {id: volunteering, en: Volunteering, fr: Bénévolat}
-  - {id: fundraising, en: Fundraising, fr: Collecte de fonds}
-  - {id: activism, en: Activism, fr: Activisme}
-  - {id: competitions, en: Competitions, fr: Compétitions}
-  - {id: food, en: Food, fr: Nourriture}
-  - {id: spiritual, en: Spiritual, fr: Spirituel}
-  - {id: other, en: Other, fr: Autre}
+  - {id: study,          en: Study Groups,          fr: Groupes d'étude}
+  - {id: academic,       en: Academic,              fr: Études}
+  - {id: workshops,      en: Workshops,             fr: Ateliers}
+  - {id: career,         en: Career,                fr: Carrière}
+  - {id: networking,     en: Networking,            fr: Réseautage}
+  - {id: social,         en: Social,                fr: Social}
+  - {id: cultural,       en: Cultural,              fr: Culturel}
+  - {id: arts,           en: Arts,                  fr: Arts}
+  - {id: sports,         en: Sports,                fr: Sports}
+  - {id: gaming,         en: Gaming,                fr: Jeux}
+  - {id: outdoors,       en: Outdoors,              fr: Plein air}
+  - {id: wellness,       en: Wellness,              fr: Bien-être}
+  - {id: sustainability, en: Sustainability,        fr: Développement durable}
+  - {id: volunteering,   en: Volunteering,          fr: Bénévolat}
+  - {id: fundraising,    en: Fundraising,           fr: Collecte de fonds}
+  - {id: activism,       en: Activism,              fr: Activisme}
+  - {id: competitions,   en: Competitions,          fr: Compétitions}
+  - {id: food,           en: Food,                  fr: Nourriture}
+  - {id: freebies,       en: Freebies,              fr: Gratuités}
+  - {id: spiritual,      en: Spiritual,             fr: Spirituel}
+  - {id: campus,         en: Campus,                fr: Campus}
+  - {id: other,          en: Other,                 fr: Autre}
 
 # ------------------------------------------------------------
 #  ACCOUNTS. To add one, copy a line and change the handle.
 #  handle   = account name without the @
-#  category = one of the ids above (my best guess - PLEASE CHECK each one)
-#  name_en/name_fr = FULL club name in each language (TODO: fill in)
-#  acronym_en/acronym_fr = club acronym in each language (TODO: fill in)
+#  category = one of the ids above (fallback when no keywords/LLM tags match)
+#  name_en/name_fr = FULL club name in each language
+#  acronym_en/acronym_fr = club acronym in each language
 #  Until filled in, the site shows "@handle" as the club name.
 # ------------------------------------------------------------
 accounts:
   instagram:
-  - {handle: uo.ebc,                    category: networking, name_en: "Engineering Business Club", name_fr: "Club de génie et commerce", acronym_en: "UOEBC", acronym_fr: "CGCUO"}
-  - {handle: mtlbsauo,                  category: culture,    name_en: "MATLAB Student Ambassador at uOttawa", name_fr: "Ambassadeur Étudiante de MATLAB à l'uOttawa", acronym_en: "", acronym_fr: ""}
-  - {handle: rwsa.uottawa,              category: culture,    name_en: "Rwandan Student Association", name_fr: "Association des étudiants rwandais", acronym_en: "RWSA", acronym_fr: "AÉRW"}
-  - {handle: nsbeuottawa,               category: networking, name_en: "uOttawa chapter of the National Society of Black Engineers", name_fr: "Société nationale des ingénieurs noirs chapitre de l'uOttawa", acronym_en: "NSBE", acronym_fr: "SNIN"}
-  - {handle: uossa.aesuo,               category: culture,    name_en: "University of Ottawa Senegalese Student Association", name_fr: "Association des étudiants sénégalais de l’Université d’Ottawa", acronym_en: "UOSSA", acronym_fr: "AESUO"}
-  - {handle: maison_i_house,            category: culture,    name_en: "The International House UOSU", name_fr: "La Maison internationale de l'UOSU", acronym_en: "", acronym_fr: ""}
-  - {handle: ieeeuottawa,               category: networking, name_en: "IEEE uOttawa Student Branch", name_fr: "Branche étudiante IEEE de l'uOttawa", acronym_en: "IEEE", acronym_fr: ""}
-  - {handle: uottawa_essaeg,            category: academic,   name_en: "uOttawa Engineering Student Society", name_fr: "Association des étudiant(e)s en génie d’uOttawa", acronym_en: "ESS", acronym_fr: "AÉG"}
-  - {handle: genie_engineering_uottawa, category: academic,   name_en: "Official account of the Faculty of Engineering", name_fr: "Compte officiel de la Faculté de génie", acronym_en: "uOttawa Engineering", acronym_fr: "uOttawa Génie"}
-  - {handle: uomsa.aemuo,               category: religion,   name_en: "uOttawa Muslim Students Association", name_fr: "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa", acronym_en: "uOMSA", acronym_fr: "AÉMuO"}
-  - {handle: aeeippssa.uo,              category: academic,   name_en: "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa", name_fr: "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa", acronym_en: "IPPSSA", acronym_fr: "AÉÉIP"}
-  - {handle: food_bank_aliment,         category: food,       name_en: "Food Bank", name_fr: "Banque alimentaire", acronym_en: "", acronym_fr: ""}
-  - {handle: uo.bsa,                    category: culture,    name_en: "uOttawa Balkan Students’ Association", name_fr: "Association des étudiants des Balkans de l’Université d’Ottawa", acronym_en: "UOBSA", acronym_fr: ""}
-  - {handle: uo_ysa,                    category: culture,    name_en: "Yemeni Students Association", name_fr: "Association des étudiants yéménites", acronym_en: "YSA", acronym_fr: "YSA"}
-  - {handle: tsa.uottawa,               category: culture,    name_en: "Tunisian Students Association", name_fr: "Association Étudiantes Tunisienne", acronym_en: "UOTSA", acronym_fr: "AETUO"}
-  - {handle: uottawa.susa,              category: culture,    name_en: "Sudanese Students Association", name_fr: "Association des étudiants soudanais", acronym_en: "SUSA", acronym_fr: "AÉS"}
-  - {handle: uottawaesports,            category: gaming,     name_en: "uOttawa Esports", name_fr: "Esports uOttawa", acronym_en: "", acronym_fr: ""}
-  - {handle: lecteur_avidesuo,          category: culture,    name_en: "Avid Readers Club", name_fr: "Club des lecteurs avides", acronym_en: "", acronym_fr: ""}
-  - {handle: bioethics.uo,              category: academic,   name_en: "uOttawa Bioethics Society", name_fr: "Société de bioéthique de l'uOttawa", acronym_en: "", acronym_fr: ""}
-  - {handle: wiis.uo,                   category: academic,   name_en: "Women in International Security uOttawa", name_fr: "Femmes en sécurité internationale uOttawa", acronym_en: "WIIS", acronym_fr: ""}
-  - {handle: uocupibond,                category: social,     name_en: "Cupibond uOttawa", name_fr: "Cupibond uOttawa", acronym_en: "", acronym_fr: ""}
-  - {handle: uofreegratuit,             category: sustainability, name_en: "uOttawa Free Store", name_fr: "Magasin gratuit de l'uOttawa", acronym_en: "", acronym_fr: ""}
+  - {handle: uo.ebc,                    category: networking,     name_en: "Engineering Business Club", name_fr: "Club de génie et commerce", acronym_en: "UOEBC", acronym_fr: "CGCUO"}
+  - {handle: mtlbsauo,                  category: workshops,      name_en: "MATLAB Student Ambassador at uOttawa", name_fr: "Ambassadeur Étudiante de MATLAB à l'uOttawa", acronym_en: "", acronym_fr: ""}
+  - {handle: rwsa.uottawa,              category: cultural,       name_en: "Rwandan Student Association", name_fr: "Association des étudiants rwandais", acronym_en: "RWSA", acronym_fr: "AÉRW"}
+  - {handle: nsbeuottawa,               category: networking,     name_en: "uOttawa chapter of the National Society of Black Engineers", name_fr: "Société nationale des ingénieurs noirs chapitre de l'uOttawa", acronym_en: "NSBE", acronym_fr: "SNIN"}
+  - {handle: uossa.aesuo,               category: cultural,       name_en: "University of Ottawa Senegalese Student Association", name_fr: "Association des étudiants sénégalais de l’Université d’Ottawa", acronym_en: "UOSSA", acronym_fr: "AESUO"}
+  - {handle: maison_i_house,            category: cultural,       name_en: "The International House UOSU", name_fr: "La Maison internationale de l'UOSU", acronym_en: "", acronym_fr: ""}
+  - {handle: ieeeuottawa,               category: networking,     name_en: "IEEE uOttawa Student Branch", name_fr: "Branche étudiante IEEE de l'uOttawa", acronym_en: "IEEE", acronym_fr: ""}
+  - {handle: uottawa_essaeg,            category: academic,       name_en: "uOttawa Engineering Student Society", name_fr: "Association des étudiant(e)s en génie d’uOttawa", acronym_en: "ESS", acronym_fr: "AÉG"}
+  - {handle: genie_engineering_uottawa, category: academic,       name_en: "Official account of the Faculty of Engineering", name_fr: "Compte officiel de la Faculté de génie", acronym_en: "uOttawa Engineering", acronym_fr: "uOttawa Génie"}
+  - {handle: uomsa.aemuo,               category: spiritual,      name_en: "uOttawa Muslim Students Association", name_fr: "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa", acronym_en: "uOMSA", acronym_fr: "AÉMuO"}
+  - {handle: aeeippssa.uo,              category: academic,       name_en: "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa", name_fr: "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa", acronym_en: "IPPSSA", acronym_fr: "AÉÉIP"}
+  - {handle: food_bank_aliment,         category: food,           name_en: "Food Bank", name_fr: "Banque alimentaire", acronym_en: "", acronym_fr: ""}
+  - {handle: uo.bsa,                    category: cultural,       name_en: "uOttawa Balkan Students’ Association", name_fr: "Association des étudiants des Balkans de l’Université d’Ottawa", acronym_en: "UOBSA", acronym_fr: ""}
+  - {handle: uo_ysa,                    category: cultural,       name_en: "Yemeni Students Association", name_fr: "Association des étudiants yéménites", acronym_en: "YSA", acronym_fr: "YSA"}
+  - {handle: tsa.uottawa,               category: cultural,       name_en: "Tunisian Students Association", name_fr: "Association Étudiantes Tunisienne", acronym_en: "UOTSA", acronym_fr: "AETUO"}
+  - {handle: uottawa.susa,              category: cultural,       name_en: "Sudanese Students Association", name_fr: "Association des étudiants soudanais", acronym_en: "SUSA", acronym_fr: "AÉS"}
+  - {handle: uottawaesports,            category: gaming,         name_en: "uOttawa Esports", name_fr: "Esports uOttawa", acronym_en: "", acronym_fr: ""}
+  - {handle: lecteur_avidesuo,          category: arts,           name_en: "Avid Readers Club", name_fr: "Club des lecteurs avides", acronym_en: "", acronym_fr: ""}
+  - {handle: bioethics.uo,              category: academic,       name_en: "uOttawa Bioethics Society", name_fr: "Société de bioéthique de l'uOttawa", acronym_en: "", acronym_fr: ""}
+  - {handle: wiis.uo,                   category: academic,       name_en: "Women in International Security uOttawa", name_fr: "Femmes en sécurité internationale uOttawa", acronym_en: "WIIS", acronym_fr: ""}
+  - {handle: uocupibond,                category: social,         name_en: "Cupibond uOttawa", name_fr: "Cupibond uOttawa", acronym_en: "", acronym_fr: ""}
+  - {handle: uofreegratuit,             category: freebies,       name_en: "uOttawa Free Store", name_fr: "Magasin gratuit de l'uOttawa", acronym_en: "", acronym_fr: ""}
   - {handle: uottawasustain,            category: sustainability, name_en: "uOttawa Sustainability", name_fr: "Développement durable uOttawa", acronym_en: "", acronym_fr: ""}
-  - {handle: uottawacampus,             category: campus,     name_en: "uOttawa Campus Life", name_fr: "Vie sur le campus uOttawa", acronym_en: "", acronym_fr: ""}
-  - {handle: geegeesrec,                category: sports,     name_en: "Gee-Gees Recreation", name_fr: "Loisirs Gee-Gees", acronym_en: "", acronym_fr: ""}
+  - {handle: uottawacampus,             category: campus,         name_en: "uOttawa Campus Life", name_fr: "Vie sur le campus uOttawa", acronym_en: "", acronym_fr: ""}
+  - {handle: geegeesrec,                category: sports,         name_en: "Gee-Gees Recreation", name_fr: "Loisirs Gee-Gees", acronym_en: "", acronym_fr: ""}
 
   # >>> TIKTOK ACCOUNTS GO HERE (same format as above). Example:
   # tiktok:
   #   - {handle: some_club, category: sports, name_en: "", name_fr: "", acronym_en: "", acronym_fr: ""}
   tiktok: []
+
+# ------------------------------------------------------------
+#  Manual event overrides (always win after scraping & merging).
+#  Key by event id ("instagram:POST_ID") or full post_url.
+#  Supported fields: categories, image, title, description,
+#  location, start, end, end_date, cost, status, hidden.
+# ------------------------------------------------------------
+overrides: {}
 
 # ------------------------------------------------------------
 #  Term dates. The pipeline tries to read them from the uOttawa page twice a year.
