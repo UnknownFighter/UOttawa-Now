@@ -7,15 +7,23 @@ from . import categorize, dates, details, llm_classify
 from . import terms as terms_mod
 from .translate import translate
 
-NON_EVENT_RE = re.compile(
-    r"\b(?:"
-    r"recap|that'?s a wrap|throwback|highlight reel|thank you for coming|thanks for coming|"
-    r"thank you to everyone who (?:came|joined|attended)|thanks to everyone who (?:came|joined|attended)|"
-    r"course evaluation(?:s)?|student evaluation(?:s)?|fill out your evaluation(?:s)?|"
-    r"evaluation(?:s)? de cours|bilan|retrospective|rétrospective"
-    r")\b",
-    re.I,
-)
+# Posts that are announcements, not events: recaps, reports, service notices, surveys, course evaluations.
+# Checked on the normalised text (lowercase, no accents), BEFORE anything is sent to the LLM, and again on saved events.
+NON_EVENT_RE = re.compile(r"\b(?:" + "|".join([
+    # recaps and reports
+    r"recap", r"throwback", r"that'?s a wrap", r"highlight reel", r"year in review", r"retrospective", r"bilan",
+    r"(?:impact|annual|year[- ]end|activity) report", r"rapport (?:d'impact|annuel|d'activites)",
+    r"thank(?:s| you) (?:so much )?(?:for coming|to everyone who|to all who)", r"merci d'etre (?:venus|venues|venu)",
+    r"winners? (?:are|is|announced)", r"results are (?:in|out)", r"resultats (?:sont|du)",
+    # service notices: last day, closed until, new hours
+    r"last day to (?:shop|visit|pick ?up|drop ?off|donate|use)", r"derniere (?:journee|chance) pour",
+    r"clos(?:e|es|ed|ing) until", r"closed for (?:the )?(?:holidays?|winter|break|semester|summer|reading week|exams?)",
+    r"will re-?open", r"re-?open(?:s|ing)? (?:in|on)", r"new (?:opening )?hours", r"holiday hours",
+    r"ferm(?:e|ee|es|ees) (?:jusqu|pour)", r"rouvrira", r"reouvr",
+    # platform / admin reminders
+    r"course evaluations?", r"student evaluations?", r"evaluate your courses", r"evaluations? de cours", r"evaluez vos cours",
+    r"survey", r"sondage", r"questionnaire",
+]) + r")\b")
 
 LEGACY_CATEGORY_MAP = {
     "religion": "spiritual",
@@ -164,8 +172,8 @@ def apply_event_overrides(ev, cfg):
 
 
 def _is_non_event(text, has_time, has_location):
-    """Skip recaps and course evaluations unless there is both a specific time and a location."""
-    if not NON_EVENT_RE.search(text or ""):
+    """True for announcements. A real event stays only when the post gives BOTH a specific time and a place."""
+    if not NON_EVENT_RE.search(dates.norm(text or "")):
         return False
     return not (has_time and has_location)
 

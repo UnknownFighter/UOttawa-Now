@@ -18,7 +18,8 @@ const T = {
     only_en: "This event is only offered in English.", only_fr: "This event is only offered in French.",
     maybe_en: "This event may be geared toward English speakers", maybe_fr: "This event may be geared toward French speakers",
     translated_en: "Automatically translated from French.", translated_fr: "Automatically translated from English.",
-    weekly: "Repeats weekly until {d}.", biweekly: "Repeats every two weeks until {d}.",
+    weekly: "Weekly until {d}.", weekly_assumed: "Weekly until {d} (end date assumed).",
+    biweekly: "Every 2 weeks until {d}.", biweekly_assumed: "Every 2 weeks until {d} (end date assumed).",
     assumed: "The post did not give an end date, so we assumed it ends with the school year ({d}).",
     unclear: "Only the date was clear in the post – see the original post for the rest.",
     view_post: "View original post ↗", last_updated: "Last updated", demo: "DEMO DATA – not real events.",
@@ -39,7 +40,8 @@ const T = {
     only_en: "Cet événement est offert en anglais seulement.", only_fr: "Cet événement est offert en français seulement.",
     maybe_en: "Cet événement semble s'adresser à un public anglophone", maybe_fr: "Cet événement semble s'adresser à un public francophone",
     translated_en: "Traduit automatiquement du français.", translated_fr: "Traduit automatiquement de l'anglais.",
-    weekly: "Se répète chaque semaine jusqu'au {d}.", biweekly: "Se répète toutes les deux semaines jusqu'au {d}.",
+    weekly: "Chaque semaine jusqu'au {d}.", weekly_assumed: "Chaque semaine jusqu'au {d} (date de fin présumée).",
+    biweekly: "Aux 2 semaines jusqu'au {d}.", biweekly_assumed: "Aux 2 semaines jusqu'au {d} (date de fin présumée).",
     assumed: "La publication ne donnait pas de date de fin; nous supposons qu'il se termine avec l'année scolaire ({d}).",
     unclear: "Seule la date était claire dans la publication – voir la publication d'origine pour le reste.",
     view_post: "Voir la publication d'origine ↗", last_updated: "Dernière mise à jour", demo: "DONNÉES DE DÉMO – ce ne sont pas de vrais événements.",
@@ -182,9 +184,7 @@ function card(i) {
   const place = ev.location ? (ev.location.online ? t("online") + (ev.location.text !== "Online" ? " – " + esc(ev.location.text) : "") : esc(ev.location.text)) : t("loc_unknown");
   const notes = [];
   if (rec) {
-    let rNote = t(rec.freq, { d: fDay(rec.until) });
-    if (rec.until_assumed) rNote += " " + t("assumed", { d: fDay(rec.until) });
-    notes.push(rNote);
+    notes.push(t(rec.until_assumed ? rec.freq + "_assumed" : rec.freq, { d: fDay(rec.until) }));   // ONE short note
   }
   if (ev.language_note) notes.push(t(ev.language_note));
   if (ev.translated_from) notes.push(t("translated_" + L));
@@ -225,8 +225,9 @@ function card(i) {
 
 // Description box: first 5 lines, then "… Show more" right after the last word (full text when expanded).
 const MAX_LINES = 5;
-function fitDescriptions() {
-  document.querySelectorAll(".desc").forEach((el) => {
+function fitDescriptions() { document.querySelectorAll(".desc").forEach(fitOne); }
+function fitOne(el) {
+  {
     const id = el.dataset.id, full = el.dataset.full;
     const btn = (k) => `<button class="more" data-more="${esc(id)}">${t(k)}</button>`;
     el.innerHTML = esc(full);
@@ -243,7 +244,7 @@ function fitDescriptions() {
     }
     const cut = full.slice(0, lo), k = Math.max(cut.lastIndexOf(" "), cut.lastIndexOf("\n"));
     el.innerHTML = build(k > lo * 0.6 ? k : lo);                    // prefer to cut between words
-  });
+  }
 }
 let resizeTimer;
 window.addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(fitDescriptions, 150); });
@@ -292,7 +293,13 @@ document.addEventListener("click", (e) => {
   if (b.dataset.lang) { state.lang = b.dataset.lang; store.set("lang", state.lang); }
   else if (b.dataset.mode) { state.mode = b.dataset.mode; store.set("mode", state.mode); }
   else if (b.dataset.tab) { state.tab = b.dataset.tab; }
-  else if (b.dataset.more) { const id = b.dataset.more; state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id); }
+  else if (b.dataset.more) {                    // only this card changes: no full redraw, so the page does not jump
+    const id = b.dataset.more, box = b.closest(".desc"), card = b.closest(".card");
+    state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id);
+    fitOne(box);
+    if (!state.expanded.has(id) && card && card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: "start" });
+    return;
+  }
   else if (b.id === "filterBtn") {
     const p = $("#filterPanel"); p.hidden = !p.hidden; b.setAttribute("aria-expanded", String(!p.hidden)); return;
   } else return;
@@ -312,6 +319,6 @@ fetch(DEMO ? "data/events.demo.json" : "data/events.json", { cache: "no-cache" }
     DATA = { upcoming_ms: 31 * 864e5, missed_ms: 7 * 864e5, categories: [], events: [], ...d };
     TZ = DATA.timezone || TZ;
     render();
-    setInterval(render, 60000);                  // keep "happening now" fresh
+    setInterval(() => { const y = window.scrollY; render(); window.scrollTo(0, y); }, 60000);                  // keep "happening now" fresh
   })
   .catch(() => { $("#list").innerHTML = `<div class="empty">${t("load_error")}</div>`; });

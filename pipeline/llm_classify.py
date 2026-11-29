@@ -22,7 +22,7 @@ PROMPT_VERSION = "v2"      # change when you edit the prompt or the hints below:
 MAX_TAGS = 3
 MAX_BODY_CHARS = 900       # the first lines of a caption say what the event is; more text just costs tokens
 MAX_CACHE_ENTRIES = 3000
-CALL_BUDGET = int(os.getenv("LLM_MAX_CALLS", "80"))        # LLM requests allowed per run
+CALL_BUDGET = int(os.getenv("LLM_MAX_CALLS", "45"))        # LLM requests allowed per run
 MIN_INTERVAL = {                                            # seconds between two calls to the same provider
     "groq": float(os.getenv("GROQ_MIN_INTERVAL", "9")),     # 8,000 tokens/min on the free plan, ~1,000 tokens per call
     "openrouter": float(os.getenv("OPENROUTER_MIN_INTERVAL", "4")),   # free models: 20 requests/min

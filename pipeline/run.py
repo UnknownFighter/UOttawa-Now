@@ -143,6 +143,17 @@ def main(demo=False):
 
     # club avatars + categories + prune + write
     valid_ids = {c["id"] for c in (cfg.get("categories") or [])}
+    removed = 0
+    for eid in list(ctx["events"]):                   # entries saved by older runs that are really announcements
+        e = ctx["events"][eid]                        # (also saves LLM tokens: they are never classified)
+        blob = "\n".join(filter(None, [e.get("title", {}).get("en"), e.get("title", {}).get("fr"),
+                                       e.get("description", {}).get("en"), e.get("description", {}).get("fr"),
+                                       ctx["posts"].get(eid, {}).get("ocr")]))
+        if extract._is_non_event(blob, not e.get("date_only"), bool(e.get("location"))):
+            del ctx["events"][eid]
+            removed += 1
+    if removed:
+        print(f"removed {removed} saved entries that are announcements, not events")
     for ev in ctx["events"].values():
         f = avatars / f"{ev['club']['handle']}.jpg"
         ev["club"]["avatar"] = f"data/avatars/{ev['club']['handle']}.jpg" if f.exists() else None
