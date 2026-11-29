@@ -103,6 +103,9 @@ function instances(now) {
   const up = [], missed = [], today = dayKey(now);
   for (const ev of DATA.events) {
     const cats = eventCats(ev);
+    const hasSpiritual = cats.includes("spiritual") || cats.includes("religion");
+    const spiritualHidden = state.hidden.has("spiritual") || state.hidden.has("religion");
+    if (hasSpiritual && spiritualHidden) continue;
     if (cats.every((c) => state.hidden.has(c))) continue;
     const dl = ev.dependency && ev.dependency.deadline;
     if (dl && now > endOfDay(dl)) continue;       // sign-up window closed -> nothing to act on
