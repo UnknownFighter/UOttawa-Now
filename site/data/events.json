@@ -1,21 +1,16 @@
 {
- "generated_at": "2026-11-28T16:06:57.473885-05:00",
+ "generated_at": "2026-11-28T23:43:30.982461-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
-   "id": "sports",
-   "en": "Sports",
-   "fr": "Sports"
+   "id": "sustainability",
+   "en": "Sustainability",
+   "fr": "Développement durable"
   },
   {
-   "id": "food",
-   "en": "Food",
-   "fr": "Nourriture"
-  },
-  {
-   "id": "networking",
-   "en": "Networking",
-   "fr": "Réseautage"
+   "id": "campus",
+   "en": "Campus life",
+   "fr": "Vie sur le campus"
   },
   {
    "id": "academic",
@@ -23,9 +18,14 @@
    "fr": "Études"
   },
   {
-   "id": "culture",
-   "en": "Culture",
-   "fr": "Culture"
+   "id": "workshops",
+   "en": "Workshops",
+   "fr": "Ateliers"
+  },
+  {
+   "id": "networking",
+   "en": "Networking",
+   "fr": "Réseautage"
   },
   {
    "id": "social",
@@ -33,9 +33,64 @@
    "fr": "Social"
   },
   {
-   "id": "religion",
-   "en": "Religion",
-   "fr": "Religion"
+   "id": "cultural",
+   "en": "Cultural",
+   "fr": "Culturel"
+  },
+  {
+   "id": "arts",
+   "en": "Arts",
+   "fr": "Arts"
+  },
+  {
+   "id": "sports",
+   "en": "Sports",
+   "fr": "Sports"
+  },
+  {
+   "id": "gaming",
+   "en": "Gaming",
+   "fr": "Jeux vidéo & société"
+  },
+  {
+   "id": "outdoors",
+   "en": "Outdoors",
+   "fr": "Plein air"
+  },
+  {
+   "id": "wellness",
+   "en": "Wellness",
+   "fr": "Bien-être"
+  },
+  {
+   "id": "volunteering",
+   "en": "Volunteering",
+   "fr": "Bénévolat"
+  },
+  {
+   "id": "fundraising",
+   "en": "Fundraising",
+   "fr": "Collecte de fonds"
+  },
+  {
+   "id": "activism",
+   "en": "Activism",
+   "fr": "Activisme"
+  },
+  {
+   "id": "competitions",
+   "en": "Competitions",
+   "fr": "Compétitions"
+  },
+  {
+   "id": "food",
+   "en": "Food",
+   "fr": "Nourriture"
+  },
+  {
+   "id": "spiritual",
+   "en": "Spiritual",
+   "fr": "Spirituel"
   },
   {
    "id": "other",
@@ -140,72 +195,9 @@
      "is_reel": true,
      "image": "data/posters/cb2e3e4da5c7.jpg"
     }
-   ]
-  },
-  {
-   "id": "instagram:Dfxp4eiuRbb",
-   "platform": "instagram",
-   "post_id": "Dfxp4eiuRbb",
-   "post_url": "https://www.instagram.com/p/Dfxp4eiuRbb/",
-   "posted_at": "2026-11-15T20:38:22+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "networking",
-   "tags": [
-    "networking"
    ],
-   "title": {
-    "en": "LARUS POKER BOT HACKATHON!",
-    "fr": "LARUS POKER BOT HACKATHON!"
-   },
-   "description": {
-    "en": "♠️ LARUS POKER BOT HACKATHON! ♥️\nThink you can code a winning poker strategy? 🃏 Join IEEE uOttawa x LARUS Technologies for a full day of coding, strategy, and competition!\nBuild your own poker bot, develop a `decide()` function, and put your creation to the test in a live tournament!\n🏆 $750 IN PRIZES! Plus, special prizes for the most creative strategies!\n👥 Teams of 1–2 people\n🔗 Link in bio to register and secure your spot!\nCome solo or bring a partner. No poker experience needed, just your coding skills!\nSee you there! 💙",
-    "fr": "♠️ LARUS POKER BOT HACKATHON! ♥️\nPenses-tu pouvoir coder une stratégie de poker gagnante ? 🃏 Rejoins IEEE uOttawa x LARUS Technologies pour une journée complète de programmation, de stratégie et de compétition!\nCrée ton propre bot de poker, développe une fonction `decide()` et mets ta création à l’épreuve lors d’un tournoi en direct!\n🏆 750 $ EN PRIX! Avec des prix supplémentaires pour les stratégies les plus créatives!\n👥 Équipes de 1 à 2 personnes\n🔗 Inscris-toi via le lien dans notre bio pour réserver ta place!\nTu peux venir seul(e) ou avec un(e) partenaire. Aucune expérience en poker n’est nécessaire, seulement tes compétences en programmation!\nOn vous attend! 💙"
-   },
-   "start": "2026-11-21T09:00:00-05:00",
-   "end": "2026-11-21T22:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 780,
-   "location": {
-    "text": "STM 117",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/e3a5d7d58590.jpg",
-   "is_reel": true,
-   "posts": [
-    {
-     "id": "instagram:Dfxp4eiuRbb",
-     "url": "https://www.instagram.com/p/Dfxp4eiuRbb/",
-     "posted_at": "2026-11-15T20:38:22+00:00",
-     "is_reel": true,
-     "image": "data/posters/e3a5d7d58590.jpg"
-    }
+   "categories": [
+    "academic"
    ]
   },
   {
@@ -228,7 +220,8 @@
    },
    "category": "gaming",
    "tags": [
-    "gaming"
+    "gaming",
+    "competitions"
    ],
    "title": {
     "en": "Gaming fans unite!",
@@ -269,69 +262,10 @@
      "is_reel": false,
      "image": "data/posters/200f82cfdf5e.jpg"
     }
-   ]
-  },
-  {
-   "id": "instagram:DfkOjfWlxlS",
-   "platform": "instagram",
-   "post_id": "DfkOjfWlxlS",
-   "post_url": "https://www.instagram.com/p/DfkOjfWlxlS/",
-   "posted_at": "2026-11-10T15:27:50+00:00",
-   "club": {
-    "handle": "uottawacampus",
-    "name": {
-     "en": "uOttawa Campus Life",
-     "fr": "Vie sur le campus uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "campus",
-   "tags": [
-    "campus"
    ],
-   "title": {
-    "en": "Develop lifesaving skills with certification courses at uOttawa.",
-    "fr": "Développez vos habiletés pour sauver des vies avec une formation de certification."
-   },
-   "description": {
-    "en": "Develop lifesaving skills with certification courses at uOttawa. @GeeGeesRec offers certifications in first aid and lifeguard training. Check out our upcoming sessions and register today.",
-    "fr": "Développez vos habiletés pour sauver des vies avec une formation de certification. L'équipe des activités récréatives @GeeGeesRec offre des cours de secourisme et de sauvetage aquatique. Consultez le calendrier et inscrivez-vous dès aujourd'hui."
-   },
-   "start": "2026-11-21T21:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/8fb45a9a80fb.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DfkOjfWlxlS",
-     "url": "https://www.instagram.com/p/DfkOjfWlxlS/",
-     "posted_at": "2026-11-10T15:27:50+00:00",
-     "is_reel": false,
-     "image": "data/posters/8fb45a9a80fb.jpg"
-    }
+   "categories": [
+    "gaming",
+    "competitions"
    ]
   },
   {
@@ -395,6 +329,9 @@
      "is_reel": false,
      "image": "data/posters/d36eefd542d0.jpg"
     }
+   ],
+   "categories": [
+    "campus"
    ]
   },
   {
@@ -417,7 +354,9 @@
    },
    "category": "networking",
    "tags": [
-    "networking"
+    "networking",
+    "fundraising",
+    "social"
    ],
    "title": {
     "en": "HEADSHOTS & HANDSHAKES",
@@ -475,6 +414,11 @@
      "is_reel": false,
      "image": "data/posters/79d3e2ead0cc.jpg"
     }
+   ],
+   "categories": [
+    "networking",
+    "fundraising",
+    "social"
    ]
   },
   {
@@ -495,9 +439,12 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "academic",
    "tags": [
-    "networking"
+    "academic",
+    "gaming",
+    "food",
+    "sports"
    ],
    "title": {
     "en": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!",
@@ -540,6 +487,12 @@
      "is_reel": false,
      "image": "data/posters/b6faa10aef70.jpg"
     }
+   ],
+   "categories": [
+    "academic",
+    "gaming",
+    "food",
+    "sports"
    ]
   },
   {
@@ -560,9 +513,9 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "workshops",
    "tags": [
-    "networking"
+    "workshops"
    ],
    "title": {
     "en": "WORKSHOP BEYOND THE BREADBOARD",
@@ -606,6 +559,9 @@
      "is_reel": false,
      "image": "data/posters/91da26def37a.jpg"
     }
+   ],
+   "categories": [
+    "workshops"
    ]
   },
   {
@@ -626,9 +582,11 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "social",
    "tags": [
-    "academic"
+    "social",
+    "academic",
+    "food"
    ],
    "title": {
     "en": "Think you know Feminist Foreign Policy?",
@@ -672,6 +630,11 @@
      "is_reel": false,
      "image": "data/posters/ae8e7199a79d.jpg"
     }
+   ],
+   "categories": [
+    "social",
+    "academic",
+    "food"
    ]
   },
   {
@@ -692,9 +655,9 @@
     },
     "avatar": null
    },
-   "category": "culture",
+   "category": "fundraising",
    "tags": [
-    "culture"
+    "fundraising"
    ],
    "title": {
     "en": "Join us for our Bake Sale!",
@@ -745,6 +708,9 @@
      "is_reel": true,
      "image": null
     }
+   ],
+   "categories": [
+    "fundraising"
    ]
   },
   {
@@ -765,9 +731,9 @@
     },
     "avatar": null
    },
-   "category": "religion",
+   "category": "workshops",
    "tags": [
-    "religion"
+    "workshops"
    ],
    "title": {
     "en": "As-salamu alaykum!",
@@ -818,6 +784,9 @@
      "is_reel": true,
      "image": null
     }
+   ],
+   "categories": [
+    "workshops"
    ]
   },
   {
@@ -840,7 +809,8 @@
    },
    "category": "sports",
    "tags": [
-    "sports"
+    "sports",
+    "academic"
    ],
    "title": {
     "en": "Dow’s Lake Ducks",
@@ -884,6 +854,10 @@
      "is_reel": false,
      "image": "data/posters/c117ee583e94.jpg"
     }
+   ],
+   "categories": [
+    "sports",
+    "academic"
    ]
   },
   {
@@ -904,9 +878,10 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "food",
    "tags": [
-    "social"
+    "food",
+    "gaming"
    ],
    "title": {
     "en": "uOttawa’s First Dating Club!",
@@ -950,6 +925,10 @@
      "is_reel": false,
      "image": "data/posters/644162059e68.jpg"
     }
+   ],
+   "categories": [
+    "food",
+    "gaming"
    ]
   },
   {
@@ -970,9 +949,11 @@
     },
     "avatar": null
    },
-   "category": "religion",
+   "category": "sports",
    "tags": [
-    "religion"
+    "sports",
+    "competitions",
+    "food"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1031,6 +1012,11 @@
      "is_reel": false,
      "image": "data/posters/e7c67a62a86c.jpg"
     }
+   ],
+   "categories": [
+    "sports",
+    "competitions",
+    "food"
    ]
   },
   {
@@ -1051,9 +1037,9 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "food",
    "tags": [
-    "academic"
+    "food"
    ],
    "title": {
     "en": "Take a pause from the busy season and join us for a cozy evening of tea, reflection",
@@ -1094,6 +1080,9 @@
      "is_reel": false,
      "image": "data/posters/dcbefead77b4.jpg"
     }
+   ],
+   "categories": [
+    "food"
    ]
   },
   {
@@ -1114,9 +1103,10 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "workshops",
    "tags": [
-    "networking"
+    "workshops",
+    "sports"
    ],
    "title": {
     "en": "WORKSHOP # 5: OPEN SOURCE!",
@@ -1160,6 +1150,10 @@
      "is_reel": false,
      "image": "data/posters/07a57cecbc7e.jpg"
     }
+   ],
+   "categories": [
+    "workshops",
+    "sports"
    ]
   },
   {
@@ -1180,9 +1174,10 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "wellness",
    "tags": [
-    "academic"
+    "wellness",
+    "activism"
    ],
    "title": {
     "en": "Think About It Thursday",
@@ -1222,6 +1217,10 @@
      "is_reel": true,
      "image": "data/posters/f533949225a1.jpg"
     }
+   ],
+   "categories": [
+    "wellness",
+    "activism"
    ]
   },
   {
@@ -1242,9 +1241,12 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "food",
    "tags": [
-    "academic"
+    "food",
+    "fundraising",
+    "networking",
+    "volunteering"
    ],
    "title": {
     "en": "The stage is yours!",
@@ -1295,6 +1297,12 @@
      "is_reel": false,
      "image": "data/posters/c1522a286414.jpg"
     }
+   ],
+   "categories": [
+    "food",
+    "fundraising",
+    "networking",
+    "volunteering"
    ]
   },
   {
@@ -1361,6 +1369,9 @@
      "is_reel": false,
      "image": "data/posters/b754497f45de.jpg"
     }
+   ],
+   "categories": [
+    "academic"
    ]
   },
   {
@@ -1381,9 +1392,9 @@
     },
     "avatar": null
    },
-   "category": "culture",
+   "category": "cultural",
    "tags": [
-    "culture"
+    "cultural"
    ],
    "title": {
     "en": "One night only. The whole RwSA family in one room",
@@ -1441,6 +1452,9 @@
      "is_reel": false,
      "image": "data/posters/df11de0a7b23.jpg"
     }
+   ],
+   "categories": [
+    "cultural"
    ]
   },
   {
@@ -1461,9 +1475,10 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "food",
    "tags": [
-    "academic"
+    "food",
+    "fundraising"
    ],
    "title": {
     "en": "Join us on Friday",
@@ -1513,6 +1528,10 @@
      "is_reel": false,
      "image": "data/posters/9ad009aca09b.jpg"
     }
+   ],
+   "categories": [
+    "food",
+    "fundraising"
    ]
   },
   {
@@ -1533,9 +1552,12 @@
     },
     "avatar": null
    },
-   "category": "culture",
+   "category": "cultural",
    "tags": [
-    "culture"
+    "cultural",
+    "food",
+    "arts",
+    "social"
    ],
    "title": {
     "en": "SAWT AL-SUDAN | صوت السودان",
@@ -1600,6 +1622,12 @@
      "is_reel": false,
      "image": "data/posters/a39a3e5b9e4b.jpg"
     }
+   ],
+   "categories": [
+    "cultural",
+    "food",
+    "arts",
+    "social"
    ]
   },
   {
@@ -1620,9 +1648,11 @@
     },
     "avatar": null
    },
-   "category": "culture",
+   "category": "academic",
    "tags": [
-    "culture"
+    "academic",
+    "food",
+    "social"
    ],
    "title": {
     "en": "It’s time to dive into our November read: Carmilla by J. Sheridan Le Fanu!",
@@ -1673,6 +1703,11 @@
      "is_reel": false,
      "image": "data/posters/6c12b677bc5a.jpg"
     }
+   ],
+   "categories": [
+    "academic",
+    "food",
+    "social"
    ]
   },
   {
@@ -1693,9 +1728,11 @@
     },
     "avatar": null
    },
-   "category": "religion",
+   "category": "food",
    "tags": [
-    "religion"
+    "food",
+    "workshops",
+    "academic"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1754,6 +1791,11 @@
      "is_reel": false,
      "image": "data/posters/2278d97c6ffc.jpg"
     }
+   ],
+   "categories": [
+    "food",
+    "workshops",
+    "academic"
    ]
   },
   {
@@ -1774,9 +1816,9 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "workshops",
    "tags": [
-    "networking"
+    "workshops"
    ],
    "title": {
     "en": "WORKSHOP ESPecially Connected!",
@@ -1820,6 +1862,9 @@
      "is_reel": false,
      "image": "data/posters/3e8f8212a5fc.jpg"
     }
+   ],
+   "categories": [
+    "workshops"
    ]
   },
   {
@@ -1840,9 +1885,9 @@
     },
     "avatar": null
    },
-   "category": "religion",
+   "category": "spiritual",
    "tags": [
-    "religion"
+    "spiritual"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1914,6 +1959,9 @@
      "is_reel": true,
      "image": "data/posters/9cdff383b4cc.jpg"
     }
+   ],
+   "categories": [
+    "spiritual"
    ]
   },
   {
@@ -1934,9 +1982,9 @@
     },
     "avatar": null
    },
-   "category": "religion",
+   "category": "social",
    "tags": [
-    "religion"
+    "social"
    ],
    "title": {
     "en": "As-salamu alaykum!",
@@ -1980,6 +2028,9 @@
      "is_reel": false,
      "image": "data/posters/c9cd079f290a.jpg"
     }
+   ],
+   "categories": [
+    "social"
    ]
   },
   {
@@ -2000,9 +2051,10 @@
     },
     "avatar": null
    },
-   "category": "religion",
+   "category": "social",
    "tags": [
-    "religion"
+    "social",
+    "sports"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -2046,6 +2098,10 @@
      "is_reel": false,
      "image": "data/posters/92e6d41cfe4c.jpg"
     }
+   ],
+   "categories": [
+    "social",
+    "sports"
    ]
   },
   {
@@ -2066,9 +2122,10 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "academic",
    "tags": [
-    "networking"
+    "academic",
+    "food"
    ],
    "title": {
     "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
@@ -2112,6 +2169,10 @@
      "is_reel": false,
      "image": "data/posters/61a94d42b92a.jpg"
     }
+   ],
+   "categories": [
+    "academic",
+    "food"
    ]
   },
   {
@@ -2173,6 +2234,9 @@
      "is_reel": false,
      "image": null
     }
+   ],
+   "categories": [
+    "academic"
    ]
   },
   {
@@ -2243,6 +2307,9 @@
      "is_reel": false,
      "image": "data/posters/703ee9ddf815.jpg"
     }
+   ],
+   "categories": [
+    "sustainability"
    ]
   },
   {
@@ -2263,9 +2330,10 @@
     },
     "avatar": null
    },
-   "category": "sustainability",
+   "category": "fundraising",
    "tags": [
-    "sustainability"
+    "fundraising",
+    "volunteering"
    ],
    "title": {
     "en": "Our 2025 Free Store impact report is here!",
@@ -2305,6 +2373,10 @@
      "is_reel": false,
      "image": "data/posters/95a6a173b9e1.jpg"
     }
+   ],
+   "categories": [
+    "fundraising",
+    "volunteering"
    ]
   },
   {
@@ -2325,9 +2397,9 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "social",
    "tags": [
-    "academic"
+    "social"
    ],
    "title": {
     "en": "Need a killer outfit for DUSTED?",
@@ -2368,6 +2440,9 @@
      "is_reel": false,
      "image": "data/posters/84d6097bbd56.jpg"
     }
+   ],
+   "categories": [
+    "social"
    ]
   },
   {
@@ -2390,7 +2465,8 @@
    },
    "category": "sports",
    "tags": [
-    "sports"
+    "sports",
+    "workshops"
    ],
    "title": {
     "en": "Take your swimming to the next level this winter with the Learn to Train program!",
@@ -2431,6 +2507,10 @@
      "is_reel": false,
      "image": "data/posters/b1e3675ce17a.jpg"
     }
+   ],
+   "categories": [
+    "sports",
+    "workshops"
    ]
   },
   {
@@ -2451,9 +2531,12 @@
     },
     "avatar": null
    },
-   "category": "gaming",
+   "category": "networking",
    "tags": [
-    "gaming"
+    "networking",
+    "cultural",
+    "gaming",
+    "sports"
    ],
    "title": {
     "en": "Hello everyone! For stage two in our work with Gen.G",
@@ -2504,6 +2587,12 @@
      "is_reel": false,
      "image": "data/posters/92d9cf800789.jpg"
     }
+   ],
+   "categories": [
+    "networking",
+    "cultural",
+    "gaming",
+    "sports"
    ]
   }
  ]

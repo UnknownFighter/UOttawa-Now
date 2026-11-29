@@ -1,155 +1,105 @@
 {
- "last_run": "2026-11-28T16:06:57.473885-05:00",
+ "last_run": "2026-11-28T23:43:30.982461-05:00",
  "accounts": {
   "instagram:uo.ebc": {
-   "ok": true,
-   "posts": 9,
-   "new": 4,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
   },
   "instagram:mtlbsauo": {
-   "ok": true,
-   "posts": 11,
-   "new": 3,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
   },
   "instagram:rwsa.uottawa": {
-   "ok": true,
-   "posts": 12,
-   "new": 8,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
   },
   "instagram:nsbeuottawa": {
-   "ok": true,
-   "posts": 13,
-   "new": 3,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uossa.aesuo": {
-   "ok": true,
-   "posts": 11,
-   "new": 7,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:maison_i_house": {
-   "ok": true,
-   "posts": 7,
-   "new": 7,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:ieeeuottawa": {
-   "ok": true,
-   "posts": 15,
-   "new": 7,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawa_essaeg": {
-   "ok": true,
-   "posts": 13,
-   "new": 7,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:genie_engineering_uottawa": {
-   "ok": true,
-   "posts": 11,
-   "new": 4,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uomsa.aemuo": {
-   "ok": true,
-   "posts": 15,
-   "new": 14,
-   "updates": 1
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:aeeippssa.uo": {
-   "ok": true,
-   "posts": 10,
-   "new": 7,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:food_bank_aliment": {
-   "ok": true,
-   "posts": 10,
-   "new": 5,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uo.bsa": {
-   "ok": true,
-   "posts": 15,
-   "new": 8,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uo_ysa": {
-   "ok": true,
-   "posts": 10,
-   "new": 7,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:tsa.uottawa": {
-   "ok": true,
-   "posts": 11,
-   "new": 4,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawa.susa": {
-   "ok": true,
-   "posts": 15,
-   "new": 8,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawaesports": {
-   "ok": true,
-   "posts": 14,
-   "new": 13,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:lecteur_avidesuo": {
-   "ok": true,
-   "posts": 13,
-   "new": 11,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:bioethics.uo": {
-   "ok": true,
-   "posts": 15,
-   "new": 11,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:wiis.uo": {
-   "ok": true,
-   "posts": 15,
-   "new": 10,
-   "updates": 4
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uocupibond": {
-   "ok": true,
-   "posts": 4,
-   "new": 1,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uofreegratuit": {
-   "ok": true,
-   "posts": 10,
-   "new": 6,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawasustain": {
-   "ok": true,
-   "posts": 12,
-   "new": 6,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawacampus": {
-   "ok": true,
-   "posts": 14,
-   "new": 2,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   },
   "instagram:geegeesrec": {
-   "ok": true,
-   "posts": 12,
-   "new": 4,
-   "updates": 0
+   "ok": false,
+   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
   }
  }
 }
