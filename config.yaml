@@ -9,7 +9,9 @@ upcoming_days: 31        # how far ahead the site shows events
 
 # Categories shown in the filter menu. 'religion' is hidden by default (handled in site/app.js).
 categories:
-  - {id: educational, en: Educational, fr: Éducatif}
+  - {id: sustainability, en: Sustainability, fr: Développement durable}
+  - {id: campus, en: Campus life, fr: Vie sur le campus}
+  - {id: academic, en: Academic, fr: Études}
   - {id: workshops, en: Workshops, fr: Ateliers}
   - {id: networking, en: Networking, fr: Réseautage}
   - {id: social, en: Social, fr: Social}

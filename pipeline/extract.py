@@ -1,4 +1,4 @@
-"""Turn ONE post (caption + OCR text merged) into an event dict, or None if no date is found."""
+"""Turn ONE post (caption + OCR text merged) into an event dict, or None if not an event."""
 import re
 from datetime import datetime, time, timedelta
 from zoneinfo import ZoneInfo
@@ -6,6 +6,88 @@ from zoneinfo import ZoneInfo
 from . import dates, details
 from . import terms as terms_mod
 from .translate import translate
+
+NON_EVENT_RE = re.compile(
+    r"\b(?:"
+    r"recap|that'?s a wrap|throwback|highlight reel|thank you for coming|thanks for coming|"
+    r"thank you to everyone who (?:came|joined|attended)|thanks to everyone who (?:came|joined|attended)|"
+    r"course evaluation(?:s)?|student evaluation(?:s)?|fill out your evaluation(?:s)?|"
+    r"evaluation(?:s)? de cours|bilan|retrospective|rétrospective"
+    r")\b",
+    re.I,
+)
+
+LEGACY_CATEGORY_MAP = {
+    "religion": "spiritual",
+    "culture": "cultural",
+}
+
+CATEGORY_KEYWORDS = {
+    "academic": re.compile(
+        r"\b(?:study|exam|midterm|finals?|lecture|seminar|research|lab|thesis|tutoring|info session|symposium|colloquium|academic|panel discussion|guest lecture|étude|etude|examen|recherche|séminaire|seminaire|académique|academique)\b",
+        re.I,
+    ),
+    "workshops": re.compile(
+        r"\b(?:workshop|workshops|bootcamp|hands-on|training|masterclass|skill-building|how to|tutorial|atelier|ateliers|formation|initiation)\b",
+        re.I,
+    ),
+    "networking": re.compile(
+        r"\b(?:networking|network|career|industry|alumni|recruiter|linkedin|resume|cv|mixer|fireside|coffee chat|employer|internship|co-op|réseautage|carriere|carrière|employeur|stage)\b",
+        re.I,
+    ),
+    "social": re.compile(
+        r"\b(?:social|hangout|pub night|icebreaker|speed friending|meet and greet|meet & greet|party|gala|formal|semi-formal|trivia|karaoke|soiree|soirée|rencontre|amical|fête|fete)\b",
+        re.I,
+    ),
+    "cultural": re.compile(
+        r"\b(?:cultural|culture|heritage|festival|language exchange|tradition|eid|lunar new year|diwali|francophonie|multicultural|culturel|culturelle|patrimoine|échange linguistique)\b",
+        re.I,
+    ),
+    "arts": re.compile(
+        r"\b(?:art|arts|painting|paint|drawing|sketch|pottery|craft|crafts|photography|film|movie|cinema|poetry|open mic|music|concert|band|choir|theatre|theater|dance|improv|exhibition|gallery|peinture|dessin|poterie|artisanat|cinéma|poésie|musique|théâtre|danse|exposition)\b",
+        re.I,
+    ),
+    "sports": re.compile(
+        r"\b(?:intramural|sport|sports|match|game|try ?out|workout|run|running|fitness|basketball|soccer|volleyball|badminton|tennis|hockey|swim|skating|martial arts|yoga|climbing|bouldering|entrainement|entraînement|patinage|escalade)\b",
+        re.I,
+    ),
+    "gaming": re.compile(
+        r"\b(?:gaming|esports|e-sports|video game|board game|board games|game night|tabletop|d&d|dungeons|smash|valorant|league of legends|mario kart|minecraft|chess|lan party|jeux vidéo|jeux de société|échecs)\b",
+        re.I,
+    ),
+    "outdoors": re.compile(
+        r"\b(?:outdoor|outdoors|hike|hiking|trail|camping|camp|canoe|kayak|ski|skiing|snowshoe|nature|park|gatineau|arboretum|picnic|stargazing|plein air|randonnée|randonnee|canot|pique-nique)\b",
+        re.I,
+    ),
+    "wellness": re.compile(
+        r"\b(?:wellness|well-being|wellbeing|mental health|mindfulness|meditation|self-care|stress|therapy dog|support group|nutrition|health|santé mentale|bien-être|bien etre|méditation|gestion du stress)\b",
+        re.I,
+    ),
+    "volunteering": re.compile(
+        r"\b(?:volunteer|volunteering|community service|cleanup|clean-up|food bank|shelter|giving back|outreach|bénévolat|benevolat|bénévole|nettoyage|entraide|communautaire)\b",
+        re.I,
+    ),
+    "fundraising": re.compile(
+        r"\b(?:fundraiser|fundraising|charity|donate|donation|bake sale|raffle|proceeds|benefit|sponsorship|collecte de fonds|charité|don|dons|vente de pâtisseries|tirage)\b",
+        re.I,
+    ),
+    "activism": re.compile(
+        r"\b(?:activism|advocacy|protest|rally|march|awareness|solidarity|justice|climate|sustainability|human rights|petition|town hall|activisme|mobilisation|manifestation|sensibilisation|solidarité|droits|climat)\b",
+        re.I,
+    ),
+    "competitions": re.compile(
+        r"\b(?:competition|competitions|tournament|hackathon|case comp|case competition|pitch|debate|mun|model un|olympiad|contest|championship|concours|compétition|tournoi|débat)\b",
+        re.I,
+    ),
+    "food": re.compile(
+        r"\b(?:pizza|coffee|café|cafe|brunch|breakfast|lunch|dinner|snack|snacks|food|boba|tea|pancake|bbq|potluck|free food|refreshments|nourriture|repas|goûter|gouter|rafraîchissements)\b",
+        re.I,
+    ),
+    "spiritual": re.compile(
+        r"\b(?:spiritual|prayer|jummah|iftar|halaqa|bible study|chapel|faith|mosque|church|interfaith|worship|devotional|spirituel|spirituelle|prière|priere|foi|interreligieux)\b",
+        re.I,
+    ),
+}
 
 
 def club_names(account):
@@ -16,6 +98,36 @@ def club_names(account):
         fr = account.get(f"{key}_fr") or account.get(key) or ""
         return {"en": en or fr, "fr": fr or en}
     return {"name": pick("name"), "acronym": pick("acronym")}
+
+
+def classify_post(text, account, cfg):
+    """Return ordered list of matching category IDs for a post (up to 4), falling back to account default."""
+    valid = {c["id"] for c in (cfg.get("categories") or []) if c.get("id")}
+    raw_default = account.get("category") or "other"
+    default_cat = LEGACY_CATEGORY_MAP.get(raw_default, raw_default)
+    if valid and default_cat not in valid:
+        default_cat = "other" if "other" in valid else next(iter(valid))
+
+    scores = {}
+    for cat_id, rx in CATEGORY_KEYWORDS.items():
+        if valid and cat_id not in valid:
+            continue
+        hits = len(rx.findall(text or ""))
+        if hits:
+            scores[cat_id] = hits
+
+    if not scores:
+        return [default_cat]
+
+    ranked = [cat_id for cat_id, _ in sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))]
+    return ranked[:4]
+
+
+def _is_non_event(text, has_time, has_location):
+    """Skip recaps and course evaluations unless there is both a specific time and a location."""
+    if not NON_EVENT_RE.search(text or ""):
+        return False
+    return not (has_time and has_location)
 
 
 def build_event(post, ocr_text, account, terms, cfg):
@@ -34,6 +146,10 @@ def build_event(post, ocr_text, account, terms, cfg):
         return None                                  # no clear date anywhere -> skip the post
 
     start_t, end_t = dates.find_times(t)
+    location = details.find_location(raw)
+    if _is_non_event(raw, start_t is not None, bool(location)):
+        return None
+
     start_date, end_date = main.start, main.end
     combine = lambda d, tm: datetime.combine(d, tm, tzinfo=tz)
 
@@ -49,8 +165,12 @@ def build_event(post, ocr_text, account, terms, cfg):
         while d <= until and len(occ) < 80:
             occ.append(combine(d, start_t or time(0)).isoformat())
             d += timedelta(days=rec["step"])
-        recurrence = {"freq": "weekly" if rec["step"] == 7 else "biweekly", "until": until.isoformat(),
-                      "until_assumed": not until_hits, "occurrences": occ or [combine(start_date, start_t or time(0)).isoformat()]}
+        recurrence = {
+            "freq": "weekly" if rec["step"] == 7 else "biweekly",
+            "until": until.isoformat(),
+            "until_assumed": not until_hits,
+            "occurrences": occ or [combine(start_date, start_t or time(0)).isoformat()],
+        }
 
     start = combine(start_date, start_t or time(0))
     end = None
@@ -69,11 +189,18 @@ def build_event(post, ocr_text, account, terms, cfg):
     ser = details.find_series(t)
     title = details.guess_title(caption, ocr_text)
     if ser:
-        key = re.sub(r"\s+", " ", re.sub(r"[\d#]+|\b(?:workshop|session|part|week|atelier|seance|partie|of|de)\b", "", dates.norm(title))).strip()
+        key = re.sub(
+            r"\s+",
+            " ",
+            re.sub(
+                r"[\d#]+|\b(?:workshop|session|part|week|atelier|seance|partie|of|de)\b",
+                "",
+                dates.norm(title),
+            ),
+        ).strip()
         dep.update({"series_key": f"{post.handle}:{key}", "index": ser["index"], "total": ser["total"]})
 
     # ---- title / description in both languages
-    location = details.find_location(raw)
     caption_d = details.strip_info_lines(caption, bool(location), start_t is not None)
     desc = details.clean_description(caption_d, ocr_text)
     title_en = title_fr = title
@@ -100,12 +227,14 @@ def build_event(post, ocr_text, account, terms, cfg):
             else:
                 title_en, desc_en = tt or title, dd or desc
 
+    categories = classify_post(raw, account, cfg)
+
     return {
         "id": f"{post.platform}:{post.post_id}",
         "platform": post.platform, "post_id": post.post_id, "post_url": post.url,
         "posted_at": post.taken_at.isoformat(),
         "club": {"handle": account["handle"], **club_names(account), "avatar": None},
-        "category": account.get("category", "other"), "tags": [account.get("category", "other")],
+        "category": categories[0], "categories": categories, "tags": categories,
         "title": {"en": title_en, "fr": title_fr},
         "description": {"en": desc_en, "fr": desc_fr},
         "start": start.isoformat(), "end": end.isoformat() if end else None,

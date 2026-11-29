@@ -3,6 +3,8 @@ requests
 beautifulsoup4
 Pillow
 pytesseract
-instaloader
+# Instaloader with pull request #2807 (reads posts without login). Pinned to this exact commit so it never changes under us.
+# Replace by a plain "instaloader" once a release newer than 4.16 includes the fix.
+instaloader @ git+https://github.com/instaloader/instaloader.git@47377e419e9606c023ffd4c4415409465b48bb4c
 yt-dlp
 deep-translator

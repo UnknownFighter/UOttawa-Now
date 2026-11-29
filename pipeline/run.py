@@ -131,9 +131,13 @@ def main(demo=False):
                 if info.get("avatar_url"):
                     storage.save_avatar(info["avatar_url"], acct["handle"], avatars)
                 outcome = [process_post(p, acct, ctx) for p in sorted(posts, key=lambda p: p.taken_at)]
-                state["accounts"][skey] = {"first_scraped": state["accounts"].get(skey, {}).get("first_scraped", now.isoformat()),
-                                           "last_ok": now.isoformat()}
-                status[skey] = {"ok": True, "posts": len(posts), "new": outcome.count("new"), "updates": outcome.count("updated")}
+                partial = bool(info.get("partial"))           # cut short (e.g. Instagram asked us to slow down)
+                if not partial:                               # a cut-short first scrape must be repeated next time
+                    state["accounts"][skey] = {"first_scraped": state["accounts"].get(skey, {}).get("first_scraped", now.isoformat()),
+                                               "last_ok": now.isoformat()}
+                status[skey] = {"ok": not partial, "posts": len(posts), "new": outcome.count("new"), "updates": outcome.count("updated")}
+                if info.get("note"):
+                    status[skey]["note"] = info["note"]
                 print(f"  [{skey}] ok: {status[skey]}")
 
     # club avatars + prune + write

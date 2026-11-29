@@ -2,4 +2,3 @@
 __pycache__/
 *.pyc
 site/data/events.demo.json
-.ig_profile/

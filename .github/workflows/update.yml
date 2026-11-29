@@ -35,9 +35,10 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
-      - name: Scrape, OCR, extract events
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      - name: Show which Instaloader is installed (should be the patched one)
+        run: python -c "import instaloader, inspect; print(instaloader.__version__, '| patched:', 'get_page_data' in inspect.getsource(instaloader.Post._obtain_metadata))"
+
+      - name: Scrape, OCR, extract events        # no passwords or tokens needed
         run: python -m pipeline.run
 
       - name: Save new data to the repository

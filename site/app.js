@@ -59,8 +59,8 @@ const state = {
   lang: store.get("lang", (navigator.language || "en").startsWith("fr") ? "fr" : "en"),
   tab: "upcoming",
   mode: store.get("mode", "visual"),
-  hidden: new Set(store.get("hidden", ["religion"])),    // religion is hidden by default
-  expanded: new Set()                                    // events whose full description is open
+  hidden: new Set(store.get("hidden", ["spiritual", "religion"])),    // spiritual is hidden by default
+  expanded: new Set()                                                 // events whose full description is open
 };
 let DATA = null, TZ = "America/Toronto";
 const t = (k, vars = {}) => (T[state.lang][k] ?? k).replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? "");
@@ -86,11 +86,24 @@ function zoned(ymd, h, m) {                      // "2026-11-28" + 23:59 in Otta
 }
 const endOfDay = (ymd) => zoned(ymd, 23, 59);
 
+function eventCats(ev) {
+  if (Array.isArray(ev.categories) && ev.categories.length) return ev.categories;
+  if (Array.isArray(ev.tags) && ev.tags.length) return ev.tags;
+  return ev.category ? [ev.category] : ["other"];
+}
+
+function catLabel(id) {
+  const found = (DATA.categories || []).find((c) => c.id === id);
+  if (found) return found[state.lang] || found.en || id;
+  return id.charAt(0).toUpperCase() + id.slice(1);
+}
+
 // ---------- turn events into "instances" (one card each)
 function instances(now) {
   const up = [], missed = [], today = dayKey(now);
   for (const ev of DATA.events) {
-    if (state.hidden.has(ev.category)) continue;
+    const cats = eventCats(ev);
+    if (cats.every((c) => state.hidden.has(c))) continue;
     const dl = ev.dependency && ev.dependency.deadline;
     if (dl && now > endOfDay(dl)) continue;       // sign-up window closed -> nothing to act on
     const rec = ev.recurrence;
@@ -175,6 +188,10 @@ function card(i) {
   if (ev.date_only && !ev.location) notes.push(t("unclear"));
   const shownNotes = notes.slice(0, MAX_NOTES);
   const desc = (ev.description[L] || "").trim();
+  const cats = eventCats(ev);
+  const catBadges = cats.length
+    ? `<div class="cat-list">${cats.map((c) => `<span class="cat-tag">${esc(catLabel(c))}</span>`).join("")}</div>`
+    : "";
   const safeUrl = /^https:\/\//.test(ev.post_url) ? ev.post_url : "#";
   const updates = (ev.updates || []).map((u) =>
     `<div class="upd"><strong>${t("updated")}:</strong> ${esc(updateText(u))} <a class="link" href="${esc(u.url)}" target="_blank" rel="noopener">${t("upd_post")} ↗</a></div>`).join("");
@@ -196,6 +213,7 @@ function card(i) {
         ${costChip(ev.cost)}
       </div>
       ${desc ? `<div class="desc" data-id="${esc(ev.id)}" data-full="${esc(desc)}"></div>` : ""}
+      ${catBadges}
       ${shownNotes.map((n) => `<div class="note">${esc(n)}</div>`).join("")}
       ${updates}
       <a class="link" href="${esc(safeUrl)}" target="_blank" rel="noopener">${t("view_post")}</a>
@@ -258,7 +276,7 @@ function render() {
   $("#filterBtn").textContent = t("filters");
   $("#filterPanel").innerHTML = `<h2>${t("categories")}</h2><div class="opts">` + DATA.categories.map((c) =>
     `<label><input type="checkbox" data-cat="${esc(c.id)}" ${state.hidden.has(c.id) ? "" : "checked"}> ${esc(c[state.lang] || c.en)}` +
-    `${c.id === "religion" ? ` <small>(${t("hidden_default")})</small>` : ""}</label>`).join("") + "</div>";
+    `${c.id === "spiritual" || c.id === "religion" ? ` <small>(${t("hidden_default")})</small>` : ""}</label>`).join("") + "</div>";
 
   const gen = DATA.generated_at ? `${t("last_updated")}: ${fDate(new Date(DATA.generated_at))} ${fTime(new Date(DATA.generated_at))}` : "";
   $("#foot").innerHTML = `${DEMO ? `<p><strong>${t("demo")}</strong></p>` : ""}<p>${esc(gen)}</p><p>${t("disclaimer")}</p>`;

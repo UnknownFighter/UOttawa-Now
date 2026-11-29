@@ -1,105 +1,113 @@
-"""Instagram adapter using a hosted scraper on Apify (free plan: $5 credit/month, no card).
-Runs fine inside GitHub Actions. Needs one secret: APIFY_TOKEN.
-ALL accounts are sent in ONE Apify run (two at most: one for brand-new accounts, one for the rest),
-because Apify charges a small fee per run."""
-import os
-import re
-import time
-from datetime import datetime
+"""Instagram adapter: Instaloader, anonymous (NO login, no password, no cookies).
 
-import requests
+Needs the patched Instaloader pinned in requirements.txt (pull request #2807): the normal release can no longer
+read posts when logged out. The patch makes Instaloader read each post's public web page instead.
+
+To be gentle with Instagram (and avoid blocks) this adapter:
+  * normal runs only read posts from the last few days (first scrape of an account reads more),
+  * waits a few seconds between posts and between accounts,
+  * stops the whole run as soon as Instagram says "too many requests", and keeps what it already got.
+Later, if you ever want a logged-in account, this is the one file to change (see _get_loader)."""
+import random
+import time
+from datetime import datetime, timedelta, timezone
 
 from ..models import Post
 
-ACTOR = os.getenv("APIFY_ACTOR", "apify~instagram-scraper")   # swap here to try another actor
-NEWER_THAN = os.getenv("APIFY_NEWER_THAN", "2 days")           # normal runs only pay for fresh posts
-API = "https://api.apify.com/v2"
+WINDOW_DAYS = 3             # normal runs: only posts from the last N days (the 2 first posts of a profile may be pinned)
+PINNED_SLOTS = 3            # Instagram allows up to 3 pinned posts, shown first whatever their date
+POST_DELAY = (2.5, 5.0)     # seconds between two posts
+ACCOUNT_DELAY = (6.0, 10.0) # seconds between two accounts
+MAX_SKIPS = 3               # give up on an account after this many posts in a row that cannot be read
+
+_loader = None
+_blocked = None             # set to a message once Instagram refuses us: every later account fails fast
+_hard_streak = 0            # accounts in a row whose profile page could not be opened
+_last_account_at = None
 
 
-def _run_actor(token, body):
-    """Start an Apify run, wait for it to finish, return its result rows."""
-    r = requests.post(f"{API}/acts/{ACTOR}/runs", params={"token": token}, json=body, timeout=60)
-    if r.status_code not in (200, 201):
-        raise RuntimeError(f"Apify HTTP {r.status_code}: {r.text[:200]}")
-    run, deadline = r.json()["data"], time.time() + 25 * 60
-    while run["status"] in ("READY", "RUNNING"):
-        if time.time() > deadline:
-            raise RuntimeError("Apify run took longer than 25 minutes")
-        time.sleep(10)
-        run = requests.get(f"{API}/actor-runs/{run['id']}", params={"token": token}, timeout=60).json()["data"]
-    if run["status"] != "SUCCEEDED":
-        raise RuntimeError(f"Apify run ended with status {run['status']}")
-    r = requests.get(f"{API}/datasets/{run['defaultDatasetId']}/items",
-                     params={"token": token, "clean": "true", "format": "json"}, timeout=120)
-    return r.json()
+def _get_loader():
+    """One shared anonymous Instaloader. (To use a logged-in session in the future: load it here.)"""
+    global _loader
+    if _loader is None:
+        import instaloader
+        _loader = instaloader.Instaloader(
+            download_pictures=False, download_videos=False, download_video_thumbnails=False,
+            download_geotags=False, download_comments=False, save_metadata=False, compress_json=False,
+            quiet=True, max_connection_attempts=2, request_timeout=30)
+    return _loader
 
 
-def _images(it):
-    urls = list(it.get("images") or [])
-    for child in it.get("childPosts") or []:
-        if child.get("displayUrl"):
-            urls.append(child["displayUrl"])
-    if not urls and it.get("displayUrl"):
-        urls = [it["displayUrl"]]
-    return list(dict.fromkeys(urls))
+def _images(p):
+    """URLs of the pictures of a post (every slide of a carousel; a video gives its cover picture)."""
+    try:
+        if p.typename == "GraphSidecar":
+            return [n.display_url for n in p.get_sidecar_nodes()]
+        return [p.url]
+    except Exception:
+        return []
 
 
-def _owner(it):
-    if it.get("ownerUsername"):
-        return it["ownerUsername"].lower()
-    m = re.search(r"instagram\.com/([\w.]+)", it.get("inputUrl") or "")
-    return m.group(1).lower() if m else None
-
-
-def _scrape_group(token, jobs, first):
-    """jobs = [(account, limit)]. Returns {handle: (info, posts)} or {handle: Exception}."""
-    out = {a["handle"]: ({}, []) for a, _ in jobs}
-    limits = {a["handle"].lower(): lim for a, lim in jobs}
-    body = {"directUrls": [f"https://www.instagram.com/{a['handle']}/" for a, _ in jobs],
-            "resultsType": "posts", "resultsLimit": max(limits.values())}
-    if not first:                        # normal run: only fresh posts
-        body["onlyPostsNewerThan"] = NEWER_THAN
-        body["skipPinnedPosts"] = True   # pinned old posts would otherwise cost credit every run
-    items = _run_actor(token, body)
-    by_handle = {a["handle"].lower(): a["handle"] for a, _ in jobs}
-    for it in items:
-        h = by_handle.get(_owner(it) or "")
-        if it.get("error"):
-            if it["error"] != "no_items" and h:      # "no_items" just means nothing new
-                out[h] = RuntimeError(f"Apify: {it.get('errorDescription') or it['error']}")
-            continue
-        code = it.get("shortCode")
-        if not code and it.get("url"):
-            m = re.search(r"/(?:p|reel)/([\w-]+)", it["url"])
-            code = m.group(1) if m else None
-        if not (h and code and it.get("timestamp")) or isinstance(out[h], Exception):
-            continue
-        info, posts = out[h]
-        if len(posts) >= limits[h.lower()]:
-            continue
-        info.setdefault("avatar_url", it.get("ownerProfilePicUrl") or it.get("profilePicUrl"))
-        posts.append(Post("instagram", h, code, f"https://www.instagram.com/p/{code}/", it.get("caption") or "",
-                          datetime.fromisoformat(it["timestamp"].replace("Z", "+00:00")), _images(it),
-                          is_video=(it.get("type") == "Video" or it.get("productType") == "clips" or "/reel/" in (it.get("url") or ""))))
-    return out
-
-
-def fetch_many(jobs):
-    """jobs = [(account, limit, first)]. One Apify run for the brand-new accounts, one for the others."""
-    token = os.getenv("APIFY_TOKEN")
-    if not token:
-        raise RuntimeError("APIFY_TOKEN is not set")
-    results = {}
-    for first in (True, False):
-        group = [(a, lim) for a, lim, f in jobs if f == first]
-        if group:
-            results.update(_scrape_group(token, group, first))
-    return results
+def _is_rate_limit(exc):
+    msg = str(exc).lower()
+    return any(k in msg for k in ("429", "too many", "feedback_required", "please wait", "rate limit", "challenge"))
 
 
 def fetch(account, limit, first=False):
-    """Single account (handy for testing)."""
-    res = fetch_many([(account, limit, first)])[account["handle"]]
-    if isinstance(res, Exception):
-        raise res
-    return res
+    """Returns (info, posts). info["partial"] is True when the account could not be read completely."""
+    global _blocked, _hard_streak, _last_account_at
+    import instaloader
+    from instaloader.exceptions import (AbortDownloadException, ConnectionException, InstaloaderException,
+                                        LoginRequiredException, TooManyRequestsException)
+    if _blocked:
+        raise RuntimeError(_blocked)
+    if _last_account_at is not None:
+        time.sleep(random.uniform(*ACCOUNT_DELAY))
+    _last_account_at = time.time()
+
+    L, handle = _get_loader(), account["handle"]
+    try:
+        profile = instaloader.Profile.from_username(L.context, handle)
+        _hard_streak = 0
+    except (LoginRequiredException, ConnectionException, TooManyRequestsException, AbortDownloadException) as e:
+        _hard_streak += 1
+        if _hard_streak >= 3 or isinstance(e, (TooManyRequestsException, AbortDownloadException)) or _is_rate_limit(e):
+            _blocked = f"Instagram is refusing this connection ({type(e).__name__}); remaining accounts skipped, will retry next run"
+        raise RuntimeError(f"{type(e).__name__}: {str(e)[:140]}") from e
+
+    cutoff = None if first else datetime.now(timezone.utc) - timedelta(days=WINDOW_DAYS)
+    posts, seen, skipped, note = [], 0, 0, None
+    try:
+        for p in profile.get_posts():
+            seen += 1
+            if seen > limit:
+                break
+            try:
+                taken = p.date_utc.replace(tzinfo=timezone.utc)
+                if cutoff and taken < cutoff:
+                    if seen > PINNED_SLOTS:
+                        break                       # newest-first order: everything after this is older too
+                    continue                        # an old pinned post at the top: skip it, keep looking
+                posts.append(Post("instagram", handle, p.shortcode, f"https://www.instagram.com/p/{p.shortcode}/",
+                                  p.caption or "", taken, _images(p),
+                                  is_video=bool(p.is_video or getattr(p, "product_type", None) == "clips")))
+                skipped = 0
+            except (TooManyRequestsException, AbortDownloadException):
+                raise
+            except ConnectionException as e:
+                if _is_rate_limit(e):
+                    raise
+                skipped += 1
+                note = f"post skipped: {type(e).__name__}"
+            except InstaloaderException as e:       # a single unreadable / gated post: skip it and carry on
+                skipped += 1
+                note = f"post skipped: {type(e).__name__}"
+            if skipped >= MAX_SKIPS:
+                note = f"stopped after {MAX_SKIPS} unreadable posts in a row ({note})"
+                break
+            time.sleep(random.uniform(*POST_DELAY))
+    except (TooManyRequestsException, AbortDownloadException, ConnectionException) as e:
+        _blocked = f"Instagram asked us to slow down ({type(e).__name__}); remaining accounts skipped, will retry next run"
+        note = _blocked
+    partial = bool(_blocked) or skipped >= MAX_SKIPS
+    return {"avatar_url": None, "partial": partial, "note": note}, posts
