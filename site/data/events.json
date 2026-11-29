@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-11-28T23:43:30.982461-05:00",
+ "generated_at": "2026-11-29T02:23:18.471035-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
-   "id": "sustainability",
-   "en": "Sustainability",
-   "fr": "Développement durable"
-  },
-  {
-   "id": "campus",
-   "en": "Campus life",
-   "fr": "Vie sur le campus"
+   "id": "study",
+   "en": "Study Groups",
+   "fr": "Groupes d'étude"
   },
   {
    "id": "academic",
@@ -21,6 +16,11 @@
    "id": "workshops",
    "en": "Workshops",
    "fr": "Ateliers"
+  },
+  {
+   "id": "career",
+   "en": "Career",
+   "fr": "Carrière"
   },
   {
    "id": "networking",
@@ -50,7 +50,7 @@
   {
    "id": "gaming",
    "en": "Gaming",
-   "fr": "Jeux vidéo & société"
+   "fr": "Jeux"
   },
   {
    "id": "outdoors",
@@ -61,6 +61,11 @@
    "id": "wellness",
    "en": "Wellness",
    "fr": "Bien-être"
+  },
+  {
+   "id": "sustainability",
+   "en": "Sustainability",
+   "fr": "Développement durable"
   },
   {
    "id": "volunteering",
@@ -88,9 +93,19 @@
    "fr": "Nourriture"
   },
   {
+   "id": "freebies",
+   "en": "Freebies",
+   "fr": "Gratuités"
+  },
+  {
    "id": "spiritual",
    "en": "Spiritual",
    "fr": "Spirituel"
+  },
+  {
+   "id": "campus",
+   "en": "Campus",
+   "fr": "Campus"
   },
   {
    "id": "other",
@@ -119,7 +134,9 @@
    },
    "category": "academic",
    "tags": [
-    "academic"
+    "academic",
+    "study",
+    "workshops"
    ],
    "title": {
     "en": "Your favorite series is back!",
@@ -197,7 +214,9 @@
     }
    ],
    "categories": [
-    "academic"
+    "academic",
+    "study",
+    "workshops"
    ]
   },
   {
@@ -221,7 +240,9 @@
    "category": "gaming",
    "tags": [
     "gaming",
-    "competitions"
+    "competitions",
+    "sports",
+    "campus"
    ],
    "title": {
     "en": "Gaming fans unite!",
@@ -265,7 +286,9 @@
    ],
    "categories": [
     "gaming",
-    "competitions"
+    "competitions",
+    "sports",
+    "campus"
    ]
   },
   {
@@ -286,9 +309,10 @@
     },
     "avatar": null
    },
-   "category": "campus",
+   "category": "academic",
    "tags": [
-    "campus"
+    "academic",
+    "study"
    ],
    "title": {
     "en": "It’s time to share your thoughts!",
@@ -331,7 +355,8 @@
     }
    ],
    "categories": [
-    "campus"
+    "academic",
+    "study"
    ]
   },
   {
@@ -355,8 +380,7 @@
    "category": "networking",
    "tags": [
     "networking",
-    "fundraising",
-    "social"
+    "career"
    ],
    "title": {
     "en": "HEADSHOTS & HANDSHAKES",
@@ -417,8 +441,7 @@
    ],
    "categories": [
     "networking",
-    "fundraising",
-    "social"
+    "career"
    ]
   },
   {
@@ -439,12 +462,12 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "gaming",
    "tags": [
-    "academic",
     "gaming",
-    "food",
-    "sports"
+    "social",
+    "competitions",
+    "wellness"
    ],
    "title": {
     "en": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!",
@@ -489,10 +512,10 @@
     }
    ],
    "categories": [
-    "academic",
     "gaming",
-    "food",
-    "sports"
+    "social",
+    "competitions",
+    "wellness"
    ]
   },
   {
@@ -515,7 +538,9 @@
    },
    "category": "workshops",
    "tags": [
-    "workshops"
+    "workshops",
+    "academic",
+    "study"
    ],
    "title": {
     "en": "WORKSHOP BEYOND THE BREADBOARD",
@@ -561,7 +586,9 @@
     }
    ],
    "categories": [
-    "workshops"
+    "workshops",
+    "academic",
+    "study"
    ]
   },
   {
@@ -582,10 +609,11 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "academic",
    "tags": [
-    "social",
     "academic",
+    "competitions",
+    "social",
     "food"
    ],
    "title": {
@@ -632,8 +660,9 @@
     }
    ],
    "categories": [
-    "social",
     "academic",
+    "competitions",
+    "social",
     "food"
    ]
   },
@@ -655,9 +684,11 @@
     },
     "avatar": null
    },
-   "category": "fundraising",
+   "category": "food",
    "tags": [
-    "fundraising"
+    "food",
+    "social",
+    "freebies"
    ],
    "title": {
     "en": "Join us for our Bake Sale!",
@@ -710,7 +741,9 @@
     }
    ],
    "categories": [
-    "fundraising"
+    "food",
+    "social",
+    "freebies"
    ]
   },
   {
@@ -731,9 +764,12 @@
     },
     "avatar": null
    },
-   "category": "workshops",
+   "category": "spiritual",
    "tags": [
-    "workshops"
+    "spiritual",
+    "workshops",
+    "wellness",
+    "study"
    ],
    "title": {
     "en": "As-salamu alaykum!",
@@ -786,7 +822,10 @@
     }
    ],
    "categories": [
-    "workshops"
+    "spiritual",
+    "workshops",
+    "wellness",
+    "study"
    ]
   },
   {
@@ -810,7 +849,9 @@
    "category": "sports",
    "tags": [
     "sports",
-    "academic"
+    "social",
+    "competitions",
+    "campus"
    ],
    "title": {
     "en": "Dow’s Lake Ducks",
@@ -857,7 +898,9 @@
    ],
    "categories": [
     "sports",
-    "academic"
+    "social",
+    "competitions",
+    "campus"
    ]
   },
   {
@@ -878,8 +921,10 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "social",
    "tags": [
+    "social",
+    "networking",
     "food",
     "gaming"
    ],
@@ -927,6 +972,8 @@
     }
    ],
    "categories": [
+    "social",
+    "networking",
     "food",
     "gaming"
    ]
@@ -949,11 +996,12 @@
     },
     "avatar": null
    },
-   "category": "sports",
+   "category": "spiritual",
    "tags": [
+    "spiritual",
     "sports",
     "competitions",
-    "food"
+    "social"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1014,9 +1062,10 @@
     }
    ],
    "categories": [
+    "spiritual",
     "sports",
     "competitions",
-    "food"
+    "social"
    ]
   },
   {
@@ -1037,9 +1086,12 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "wellness",
    "tags": [
-    "food"
+    "wellness",
+    "social",
+    "spiritual",
+    "campus"
    ],
    "title": {
     "en": "Take a pause from the busy season and join us for a cozy evening of tea, reflection",
@@ -1082,7 +1134,10 @@
     }
    ],
    "categories": [
-    "food"
+    "wellness",
+    "social",
+    "spiritual",
+    "campus"
    ]
   },
   {
@@ -1106,7 +1161,9 @@
    "category": "workshops",
    "tags": [
     "workshops",
-    "sports"
+    "academic",
+    "career",
+    "networking"
    ],
    "title": {
     "en": "WORKSHOP # 5: OPEN SOURCE!",
@@ -1153,7 +1210,9 @@
    ],
    "categories": [
     "workshops",
-    "sports"
+    "academic",
+    "career",
+    "networking"
    ]
   },
   {
@@ -1174,10 +1233,12 @@
     },
     "avatar": null
    },
-   "category": "wellness",
+   "category": "activism",
    "tags": [
+    "activism",
     "wellness",
-    "activism"
+    "academic",
+    "social"
    ],
    "title": {
     "en": "Think About It Thursday",
@@ -1219,8 +1280,10 @@
     }
    ],
    "categories": [
+    "activism",
     "wellness",
-    "activism"
+    "academic",
+    "social"
    ]
   },
   {
@@ -1241,12 +1304,12 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "arts",
    "tags": [
-    "food",
+    "arts",
     "fundraising",
-    "networking",
-    "volunteering"
+    "food",
+    "campus"
    ],
    "title": {
     "en": "The stage is yours!",
@@ -1299,10 +1362,10 @@
     }
    ],
    "categories": [
-    "food",
+    "arts",
     "fundraising",
-    "networking",
-    "volunteering"
+    "food",
+    "campus"
    ]
   },
   {
@@ -1325,7 +1388,9 @@
    },
    "category": "academic",
    "tags": [
-    "academic"
+    "academic",
+    "study",
+    "campus"
    ],
    "title": {
     "en": "Join IPPSSA for a guided tour of Canada’s Supreme Court (in its temporary location at the…",
@@ -1371,7 +1436,9 @@
     }
    ],
    "categories": [
-    "academic"
+    "academic",
+    "study",
+    "campus"
    ]
   },
   {
@@ -1392,9 +1459,11 @@
     },
     "avatar": null
    },
-   "category": "cultural",
+   "category": "campus",
    "tags": [
-    "cultural"
+    "campus",
+    "academic",
+    "social"
    ],
    "title": {
     "en": "One night only. The whole RwSA family in one room",
@@ -1454,7 +1523,9 @@
     }
    ],
    "categories": [
-    "cultural"
+    "campus",
+    "academic",
+    "social"
    ]
   },
   {
@@ -1475,10 +1546,12 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "social",
    "tags": [
+    "social",
     "food",
-    "fundraising"
+    "freebies",
+    "volunteering"
    ],
    "title": {
     "en": "Join us on Friday",
@@ -1530,8 +1603,10 @@
     }
    ],
    "categories": [
+    "social",
     "food",
-    "fundraising"
+    "freebies",
+    "volunteering"
    ]
   },
   {
@@ -1555,9 +1630,9 @@
    "category": "cultural",
    "tags": [
     "cultural",
+    "social",
     "food",
-    "arts",
-    "social"
+    "arts"
    ],
    "title": {
     "en": "SAWT AL-SUDAN | صوت السودان",
@@ -1625,9 +1700,9 @@
    ],
    "categories": [
     "cultural",
+    "social",
     "food",
-    "arts",
-    "social"
+    "arts"
    ]
   },
   {
@@ -1651,8 +1726,9 @@
    "category": "academic",
    "tags": [
     "academic",
-    "food",
-    "social"
+    "social",
+    "cultural",
+    "food"
    ],
    "title": {
     "en": "It’s time to dive into our November read: Carmilla by J. Sheridan Le Fanu!",
@@ -1706,8 +1782,9 @@
    ],
    "categories": [
     "academic",
-    "food",
-    "social"
+    "social",
+    "cultural",
+    "food"
    ]
   },
   {
@@ -1728,11 +1805,12 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "spiritual",
    "tags": [
-    "food",
+    "spiritual",
     "workshops",
-    "academic"
+    "social",
+    "food"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1793,9 +1871,10 @@
     }
    ],
    "categories": [
-    "food",
+    "spiritual",
     "workshops",
-    "academic"
+    "social",
+    "food"
    ]
   },
   {
@@ -1818,7 +1897,8 @@
    },
    "category": "workshops",
    "tags": [
-    "workshops"
+    "workshops",
+    "academic"
    ],
    "title": {
     "en": "WORKSHOP ESPecially Connected!",
@@ -1864,7 +1944,8 @@
     }
    ],
    "categories": [
-    "workshops"
+    "workshops",
+    "academic"
    ]
   },
   {
@@ -1887,7 +1968,10 @@
    },
    "category": "spiritual",
    "tags": [
-    "spiritual"
+    "spiritual",
+    "cultural",
+    "social",
+    "campus"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -1961,7 +2045,10 @@
     }
    ],
    "categories": [
-    "spiritual"
+    "spiritual",
+    "cultural",
+    "social",
+    "campus"
    ]
   },
   {
@@ -1982,9 +2069,12 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "spiritual",
    "tags": [
-    "social"
+    "spiritual",
+    "social",
+    "networking",
+    "gaming"
    ],
    "title": {
     "en": "As-salamu alaykum!",
@@ -2030,7 +2120,10 @@
     }
    ],
    "categories": [
-    "social"
+    "spiritual",
+    "social",
+    "networking",
+    "gaming"
    ]
   },
   {
@@ -2051,10 +2144,11 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "spiritual",
    "tags": [
+    "spiritual",
     "social",
-    "sports"
+    "cultural"
    ],
    "title": {
     "en": "As-salamu alaykum,",
@@ -2100,8 +2194,9 @@
     }
    ],
    "categories": [
+    "spiritual",
     "social",
-    "sports"
+    "cultural"
    ]
   },
   {
@@ -2122,10 +2217,12 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "study",
    "tags": [
-    "academic",
-    "food"
+    "study",
+    "freebies",
+    "social",
+    "wellness"
    ],
    "title": {
     "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
@@ -2171,8 +2268,10 @@
     }
    ],
    "categories": [
-    "academic",
-    "food"
+    "study",
+    "freebies",
+    "social",
+    "wellness"
    ]
   },
   {
@@ -2195,7 +2294,10 @@
    },
    "category": "academic",
    "tags": [
-    "academic"
+    "academic",
+    "career",
+    "networking",
+    "cultural"
    ],
    "title": {
     "en": "(English follows)",
@@ -2236,7 +2338,10 @@
     }
    ],
    "categories": [
-    "academic"
+    "academic",
+    "career",
+    "networking",
+    "cultural"
    ]
   },
   {
@@ -2257,9 +2362,11 @@
     },
     "avatar": null
    },
-   "category": "sustainability",
+   "category": "freebies",
    "tags": [
-    "sustainability"
+    "freebies",
+    "sustainability",
+    "campus"
    ],
    "title": {
     "en": "The last day to shop at the Free Store this semester will be",
@@ -2309,7 +2416,9 @@
     }
    ],
    "categories": [
-    "sustainability"
+    "freebies",
+    "sustainability",
+    "campus"
    ]
   },
   {
@@ -2330,10 +2439,12 @@
     },
     "avatar": null
    },
-   "category": "fundraising",
+   "category": "freebies",
    "tags": [
+    "freebies",
+    "volunteering",
     "fundraising",
-    "volunteering"
+    "campus"
    ],
    "title": {
     "en": "Our 2025 Free Store impact report is here!",
@@ -2375,8 +2486,10 @@
     }
    ],
    "categories": [
+    "freebies",
+    "volunteering",
     "fundraising",
-    "volunteering"
+    "campus"
    ]
   },
   {
@@ -2397,9 +2510,12 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "gaming",
    "tags": [
-    "social"
+    "gaming",
+    "social",
+    "arts",
+    "campus"
    ],
    "title": {
     "en": "Need a killer outfit for DUSTED?",
@@ -2442,7 +2558,10 @@
     }
    ],
    "categories": [
-    "social"
+    "gaming",
+    "social",
+    "arts",
+    "campus"
    ]
   },
   {
@@ -2466,7 +2585,9 @@
    "category": "sports",
    "tags": [
     "sports",
-    "workshops"
+    "wellness",
+    "workshops",
+    "campus"
    ],
    "title": {
     "en": "Take your swimming to the next level this winter with the Learn to Train program!",
@@ -2510,7 +2631,9 @@
    ],
    "categories": [
     "sports",
-    "workshops"
+    "wellness",
+    "workshops",
+    "campus"
    ]
   },
   {
@@ -2531,12 +2654,12 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "career",
    "tags": [
-    "networking",
-    "cultural",
+    "career",
     "gaming",
-    "sports"
+    "cultural",
+    "academic"
    ],
    "title": {
     "en": "Hello everyone! For stage two in our work with Gen.G",
@@ -2589,10 +2712,10 @@
     }
    ],
    "categories": [
-    "networking",
-    "cultural",
+    "career",
     "gaming",
-    "sports"
+    "cultural",
+    "academic"
    ]
   }
  ]
