@@ -42,6 +42,8 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}      # optional: your own comma-separated list of free models
+          LLM_MAX_CALLS: ${{ vars.LLM_MAX_CALLS }}            # optional: empty = default (45 per run)
         run: python -m pipeline.run
 
       - name: Save new data to the repository

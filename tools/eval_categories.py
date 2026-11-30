@@ -1,6 +1,7 @@
 """Measure how good the category labels are. Run from the project folder:
 
     python tools/eval_categories.py --keywords      keyword fallback only (free, instant)
+    python tools/eval_categories.py --limit 12      only the first 12 examples (saves your free daily requests)
     python tools/eval_categories.py                 the LLM too, if GROQ_API_KEY / OPENROUTER_API_KEY is set
                                                     (about 9 seconds per example on Groq's free plan)
 
@@ -24,6 +25,8 @@ if "--keywords" not in sys.argv and not use_llm:
     print("No API key found (GROQ_API_KEY / OPENROUTER_API_KEY): testing the keyword fallback only.\n")
 cache = os.path.join(tempfile.mkdtemp(), "eval_cache.json")        # never touches data/llm_cache.json
 valid = list(CATEGORY_SPECS)
+limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else len(CASES)
+CASES = CASES[:limit]            # --limit 12: free OpenRouter allows ~50 requests a day, do not spend them all here
 good = wrong = total_tags = from_llm = 0
 for text, ok, forbidden in CASES:
     title = text.split(".")[0][:90]

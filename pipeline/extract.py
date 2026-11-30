@@ -283,6 +283,7 @@ def build_event(post, ocr_text, account, terms, cfg):
         "posted_at": post.taken_at.isoformat(),
         "club": {"handle": account["handle"], **club_names(account), "avatar": None},
         "category": categories[0], "categories": categories, "tags": categories, "category_src": category_src,
+        "category_v": llm_classify.PROMPT_VERSION if category_src == "llm" else None,
         "title": {"en": title_en, "fr": title_fr},
         "description": {"en": desc_en, "fr": desc_fr},
         "start": start.isoformat(), "end": end.isoformat() if end else None,

@@ -21,7 +21,7 @@ const T = {
     weekly: "Weekly until {d}.", weekly_assumed: "Weekly until {d} (end date assumed).",
     biweekly: "Every 2 weeks until {d}.", biweekly_assumed: "Every 2 weeks until {d} (end date assumed).",
     assumed: "The post did not give an end date, so we assumed it ends with the school year ({d}).",
-    unclear: "Only the date was clear in the post – see the original post for the rest.",
+    unclear: "Only the date is confirmed – see the post for details.",
     view_post: "View original post ↗", last_updated: "Last updated", demo: "DEMO DATA – not real events.",
     disclaimer: "Events are collected automatically from clubs' public posts and can contain mistakes. Always check the original post."
   },
@@ -43,7 +43,7 @@ const T = {
     weekly: "Chaque semaine jusqu'au {d}.", weekly_assumed: "Chaque semaine jusqu'au {d} (date de fin présumée).",
     biweekly: "Aux 2 semaines jusqu'au {d}.", biweekly_assumed: "Aux 2 semaines jusqu'au {d} (date de fin présumée).",
     assumed: "La publication ne donnait pas de date de fin; nous supposons qu'il se termine avec l'année scolaire ({d}).",
-    unclear: "Seule la date était claire dans la publication – voir la publication d'origine pour le reste.",
+    unclear: "Seule la date est confirmée – voir la publication.",
     view_post: "Voir la publication d'origine ↗", last_updated: "Dernière mise à jour", demo: "DONNÉES DE DÉMO – ce ne sont pas de vrais événements.",
     disclaimer: "Les événements sont recueillis automatiquement à partir des publications publiques des clubs et peuvent contenir des erreurs. Vérifiez toujours la publication d'origine."
   }

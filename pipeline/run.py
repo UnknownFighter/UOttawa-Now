@@ -161,8 +161,9 @@ def main(demo=False):
         if acct:                                      # pick up edits made in config.yaml
             ev["club"].update(extract.club_names(acct))
         # Categories: only events that never got an LLM answer (or use a category removed from config.yaml) are classified again.
-        # Events labelled by the LLM keep their labels, so a run never asks the LLM the same question twice.
-        if ev.get("category_src") == "llm" and ev.get("categories") and all(c in valid_ids for c in ev["categories"]):
+        # Events labelled by the LLM with the CURRENT prompt keep their labels (change PROMPT_VERSION to relabel everything).
+        if (ev.get("category_src") == "llm" and ev.get("category_v") == llm_classify.PROMPT_VERSION
+                and ev.get("categories") and all(c in valid_ids for c in ev["categories"])):
             continue
         saved_post = ctx["posts"].get(ev["id"], {})
         text_blob = "\n".join(filter(None, [
@@ -184,8 +185,10 @@ def main(demo=False):
         ev["tags"] = cats
         ev["category"] = cats[0]
         ev["category_src"] = src
+        ev["category_v"] = llm_classify.PROMPT_VERSION if src == "llm" else None
     stats = llm_classify.get_stats()
     print(f"categories: {stats['llm_calls']} LLM calls, {stats['cache_hits']} from cache, {stats['keyword_fallbacks']} by keywords"
+          + (f", models used: {stats['by_model']}" if stats.get("by_model") else "")
           + (f", last problem: {stats['last_error']}" if stats["last_error"] else ""))
     events = storage.prune(merge_events(ctx["events"]), now, cfg, tz)
     overridden = {}

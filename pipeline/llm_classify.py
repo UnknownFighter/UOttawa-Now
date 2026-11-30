@@ -22,12 +22,17 @@ PROMPT_VERSION = "v2"      # change when you edit the prompt or the hints below:
 MAX_TAGS = 3
 MAX_BODY_CHARS = 900       # the first lines of a caption say what the event is; more text just costs tokens
 MAX_CACHE_ENTRIES = 3000
-CALL_BUDGET = int(os.getenv("LLM_MAX_CALLS", "45"))        # LLM requests allowed per run
+CALL_BUDGET = int(os.getenv("LLM_MAX_CALLS") or "45")        # LLM requests allowed per run
 MIN_INTERVAL = {                                            # seconds between two calls to the same provider
     "groq": float(os.getenv("GROQ_MIN_INTERVAL", "9")),     # 8,000 tokens/min on the free plan, ~1,000 tokens per call
     "openrouter": float(os.getenv("OPENROUTER_MIN_INTERVAL", "4")),   # free models: 20 requests/min
     "custom": float(os.getenv("LLM_MIN_INTERVAL", "2")),
 }
+# OpenRouter's free models come and go. We try these in order and skip any that no longer exist; "openrouter/free" is the
+# last resort (it can pick a very small model). Set OPENROUTER_MODEL (comma separated) to use your own list.
+DEFAULT_OPENROUTER_MODELS = ["nvidia/nemotron-3-super-120b-a12b:free", "google/gemma-4-31b-it:free",
+                             "nvidia/nemotron-3.5-lightning:free", "openrouter/free"]
+MAX_MODELS_PER_QUESTION = 2    # if the first model gives no usable answer, one more model is tried (each try uses a free request)
 DEFAULT_CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "llm_cache.json"
 
 # One line per category: what it MEANS, so the model does not guess from the id alone.
@@ -65,14 +70,16 @@ EXAMPLES = [
 
 _last_call = {}            # provider name -> time of the last request
 _disabled = {}             # provider name -> why it is switched off for the rest of the run
+_bad_models = set()        # models that no longer exist (404), skipped for the rest of the run
 STATS = {"llm_calls": 0, "cache_hits": 0, "keyword_fallbacks": 0, "rate_limited": 0, "errors": 0,
-         "budget_skipped": 0, "last_error": None}
+         "budget_skipped": 0, "last_error": None, "by_model": {}}
 
 
 def reset_stats():
     for k in STATS:
-        STATS[k] = None if k == "last_error" else 0
+        STATS[k] = None if k == "last_error" else ({} if k == "by_model" else 0)
     _disabled.clear()
+    _bad_models.clear()
     _last_call.clear()
 
 
@@ -92,15 +99,16 @@ def _providers():
     if os.getenv("GROQ_API_KEY", "").strip():
         out.append({"name": "groq", "api_key": os.environ["GROQ_API_KEY"].strip(),
                     "base_url": os.getenv("GROQ_BASE_URL", "https://api.groq.com/openai/v1").rstrip("/"),
-                    "model": os.getenv("GROQ_MODEL", "openai/gpt-oss-20b").strip()})
+                    "models": [os.getenv("GROQ_MODEL", "").strip() or "openai/gpt-oss-20b"]})
     if os.getenv("OPENROUTER_API_KEY", "").strip():
         out.append({"name": "openrouter", "api_key": os.environ["OPENROUTER_API_KEY"].strip(),
                     "base_url": os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/"),
-                    "model": os.getenv("OPENROUTER_MODEL", "openrouter/free").strip()})
+                    "models": [m.strip() for m in os.getenv("OPENROUTER_MODEL", "").split(",") if m.strip()]
+                              or list(DEFAULT_OPENROUTER_MODELS)})
     if os.getenv("LLM_API_KEY", "").strip() and os.getenv("LLM_BASE_URL", "").strip():
         out.append({"name": "custom", "api_key": os.environ["LLM_API_KEY"].strip(),
                     "base_url": os.environ["LLM_BASE_URL"].strip().rstrip("/"),
-                    "model": os.getenv("LLM_MODEL", "openai/gpt-oss-20b").strip()})
+                    "models": [os.getenv("LLM_MODEL", "").strip() or "openai/gpt-oss-20b"]})
     return [p for p in out if p["name"] not in _disabled]
 
 
@@ -173,7 +181,23 @@ def _post(prov, system, user, json_mode):
 
 
 def _ask(prov, system, user, valid):
-    """One question to one provider, with pacing and polite retries. Returns tags or None."""
+    """One question to one provider: tries its models in order (at most MAX_MODELS_PER_QUESTION). Returns tags or None."""
+    tried = 0
+    for model in prov["models"]:
+        if model in _bad_models or prov["name"] in _disabled:
+            continue
+        if tried >= MAX_MODELS_PER_QUESTION:
+            break
+        tried += 1
+        tags = _ask_model(dict(prov, model=model), system, user, valid)
+        if tags:
+            STATS["by_model"][model] = STATS["by_model"].get(model, 0) + 1
+            return tags, model
+    return None
+
+
+def _ask_model(prov, system, user, valid):
+    """One question to one model, with pacing and polite retries. Returns tags or None."""
     json_mode = prov["name"] == "groq" or prov.get("json_mode", False)
     for attempt in range(3):
         gap = MIN_INTERVAL.get(prov["name"], 2.0) - (time.monotonic() - _last_call.get(prov["name"], -1e9))
@@ -203,6 +227,10 @@ def _ask(prov, system, user, valid):
                 _err(f"{prov['name']}: HTTP {e.code}, waiting {int(wait)}s")
                 time.sleep(wait)
                 continue
+            if e.code == 404 or (e.code == 400 and ("model" in detail.lower() or "endpoint" in detail.lower())):
+                _bad_models.add(prov["model"])                 # the model was removed from the free list
+                _err(f"{prov['name']}: model {prov['model']} not available (HTTP {e.code}), trying the next one")
+                return None
             if e.code in (401, 403):
                 _disabled[prov["name"]] = f"HTTP {e.code}: check the API key"
                 _err(f"{prov['name']}: HTTP {e.code} - check the API key secret")
@@ -271,9 +299,10 @@ def classify(title, body, account_default="other", allowed_ids=None, club="", ca
 
     system, user = _system_prompt(valid), _user_prompt(title, body, club, account_default)
     for prov in providers:
-        tags = _ask(prov, system, user, valid)
-        if tags:
-            cache[key] = {"tags": tags, "model": prov["model"], "v": PROMPT_VERSION, "t": int(time.time())}
+        answer = _ask(prov, system, user, valid)
+        if answer:
+            tags, model = answer
+            cache[key] = {"tags": tags, "model": model, "v": PROMPT_VERSION, "t": int(time.time())}
             _save_cache(cache_path, cache)
             return tags, "llm"
     return fallback()
