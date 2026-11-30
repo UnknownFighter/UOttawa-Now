@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:36:30.626968-05:00",
+ "generated_at": "2026-11-29T22:20:54.090529-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -214,7 +214,8 @@
    "categories": [
     "academic"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:Df5EKrCoZWs",
@@ -281,7 +282,8 @@
    "categories": [
     "gaming"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DflNYH3IAeZ",
@@ -301,10 +303,10 @@
     },
     "avatar": null
    },
-   "category": "career",
+   "category": "networking",
    "tags": [
-    "career",
-    "networking"
+    "networking",
+    "career"
    ],
    "title": {
     "en": "HEADSHOTS & HANDSHAKES",
@@ -364,10 +366,11 @@
     }
    ],
    "categories": [
-    "career",
-    "networking"
+    "networking",
+    "career"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:Df-8CyugOAt",
@@ -390,13 +393,11 @@
    "category": "gaming",
    "categories": [
     "gaming",
-    "wellness",
-    "food"
+    "social"
    ],
    "tags": [
     "gaming",
-    "wellness",
-    "food"
+    "social"
    ],
    "title": {
     "en": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!",
@@ -440,7 +441,8 @@
      "image": "data/posters/b6faa10aef70.jpg"
     }
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgFqRabFbS0",
@@ -510,7 +512,8 @@
    "categories": [
     "workshops"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:Df18bA5oBqN",
@@ -530,9 +533,8 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "competitions",
    "tags": [
-    "social",
     "competitions"
    ],
    "title": {
@@ -579,10 +581,10 @@
     }
    ],
    "categories": [
-    "social",
     "competitions"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:Df-fdFXlDaj",
@@ -602,8 +604,9 @@
     },
     "avatar": null
    },
-   "category": "fundraising",
+   "category": "food",
    "tags": [
+    "food",
     "fundraising"
    ],
    "title": {
@@ -657,9 +660,11 @@
     }
    ],
    "categories": [
+    "food",
     "fundraising"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgDP8zcSQci",
@@ -738,7 +743,8 @@
     "spiritual",
     "workshops"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgLFwKaluRh",
@@ -760,7 +766,8 @@
    },
    "category": "sports",
    "tags": [
-    "sports"
+    "sports",
+    "social"
    ],
    "title": {
     "en": "Dow’s Lake Ducks",
@@ -806,9 +813,11 @@
     }
    ],
    "categories": [
-    "sports"
+    "sports",
+    "social"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgHN7C3RTow",
@@ -828,11 +837,9 @@
     },
     "avatar": null
    },
-   "category": "gaming",
+   "category": "social",
    "tags": [
-    "gaming",
-    "food",
-    "campus"
+    "social"
    ],
    "title": {
     "en": "uOttawa’s First Dating Club!",
@@ -878,11 +885,10 @@
     }
    ],
    "categories": [
-    "gaming",
-    "food",
-    "campus"
+    "social"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:Df-fOLMmMEn",
@@ -969,7 +975,8 @@
     "spiritual",
     "sports"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgIyyl7SHat",
@@ -989,9 +996,9 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "wellness",
    "tags": [
-    "food"
+    "wellness"
    ],
    "title": {
     "en": "Take a pause from the busy season and join us for a cozy evening of tea, reflection",
@@ -1034,9 +1041,10 @@
     }
    ],
    "categories": [
-    "food"
+    "wellness"
    ],
-   "category_src": "keywords"
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgKxOpCFQEb",
@@ -1106,7 +1114,8 @@
    "categories": [
     "workshops"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgN4EpCqwj-",
@@ -1172,7 +1181,8 @@
    "categories": [
     "academic"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:Dfvc0d6OOug",
@@ -1251,7 +1261,8 @@
     "food",
     "fundraising"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:Df0fxufyodQ",
@@ -1321,7 +1332,8 @@
    "categories": [
     "academic"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgBhHWcOERq",
@@ -1405,7 +1417,8 @@
    "categories": [
     "campus"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DfkCeb3xCit",
@@ -1483,7 +1496,8 @@
     "fundraising",
     "food"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgAuJ_FFMqW",
@@ -1578,7 +1592,8 @@
     "social",
     "cultural"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgBLTkTGgRw",
@@ -1659,7 +1674,8 @@
     "academic",
     "social"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgJVYj7mDkP",
@@ -1748,7 +1764,8 @@
     "workshops",
     "food"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgP-yvvlfNe",
@@ -1818,7 +1835,8 @@
    "categories": [
     "workshops"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgQGoEOvwYy",
@@ -1916,7 +1934,8 @@
    "categories": [
     "spiritual"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgBBqrdmMqQ",
@@ -1988,7 +2007,8 @@
     "spiritual",
     "social"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgBYTtXmJiU",
@@ -2060,7 +2080,8 @@
     "spiritual",
     "social"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgQrBKGhkyd",
@@ -2137,7 +2158,8 @@
      "image": null
     }
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgRJUzHFOuh",
@@ -2207,7 +2229,8 @@
      "image": "data/posters/61a94d42b92a.jpg"
     }
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgQUjh0oncc",
@@ -2272,7 +2295,8 @@
    "categories": [
     "academic"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:Df_oxE2Fm6-",
@@ -2339,7 +2363,8 @@
    "categories": [
     "social"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DgIgzHxljqw",
@@ -2406,7 +2431,8 @@
    "categories": [
     "sports"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   },
   {
    "id": "instagram:DfFdpRlof_Z",
@@ -2487,7 +2513,8 @@
     "cultural",
     "gaming"
    ],
-   "category_src": "keywords"
+   "category_src": "keywords",
+   "category_v": null
   }
  ]
 }
