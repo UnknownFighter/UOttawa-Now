@@ -90,5 +90,87 @@
   "model": "nvidia/nemotron-3.5-lightning:free",
   "v": "v2",
   "t": 1796009985
+ },
+ "5fb38adaadc4bc497d6638b6fe9b263555c6472afa739a1c8a172b89e125d751": {
+  "tags": [
+   "workshops"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796083900
+ },
+ "68e41a56a689e79fcdd5b6f2faa4ca566ed6dd72a316cadec3052fc23f01e0ef": {
+  "tags": [
+   "academic"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796083975
+ },
+ "72258e148b60821a8aec9ca5cf46c68ed007446006da28ccf70b41c246c62c4e": {
+  "tags": [
+   "arts",
+   "fundraising"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084070
+ },
+ "879a608d73331fdcbd2fc847974a9e2119cb18c62cba0beaba770cae6b92173d": {
+  "tags": [
+   "academic"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084148
+ },
+ "411ed8fbf6749615089970ea574f164993f642a137bbf03c1cc0c3bbafc537eb": {
+  "tags": [
+   "campus"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084220
+ },
+ "a0099b9019ec0ed987a8f345abce54fe91c755b852a5723080e266cb573b20bc": {
+  "tags": [
+   "academic"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084295
+ },
+ "5c91e2b5506a26645f729ff4fc6f3ecab6ea74ef7cdacb97ba08610284cf0d19": {
+  "tags": [
+   "cultural"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084370
+ },
+ "9317a7a671f88c8a1bbeff4175f1f943ce6aac91e1e8131c73610b33ab007ed1": {
+  "tags": [
+   "arts",
+   "social"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084447
+ },
+ "de3c9495fcd6136631e54c104a4836b166aa8ae04ceaddcd4b26126d2c7c35f5": {
+  "tags": [
+   "spiritual"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084525
+ },
+ "135bbe33b63041ee4e912a325ddfcb5474ec262343826f28579aa338cd14fa3c": {
+  "tags": [
+   "workshops"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1796084593
  }
 }
