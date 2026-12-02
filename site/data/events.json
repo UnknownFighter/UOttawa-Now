@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:06:19.800419-05:00",
+ "generated_at": "2026-12-02T04:03:09.633900-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -216,467 +216,6 @@
    ],
    "category_src": "keywords",
    "category_v": null
-  },
-  {
-   "id": "instagram:DflNYH3IAeZ",
-   "platform": "instagram",
-   "post_id": "DflNYH3IAeZ",
-   "post_url": "https://www.instagram.com/p/DflNYH3IAeZ/",
-   "posted_at": "2026-11-11T00:36:42+00:00",
-   "club": {
-    "handle": "nsbeuottawa",
-    "name": {
-     "en": "uOttawa chapter of the National Society of Black Engineers",
-     "fr": "Société nationale des ingénieurs noirs chapitre de l'uOttawa"
-    },
-    "acronym": {
-     "en": "NSBE",
-     "fr": "SNIN"
-    },
-    "avatar": null
-   },
-   "category": "networking",
-   "tags": [
-    "networking",
-    "career"
-   ],
-   "title": {
-    "en": "HEADSHOTS & HANDSHAKES",
-    "fr": "HEADSHOTS & HANDSHAKES"
-   },
-   "description": {
-    "en": "📸🤝🏾 HEADSHOTS & HANDSHAKES\nReady to take your professional presence to the next level? Join NSBE uOttawa for an evening of networking, career development, and new connections!\n✨ Resume reviews with professionals\n📸 Professional LinkedIn headshots\n🤝🏾 Networking with fellow students and professionals\nCome prepared to connect, learn, and invest in your future. Don’t miss out!\nRegister now!",
-    "fr": "📸🤝🏾 HEADSHOTS & HANDSHAKES\n📸 Professional LinkedIn headshots\nRegister now!\n📸🤝🏾 PORTRAITS ET RÉSEAUTAGE\nPrêt(e) à faire passer ta présence professionnelle au niveau supérieur? Rejoins NSBE uOttawa pour une soirée dédiée au réseautage, au développement professionnel et aux nouvelles connexions!\n✨ Révision de CV avec des professionnels\n📸 Photos professionnelles pour LinkedIn\n🤝🏾Réseautage avec d’autres étudiants et professionnels\nUne belle occasion de développer ton réseau, de mettre ton profil en valeur et d’investir dans ton avenir professionnel!\nInscris-toi dès maintenant!"
-   },
-   "start": "2026-11-23T17:00:00-05:00",
-   "end": "2026-11-23T22:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 300,
-   "location": {
-    "text": "STM 117",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/79d3e2ead0cc.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DfpsvA7Ae45",
-     "url": "https://www.instagram.com/p/DfpsvA7Ae45/",
-     "posted_at": "2026-11-12T18:31:03+00:00",
-     "is_reel": true,
-     "image": null
-    },
-    {
-     "id": "instagram:Df95L2zmzGG",
-     "url": "https://www.instagram.com/p/Df95L2zmzGG/",
-     "posted_at": "2026-11-20T14:41:17+00:00",
-     "is_reel": false,
-     "image": null
-    },
-    {
-     "id": "instagram:DflNYH3IAeZ",
-     "url": "https://www.instagram.com/p/DflNYH3IAeZ/",
-     "posted_at": "2026-11-11T00:36:42+00:00",
-     "is_reel": false,
-     "image": "data/posters/79d3e2ead0cc.jpg"
-    }
-   ],
-   "categories": [
-    "networking",
-    "career"
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
-  },
-  {
-   "id": "instagram:Df-8CyugOAt",
-   "platform": "instagram",
-   "post_id": "Df-8CyugOAt",
-   "post_url": "https://www.instagram.com/p/Df-8CyugOAt/",
-   "posted_at": "2026-11-21T00:36:48+00:00",
-   "club": {
-    "handle": "uo.ebc",
-    "name": {
-     "en": "Engineering Business Club",
-     "fr": "Club de génie et commerce"
-    },
-    "acronym": {
-     "en": "UOEBC",
-     "fr": "CGCUO"
-    },
-    "avatar": null
-   },
-   "category": "gaming",
-   "categories": [
-    "gaming",
-    "social"
-   ],
-   "tags": [
-    "gaming",
-    "social"
-   ],
-   "title": {
-    "en": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!",
-    "fr": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!"
-   },
-   "description": {
-    "en": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!🎲🃏\n\nBefore finals take over, come take a break, meet new people, and enjoy a fun evening with the Engineering Business Club (EBC)!\n\nWhether you’re coming with friends or showing up solo, everyone’s welcome!\n\nWhat’s waiting for you?\n🎮 Board games, UNO & friendly competitions\n🍪 Snacks & refreshments\n🎁 Self-care giveaways & exciting prizes\n🤝 New friends and connections!\n\n💆‍♀️ ♟️SPECIAL THANK YOU TO OUR SPONSORS!\n\nA huge thank you to @exhalospa and @studio.staja for generously supporting our event and helping us bring some extra self-care and some fun to students before exam season! \n\n🎟️ FREE ENTRY | OPEN TO ALL STUDENTS\n\nSee you there!",
-    "fr": "ONE LAST GAME NIGHT BEFORE EXAM SEASON!🎲🃏\n\nBefore finals take over, come take a break, meet new people, and enjoy a fun evening with the Engineering Business Club (EBC)!\n\nWhether you’re coming with friends or showing up solo, everyone’s welcome!\n\nWhat’s waiting for you?\n🎮 Board games, UNO & friendly competitions\n🍪 Snacks & refreshments\n🎁 Self-care giveaways & exciting prizes\n🤝 New friends and connections!\n\n💆‍♀️ ♟️SPECIAL THANK YOU TO OUR SPONSORS!\n\nA huge thank you to @exhalospa and @studio.staja for generously supporting our event and helping us bring some extra self-care and some fun to students before exam season! \n\n🎟️ FREE ENTRY | OPEN TO ALL STUDENTS\n\nSee you there!"
-   },
-   "start": "2026-11-23T17:30:00-05:00",
-   "end": "2026-11-23T19:30:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 120,
-   "location": {
-    "text": "CBY A04",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en"
-   ],
-   "language_note": "maybe_en",
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/b6faa10aef70.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Df-8CyugOAt",
-     "url": "https://www.instagram.com/p/Df-8CyugOAt/",
-     "posted_at": "2026-11-21T00:36:48+00:00",
-     "is_reel": false,
-     "image": "data/posters/b6faa10aef70.jpg"
-    }
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
-  },
-  {
-   "id": "instagram:DgFqRabFbS0",
-   "platform": "instagram",
-   "post_id": "DgFqRabFbS0",
-   "post_url": "https://www.instagram.com/p/DgFqRabFbS0/",
-   "posted_at": "2026-11-23T15:04:53+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "workshops",
-   "tags": [
-    "workshops"
-   ],
-   "title": {
-    "en": "WORKSHOP BEYOND THE BREADBOARD",
-    "fr": "Joignez-vous à nous pour apprendre les bases de la conception de circuits et du…"
-   },
-   "description": {
-    "en": "🔌 WORKSHOP: BEYOND THE BREADBOARD⚡\nJoin us to learn the fundamentals of circuit design and PCB development! Explore electronic components, build circuits, and discover how to design your very own circuit board.\nWhether you’re new to electronics or looking to expand your hardware skills, this workshop is for you!\n🔗 Sign up through the link in our bio!\nSee you there! 💙\n🔌 ATELIER : BEYOND THE BREADBOARD ⚡",
-    "fr": "Joignez-vous à nous pour apprendre les bases de la conception de circuits et du développement de PCB! Découvrez les composants électroniques, construisez des circuits et apprenez à concevoir votre propre carte électronique.\nQue vous soyez novice en électronique ou que vous souhaitiez approfondir vos compétences en matériel électronique, cet atelier est fait pour vous!\n🔗 Inscrivez-vous via le lien dans notre bio!\nOn vous attend! 💙"
-   },
-   "start": "2026-11-23T18:00:00-05:00",
-   "end": "2026-11-23T20:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 120,
-   "location": {
-    "text": "STM 364",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/91da26def37a.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgFqRabFbS0",
-     "url": "https://www.instagram.com/p/DgFqRabFbS0/",
-     "posted_at": "2026-11-23T15:04:53+00:00",
-     "is_reel": false,
-     "image": "data/posters/91da26def37a.jpg"
-    }
-   ],
-   "categories": [
-    "workshops"
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
-  },
-  {
-   "id": "instagram:Df18bA5oBqN",
-   "platform": "instagram",
-   "post_id": "Df18bA5oBqN",
-   "post_url": "https://www.instagram.com/p/Df18bA5oBqN/",
-   "posted_at": "2026-11-17T12:35:02+00:00",
-   "club": {
-    "handle": "wiis.uo",
-    "name": {
-     "en": "Women in International Security uOttawa",
-     "fr": "Femmes en sécurité internationale uOttawa"
-    },
-    "acronym": {
-     "en": "WIIS",
-     "fr": "WIIS"
-    },
-    "avatar": null
-   },
-   "category": "competitions",
-   "tags": [
-    "competitions"
-   ],
-   "title": {
-    "en": "Think you know Feminist Foreign Policy?",
-    "fr": "Vous pensez en savoir sur la politique étrangère féministe?"
-   },
-   "description": {
-    "en": "🧠Think you know Feminist Foreign Policy? Join us for our final event of the semester as we put your knowledge to the test with a Trivia Night focused on Feminist Foreign Policy!\nBring your friends, enjoy some food and compete for prizes!!! \n🔗 RSVP through the link in our bio",
-    "fr": "🧠 Vous pensez en savoir sur la politique étrangère féministe? Joignez-vous à nous pour notre dernier événement du semestre pour mettre vos connaissances à l’épreuve lors d’une soirée quiz portant sur la politique étrangère féministe! \nInvitez vos amis et venez tenter votre chance pour remporter des prix!!! \n🔗 Confirmez votre présence en remplissant le formulaire dans notre bio"
-   },
-   "start": "2026-11-23T18:30:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Simard 221",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/ae8e7199a79d.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Df18bA5oBqN",
-     "url": "https://www.instagram.com/p/Df18bA5oBqN/",
-     "posted_at": "2026-11-17T12:35:02+00:00",
-     "is_reel": false,
-     "image": "data/posters/ae8e7199a79d.jpg"
-    }
-   ],
-   "categories": [
-    "competitions"
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
-  },
-  {
-   "id": "instagram:Df-fdFXlDaj",
-   "platform": "instagram",
-   "post_id": "Df-fdFXlDaj",
-   "post_url": "https://www.instagram.com/p/Df-fdFXlDaj/",
-   "posted_at": "2026-11-20T20:15:41+00:00",
-   "club": {
-    "handle": "uottawa.susa",
-    "name": {
-     "en": "Sudanese Students Association",
-     "fr": "Association des étudiants soudanais"
-    },
-    "acronym": {
-     "en": "SUSA",
-     "fr": "AÉS"
-    },
-    "avatar": null
-   },
-   "category": "food",
-   "tags": [
-    "food",
-    "fundraising"
-   ],
-   "title": {
-    "en": "Join us for our Bake Sale!",
-    "fr": "Rejoignez-nous pour notre vente de pâtisseries !"
-   },
-   "description": {
-    "en": "Join us for our Bake Sale! 🤎\nCome satisfy your sweet tooth! 🫶🏽",
-    "fr": "Rejoignez-nous pour notre vente de pâtisseries ! 🤎\nVenez vous régaler ! 🫶🏽"
-   },
-   "start": "2026-11-24T13:00:00-05:00",
-   "end": "2026-11-24T16:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 180,
-   "location": {
-    "text": "CRX C524",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/f051b9fdcec5.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Df-fdFXlDaj",
-     "url": "https://www.instagram.com/p/Df-fdFXlDaj/",
-     "posted_at": "2026-11-20T20:15:41+00:00",
-     "is_reel": false,
-     "image": "data/posters/f051b9fdcec5.jpg"
-    },
-    {
-     "id": "instagram:Df-f6i4SfXY",
-     "url": "https://www.instagram.com/p/Df-f6i4SfXY/",
-     "posted_at": "2026-11-20T20:21:18+00:00",
-     "is_reel": true,
-     "image": null
-    }
-   ],
-   "categories": [
-    "food",
-    "fundraising"
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
-  },
-  {
-   "id": "instagram:DgDP8zcSQci",
-   "platform": "instagram",
-   "post_id": "DgDP8zcSQci",
-   "post_url": "https://www.instagram.com/p/DgDP8zcSQci/",
-   "posted_at": "2026-11-22T16:37:22+00:00",
-   "club": {
-    "handle": "uomsa.aemuo",
-    "name": {
-     "en": "uOttawa Muslim Students Association",
-     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "uOMSA",
-     "fr": "AÉMuO"
-    },
-    "avatar": null
-   },
-   "category": "spiritual",
-   "tags": [
-    "spiritual",
-    "workshops"
-   ],
-   "title": {
-    "en": "As-salamu alaykum!",
-    "fr": "Petit rappel pour notre atelier DÉVELOPPER L’AUTODISCIPLINE!"
-   },
-   "description": {
-    "en": "As-salamu alaykum! 🌷\n📣 A friendly reminder about our BUILDING SELF-DISCIPLINE workshop!\nJoin us for an interactive session with activities, practical resources, and reflection on building intentional habits for growth in our deen, studies, and personal lives. 🤍\nSee you there, InshaAllah!\nAs-salamu alaykum! 🌷",
-    "fr": "📣 Petit rappel pour notre atelier DÉVELOPPER L’AUTODISCIPLINE!\nJoignez-vous à nous pour des activités interactives, des ressources pratiques et un moment de réflexion afin de développer de bonnes habitudes dans notre deen, nos études et notre vie personnelle. 🤍\nAu plaisir de vous y voir, inshaAllah!"
-   },
-   "start": "2026-11-24T18:00:00-05:00",
-   "end": "2026-11-24T20:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 120,
-   "location": {
-    "text": "SMD 428",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/ffa69f478e01.jpg",
-   "is_reel": true,
-   "posts": [
-    {
-     "id": "instagram:DgDP8zcSQci",
-     "url": "https://www.instagram.com/p/DgDP8zcSQci/",
-     "posted_at": "2026-11-22T16:37:22+00:00",
-     "is_reel": true,
-     "image": "data/posters/ffa69f478e01.jpg"
-    },
-    {
-     "id": "instagram:DgF0pkyOjg7",
-     "url": "https://www.instagram.com/p/DgF0pkyOjg7/",
-     "posted_at": "2026-11-23T16:41:57+00:00",
-     "is_reel": true,
-     "image": null
-    }
-   ],
-   "categories": [
-    "spiritual",
-    "workshops"
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
   },
   {
    "id": "instagram:DgLFwKaluRh",
@@ -1854,8 +1393,8 @@
    "categories": [
     "spiritual"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgBBqrdmMqQ",
@@ -1927,8 +1466,8 @@
     "spiritual",
     "social"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgBYTtXmJiU",
@@ -2000,8 +1539,8 @@
     "spiritual",
     "social"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgQrBKGhkyd",
@@ -2078,8 +1617,8 @@
      "image": null
     }
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgRJUzHFOuh",
@@ -2099,12 +1638,12 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "study",
    "categories": [
-    "food"
+    "study"
    ],
    "tags": [
-    "food"
+    "study"
    ],
    "title": {
     "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
@@ -2149,8 +1688,8 @@
      "image": "data/posters/61a94d42b92a.jpg"
     }
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgQUjh0oncc",
@@ -2170,9 +1709,10 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "career",
    "tags": [
-    "academic"
+    "career",
+    "networking"
    ],
    "title": {
     "en": "(English follows)",
@@ -2213,10 +1753,11 @@
     }
    ],
    "categories": [
-    "academic"
+    "career",
+    "networking"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:Df_oxE2Fm6-",
@@ -2283,8 +1824,8 @@
    "categories": [
     "social"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DgIgzHxljqw",
@@ -2351,8 +1892,8 @@
    "categories": [
     "sports"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   },
   {
    "id": "instagram:DfFdpRlof_Z",
@@ -2375,7 +1916,6 @@
    "category": "career",
    "tags": [
     "career",
-    "cultural",
     "gaming"
    ],
    "title": {
@@ -2430,11 +1970,10 @@
    ],
    "categories": [
     "career",
-    "cultural",
     "gaming"
    ],
-   "category_src": "keywords",
-   "category_v": null
+   "category_src": "llm",
+   "category_v": "v2"
   }
  ]
 }
