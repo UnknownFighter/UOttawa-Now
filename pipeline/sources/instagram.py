@@ -14,6 +14,7 @@ from datetime import datetime, timedelta, timezone
 
 from ..models import Post
 
+MAX_CATCHUP_DAYS = 21     # after an outage, how far back the next run may go
 WINDOW_DAYS = 3             # normal runs: only posts from the last N days (the 2 first posts of a profile may be pinned)
 PINNED_SLOTS = 3            # Instagram allows up to 3 pinned posts, shown first whatever their date
 POST_DELAY = (2.5, 5.0)     # seconds between two posts
@@ -75,7 +76,17 @@ def fetch(account, limit, first=False):
             _blocked = f"Instagram is refusing this connection ({type(e).__name__}); remaining accounts skipped, will retry next run"
         raise RuntimeError(f"{type(e).__name__}: {str(e)[:140]}") from e
 
-    cutoff = None if first else datetime.now(timezone.utc) - timedelta(days=WINDOW_DAYS)
+    cutoff, days = None, WINDOW_DAYS
+    if not first:
+        since = account.get("since")            # when this account last finished a run without problems
+        if since:                               # after an outage go back far enough to catch up (at most MAX_CATCHUP_DAYS)
+            try:
+                gap = (datetime.now(timezone.utc) - datetime.fromisoformat(since)).days + 2
+                days = min(max(WINDOW_DAYS, gap), MAX_CATCHUP_DAYS)
+            except ValueError:
+                pass
+        cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+        limit = min(max(limit, 2 * days), 30)   # a longer window may hold more posts
     posts, seen, skipped, note = [], 0, 0, None
     try:
         for p in profile.get_posts():

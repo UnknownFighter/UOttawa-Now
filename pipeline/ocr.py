@@ -1,4 +1,5 @@
 """OCR (Tesseract, free + open source). Runs only in the scheduled job - never for website visitors."""
+import os
 from io import BytesIO
 
 
@@ -6,6 +7,10 @@ def ocr_image_url(url):
     try:
         import pytesseract
         import requests
+        cmd = os.getenv("TESSERACT_CMD") or next((p for p in (r"C:\Program Files\Tesseract-OCR\tesseract.exe",
+                                                           r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe") if os.path.exists(p)), None)
+        if cmd:
+            pytesseract.pytesseract.tesseract_cmd = cmd
         from PIL import Image
         img = Image.open(BytesIO(requests.get(url, timeout=30).content)).convert("L")
         if img.width < 1000:                      # small text reads better when enlarged

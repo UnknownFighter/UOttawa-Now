@@ -171,14 +171,46 @@ def apply_event_overrides(ev, cfg):
     return ev
 
 
+LAST_SKIP = None      # why the last post did not become an event (run.py writes it to data/skipped_posts.json)
+
+
+def _skip(reason):
+    global LAST_SKIP
+    LAST_SKIP = reason
+
+
+# "Informational" posts that are never events: video series, episodes, a new video / podcast / newsletter / infographic ...
+# They are dropped even when they contain a date, unless the post ALSO shows real event cues (screening, RSVP, in person ...).
+STRONG_NON_EVENT_RE = re.compile(r"\b(?:" + "|".join([
+    r"(?:informational|information|informative|educational|awareness|explainer|video|youtube) (?:video )?series",
+    r"serie (?:de )?videos?", r"serie (?:d')?(?:information|informative|educative)",
+    r"episode\s*#?\d+", r"(?:new|latest|next|nouvel|nouvelle) (?:episode|video|vlog|podcast|reel|article|blog ?post|newsletter|infographic|issue|numero)",
+    r"nouvel episode", r"nouvelle video", r"podcast", r"infographic\w*", r"newsletter", r"infolettre", r"blog ?post",
+    r"now (?:live|available|streaming)", r"watch (?:it |now |here )?on (?:youtube|our)", r"link in (?:our )?bio to (?:watch|read|listen)",
+]) + r")\b")
+EVENT_CUE_RE = re.compile(r"\b(?:screening|projection|viewing party|watch party|join us (?:in person|at)|in[- ]person|rsvp|register|registration|"
+                          r"inscri\w+|doors|tickets?|billets?|recording|enregistrement|panel|workshop|atelier|salle|room \w*\d|local \w*\d)\b")
+
+
+def _non_event_match(text, has_time, has_location):
+    """Returns the reason (a short text) if the post is an announcement, else None."""
+    n = dates.norm(text or "")
+    m = STRONG_NON_EVENT_RE.search(n)
+    if m and not EVENT_CUE_RE.search(n):
+        return f"announcement: '{m.group(0)}' (video series / informational post)"
+    m = NON_EVENT_RE.search(n)
+    if m and not (has_time and has_location):
+        return f"announcement: '{m.group(0)}' without a specific time and place"
+    return None
+
+
 def _is_non_event(text, has_time, has_location):
-    """True for announcements. A real event stays only when the post gives BOTH a specific time and a place."""
-    if not NON_EVENT_RE.search(dates.norm(text or "")):
-        return False
-    return not (has_time and has_location)
+    """True for announcements. (A real event stays when it shows event cues, or a specific time AND a place.)"""
+    return _non_event_match(text, has_time, has_location) is not None
 
 
 def build_event(post, ocr_text, account, terms, cfg):
+    _skip("hidden by an override in config.yaml, or not an event")
     tz = ZoneInfo(cfg["timezone"])
     caption = post.caption or ""
     raw = (caption + "\n" + (ocr_text or "")).strip()   # merge caption + image text
@@ -191,11 +223,14 @@ def build_event(post, ocr_text, account, terms, cfg):
     until_hits = [h for h in hits if h.kind == "until"]
     main = ev_hits[0] if ev_hits else (dl_hits[0] if dl_hits else None)
     if main is None:
-        return None                                  # no clear date anywhere -> skip the post
+        _skip("no date found in the caption or the poster text")
+        return None
 
     start_t, end_t = dates.find_times(t)
     location = details.find_location(raw)
-    if _is_non_event(raw, start_t is not None, bool(location)):
+    why = _non_event_match(raw, start_t is not None, bool(location))
+    if why:
+        _skip(why)
         return None
 
     start_date, end_date = main.start, main.end

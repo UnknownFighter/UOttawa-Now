@@ -1,8 +1,8 @@
 name: Update events and deploy site
 
 on:
-  schedule:
-    - cron: "17 11 * * *"          # once a day, 11:17 UTC (about 6:17 am Ottawa time)
+  # schedule:   (switched off: scraping runs on this PC, see tools/LOCAL_RUNNER.md; remove the # signs to switch it back on)
+  #   - cron: "17 11 * * *"
   workflow_dispatch:               # lets you press "Run workflow" by hand
   push:
     branches: [main]

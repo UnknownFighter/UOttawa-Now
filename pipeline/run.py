@@ -63,7 +63,12 @@ def process_post(post, account, ctx):
 
     ev = extract.build_event(post, ocr_text, account, ctx["terms"], cfg)
     if ev is None:
-        return None                                   # no date -> not an event
+        reason = extract.LAST_SKIP or "not an event"
+        entry["skip"] = reason
+        ctx.setdefault("skipped", {})[key] = {"handle": post.handle, "url": post.url, "reason": reason,
+                                              "text": (post.caption or "").replace("\n", " ")[:110],
+                                              "posted_at": post.taken_at.isoformat()}
+        return "skipped"
     old = ctx["events"].get(ev["id"])
     if old:                                           # caption was edited: keep history
         ev["updates"], ev["status"] = old["updates"], old["status"]
@@ -103,6 +108,8 @@ def main(demo=False):
             skey = f"{plat}:{handle}"
             first = skey not in state["accounts"]
             limit = cfg["posts_first_run"] if first else cfg["posts_per_run"]
+            if not first and state["accounts"][skey].get("last_ok"):      # lets the adapter catch up after a failed period
+                acct = dict(acct, since=state["accounts"][skey]["last_ok"])
             by_platform.setdefault(plat, []).append((acct, skey, first, limit))
 
         for plat, jobs in by_platform.items():
@@ -136,7 +143,8 @@ def main(demo=False):
                 if not partial:                               # a cut-short first scrape must be repeated next time
                     state["accounts"][skey] = {"first_scraped": state["accounts"].get(skey, {}).get("first_scraped", now.isoformat()),
                                                "last_ok": now.isoformat()}
-                status[skey] = {"ok": not partial, "posts": len(posts), "new": outcome.count("new"), "updates": outcome.count("updated")}
+                status[skey] = {"ok": not partial, "posts": len(posts), "new": outcome.count("new"), "updates": outcome.count("updated"),
+                                "skipped": outcome.count("skipped")}
                 if info.get("note"):
                     status[skey]["note"] = info["note"]
                 print(f"  [{skey}] ok: {status[skey]}")
@@ -204,6 +212,10 @@ def main(demo=False):
         return
     storage.write_json(EVENTS_FILE, payload)
     storage.write_json(ROOT / "site" / "data" / "status.json", {"last_run": now.isoformat(), "accounts": status, "llm": stats})
+    old_skips = storage.read_json(ROOT / "data" / "skipped_posts.json", {})      # why posts did NOT become events
+    old_skips.update(ctx.get("skipped", {}))
+    storage.write_json(ROOT / "data" / "skipped_posts.json",
+                       dict(sorted(old_skips.items(), key=lambda kv: kv[1].get("posted_at", ""), reverse=True)[:200]))
     storage.write_json(ROOT / "data" / "state.json", state)
     keep_after = now.date().toordinal() - 120
     ctx["posts"] = {k: v for k, v in ctx["posts"].items() if datetime.fromisoformat(v["seen"]).toordinal() >= keep_after}
