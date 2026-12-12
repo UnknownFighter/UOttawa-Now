@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:32:06.127668-05:00",
+ "generated_at": "2026-12-11T18:14:08.678672-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -114,6 +114,117 @@
   }
  ],
  "events": [
+  {
+   "id": "instagram:DdjsaIZmzub",
+   "platform": "instagram",
+   "post_id": "DdjsaIZmzub",
+   "post_url": "https://www.instagram.com/p/DdjsaIZmzub/",
+   "posted_at": "2026-09-21T17:26:35+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual",
+    "workshops",
+    "sustainability"
+   ],
+   "tags": [
+    "spiritual",
+    "workshops",
+    "sustainability"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "As-salamu alaykum,",
+    "fr": "Baqatuna | باقتنا"
+   },
+   "description": {
+    "en": "As-salamu alaykum,\nIntroducing… a collab with Baqatuna!\n🌸 Baqatuna | باقتنا 🌸\n📚 A Saturday Islamic Learning Program by uOMSA & Baqatuna 🤲\n✨ Registration is open year-round! Link in bio 🔗\nJoin us every Saturday for a structured learning program covering, at your choice of classes:\n📖 Qur’an — Hifdh & memorization\n🕌 Tajweed — Qur’an recitation, pronunciation & rules\n🔤 Arabic Level 1 — Complete beginners welcome, including those starting from the alphabet\n💬 Arabic Level 2 — Dictation, grammar, conversation, vocabulary & practical Arabic\n🌿 Additional Islamic Topics— More subjects may be added as the program develops\n👨‍🏫👩‍🏫 Qualified Teachers\nLearn with trustworthy, vetted teachers with established chains of transmission (sanad) tracing back to the Prophet ﷺ.\n🏫 Why Baqatuna?\nInstead of scattered one-hour classes throughout the week, Baqatuna brings multiple subjects together into one organized Saturday school, helping students learn consistently and progress together in a supportive environment. Choose what you want to learn and build your own learning path. 🌱\n👥 Brothers & sisters welcome\nSeparate classes will be provided for brothers and sisters.\n🌸 Come learn, grow, and build your connection with the Qur’an and Islamic knowledge.\nBaqatuna | باقتنا 🤲\nAs-salamu alaykum,\n🌸 Baqatuna | باقتنا 🌸",
+    "fr": "🌸 Baqatuna | باقتنا 🌸\n📚 A Saturday Islamic Learning Program by uOMSA & Baqatuna 🤲\n💬 Arabic Level 2 — Dictation, grammar, conversation, vocabulary & practical Arabic\n👨‍🏫👩‍🏫 Qualified Teachers\n🏫 Why Baqatuna?\nBaqatuna | باقتنا 🤲\nNous vous présentons… une collaboration avec Baqatuna!\n🌸 Baqatuna | باقتنا 🌸\n📚 Un programme d’apprentissage islamique du samedi par uOMSA & Baqatuna 🤲\n✨ Les inscriptions sont ouvertes toute l’année! Lien en bio 🔗\nJoignez-vous à nous chaque samedi pour un programme d’apprentissage structuré comprenant, au choix :\n📖 Coran — Hifdh et mémorisation\n🕌 Tajwid — Récitation du Coran, prononciation et règles\n🔤 Arabe niveau 1 — Les débutants complets sont les bienvenus, y compris ceux qui commencent par l’alphabet\n💬 Arabe niveau 2 — Dictée, grammaire, conversation, vocabulaire et arabe pratique\n🌿 Sujets islamiques supplémentaires — D’autres matières pourront être ajoutées au fur et à mesure que le programme se développera\n👨‍🏫👩‍🏫 Des enseignants qualifiés\nApprenez auprè"
+   },
+   "start": "2026-10-03T11:00:00-04:00",
+   "end": "2026-10-03T13:30:00-04:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 150,
+   "location": {
+    "text": "Location: FSS 1007 (may change)",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": {
+    "freq": "weekly",
+    "until": "2027-04-30",
+    "until_assumed": true,
+    "occurrences": [
+     "2026-10-03T11:00:00-04:00",
+     "2026-10-10T11:00:00-04:00",
+     "2026-10-17T11:00:00-04:00",
+     "2026-10-24T11:00:00-04:00",
+     "2026-10-31T11:00:00-04:00",
+     "2026-11-07T11:00:00-05:00",
+     "2026-11-14T11:00:00-05:00",
+     "2026-11-21T11:00:00-05:00",
+     "2026-11-28T11:00:00-05:00",
+     "2026-12-05T11:00:00-05:00",
+     "2026-12-12T11:00:00-05:00",
+     "2026-12-19T11:00:00-05:00",
+     "2026-12-26T11:00:00-05:00",
+     "2027-01-02T11:00:00-05:00",
+     "2027-01-09T11:00:00-05:00",
+     "2027-01-16T11:00:00-05:00",
+     "2027-01-23T11:00:00-05:00",
+     "2027-01-30T11:00:00-05:00",
+     "2027-02-06T11:00:00-05:00",
+     "2027-02-13T11:00:00-05:00",
+     "2027-02-20T11:00:00-05:00",
+     "2027-02-27T11:00:00-05:00",
+     "2027-03-06T11:00:00-05:00",
+     "2027-03-13T11:00:00-05:00",
+     "2027-03-20T11:00:00-04:00",
+     "2027-03-27T11:00:00-04:00",
+     "2027-04-03T11:00:00-04:00",
+     "2027-04-10T11:00:00-04:00",
+     "2027-04-17T11:00:00-04:00",
+     "2027-04-24T11:00:00-04:00"
+    ]
+   },
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/c9659014fdd4.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DdjsaIZmzub",
+     "url": "https://www.instagram.com/p/DdjsaIZmzub/",
+     "posted_at": "2026-09-21T17:26:35+00:00",
+     "is_reel": false,
+     "image": "data/posters/c9659014fdd4.jpg"
+    }
+   ]
+  },
   {
    "id": "instagram:DdZ1LXpKtAJ",
    "platform": "instagram",
@@ -334,13 +445,19 @@
     },
     "avatar": null
    },
-   "category": "study",
+   "category": "food",
    "categories": [
-    "study"
+    "food",
+    "study",
+    "wellness"
    ],
    "tags": [
-    "study"
+    "food",
+    "study",
+    "wellness"
    ],
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
     "fr": "À fond dans les révisions ?"
@@ -360,7 +477,7 @@
    },
    "rsvp_required": true,
    "cost": {
-    "type": "unknown",
+    "type": "free",
     "amount": null
    },
    "languages": [
@@ -382,10 +499,261 @@
      "posted_at": "2026-11-28T02:07:53+00:00",
      "is_reel": false,
      "image": "data/posters/61a94d42b92a.jpg"
+    },
+    {
+     "id": "instagram:Dgft9NhmqIv",
+     "url": "https://www.instagram.com/p/Dgft9NhmqIv/",
+     "posted_at": "2026-12-03T17:57:20+00:00",
+     "is_reel": false,
+     "image": null
+    },
+    {
+     "id": "instagram:DgfuV8zGvyq",
+     "url": "https://www.instagram.com/p/DgfuV8zGvyq/",
+     "posted_at": "2026-12-03T18:00:43+00:00",
+     "is_reel": false,
+     "image": null
+    },
+    {
+     "id": "instagram:DgfuoILGiN9",
+     "url": "https://www.instagram.com/p/DgfuoILGiN9/",
+     "posted_at": "2026-12-03T18:03:12+00:00",
+     "is_reel": false,
+     "image": null
+    },
+    {
+     "id": "instagram:DgfvVgPla0K",
+     "url": "https://www.instagram.com/p/DgfvVgPla0K/",
+     "posted_at": "2026-12-03T18:09:23+00:00",
+     "is_reel": false,
+     "image": null
     }
+   ]
+  },
+  {
+   "id": "instagram:DgYxyqBEcan",
+   "platform": "instagram",
+   "post_id": "DgYxyqBEcan",
+   "post_url": "https://www.instagram.com/p/DgYxyqBEcan/",
+   "posted_at": "2026-12-01T01:16:10+00:00",
+   "club": {
+    "handle": "uossa.aesuo",
+    "name": {
+     "en": "University of Ottawa Senegalese Student Association",
+     "fr": "Association des étudiants sénégalais de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "UOSSA",
+     "fr": "AESUO"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study",
+    "food",
+    "social"
    ],
-   "category_src": "llm",
-   "category_v": "v2"
+   "tags": [
+    "study",
+    "food",
+    "social"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Whether you want to study, enjoy a hot drink, recharge your batteries or simply unwind",
+    "fr": "Que ce soit pour réviser, profiter d’une boisson chaude"
+   },
+   "description": {
+    "en": "Whether you want to study, enjoy a hot drink, recharge your batteries or simply unwind, join us this Friday, December 4 at 5 PM in room Morisset 221 for a study night! 📚",
+    "fr": "Que ce soit pour réviser, profiter d’une boisson chaude, recharger vos batteries ou simplement vous détendre, retrouvez-nous ce vendredi 4 décembre à 17 h en salle Morisset 221 pour une study night! 📚"
+   },
+   "start": "2026-12-04T17:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Morisset 221",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/32a9880ae071.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgYxyqBEcan",
+     "url": "https://www.instagram.com/p/DgYxyqBEcan/",
+     "posted_at": "2026-12-01T01:16:10+00:00",
+     "is_reel": false,
+     "image": "data/posters/32a9880ae071.jpg"
+    },
+    {
+     "id": "instagram:DggYusNBLb6",
+     "url": "https://www.instagram.com/p/DggYusNBLb6/",
+     "posted_at": "2026-12-04T00:11:02+00:00",
+     "is_reel": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgnC_j5xb0J",
+   "platform": "instagram",
+   "post_id": "DgnC_j5xb0J",
+   "post_url": "https://www.instagram.com/p/DgnC_j5xb0J/",
+   "posted_at": "2026-12-06T14:15:05+00:00",
+   "club": {
+    "handle": "uottawa_essaeg",
+    "name": {
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
+    },
+    "acronym": {
+     "en": "ESS",
+     "fr": "AÉG"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic"
+   ],
+   "tags": [
+    "academic"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique…",
+    "fr": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique…"
+   },
+   "description": {
+    "en": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique Montréal in 1989 in an act of gender-based violence that forever changed Canada. \n \nOn the National Day of Remembrance and Action on Violence Against Women, we honour their memory and recognize that gender-based violence remains a reality.\n \nAs a university community, we share a responsibility to help create environments where everyone feels safe, respected and supported.\n \nWe remember. We reflect. And we remain committed to meaningful change🤍  @polymtl",
+    "fr": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique Montréal in 1989 in an act of gender-based violence that forever changed Canada. \n \nOn the National Day of Remembrance and Action on Violence Against Women, we honour their memory and recognize that gender-based violence remains a reality.\n \nAs a university community, we share a responsibility to help create environments where everyone feels safe, respected and supported.\n \nWe remember. We reflect. And we remain committed to meaningful change🤍  @polymtl"
+   },
+   "start": "2026-12-06T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/8a9c9d56ed57.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DgnC_j5xb0J",
+     "url": "https://www.instagram.com/p/DgnC_j5xb0J/",
+     "posted_at": "2026-12-06T14:15:05+00:00",
+     "is_reel": true,
+     "image": "data/posters/8a9c9d56ed57.jpg"
+    },
+    {
+     "id": "instagram:DgnDfsLRYN5",
+     "url": "https://www.instagram.com/p/DgnDfsLRYN5/",
+     "posted_at": "2026-12-06T14:20:05+00:00",
+     "is_reel": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgnOdssJ3aL",
+   "platform": "instagram",
+   "post_id": "DgnOdssJ3aL",
+   "post_url": "https://www.instagram.com/p/DgnOdssJ3aL/",
+   "posted_at": "2026-12-06T15:56:59+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "networking",
+   "categories": [
+    "networking"
+   ],
+   "tags": [
+    "networking"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "On this National Day of Remembrance and Action on Violence Against Women",
+    "fr": "En cette Journée nationale de commémoration et d’action contre la violence faite aux…"
+   },
+   "description": {
+    "en": "On this National Day of Remembrance and Action on Violence Against Women, we honour the 14 women who lost their lives in the École Polytechnique tragedy. We remember their stories and reflect on the importance of standing against gender-based violence. Their memory strengthens our commitment to fostering equality and safety in STEM.",
+    "fr": "En cette Journée nationale de commémoration et d’action contre la violence faite aux femmes, nous rendons hommage aux 14 femmes qui ont perdu la vie lors de la tragédie de l’École Polytechnique. Nous nous souvenons de leurs histoires et réfléchissons à l’importance de lutter contre la violence fondée sur le genre. Leur mémoire renforce notre engagement envers la promotion de l’égalité et de la sécurité dans les domaines des STEM."
+   },
+   "start": "2026-12-06T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/efe743bef2d5.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgnOdssJ3aL",
+     "url": "https://www.instagram.com/p/DgnOdssJ3aL/",
+     "posted_at": "2026-12-06T15:56:59+00:00",
+     "is_reel": false,
+     "image": "data/posters/efe743bef2d5.jpg"
+    }
+   ]
   },
   {
    "id": "instagram:DgQUjh0oncc",
@@ -405,18 +773,22 @@
     },
     "avatar": null
    },
-   "category": "career",
-   "tags": [
-    "career",
-    "networking"
+   "category": "cultural",
+   "categories": [
+    "cultural"
    ],
+   "tags": [
+    "cultural"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
-    "en": "(English follows)",
-    "fr": "(English follows)"
+    "en": "IPPSSA is offering you the chance to visit the Swedish Embassy in Ottawa and to meet its…",
+    "fr": "L’AÉÉIP vous offre la possibilité de visiter l’ambassade de Suède à Ottawa et de…"
    },
    "description": {
-    "en": "(English follows) \n\n🇸🇪 L’AÉÉIP vous offre la possibilité de visiter l’ambassade de Suède à Ottawa et de rencontrer son personnel (377 Dalhousie St). Inscrivez-vous au lien dans notre bio, les places sont limitées. Les personnes sélectionnées seront contactées par courriel avant l’événement.\n\nLa visite aura lieu le 7 décembre 2026 à 10 h 00. La visite durera environ une heure.\n\nSi vous avez des questions, veuillez contacter eil@aeeippssa.net, votre VP des affaires académiques en études internationales et langues modernes (Kayla).\n\n—\n\n🇸🇪 IPPSSA is offering you the chance to visit the Swedish Emb…",
-    "fr": "(English follows) \n\n🇸🇪 L’AÉÉIP vous offre la possibilité de visiter l’ambassade de Suède à Ottawa et de rencontrer son personnel (377 Dalhousie St). Inscrivez-vous au lien dans notre bio, les places sont limitées. Les personnes sélectionnées seront contactées par courriel avant l’événement.\n\nLa visite aura lieu le 7 décembre 2026 à 10 h 00. La visite durera environ une heure.\n\nSi vous avez des questions, veuillez contacter eil@aeeippssa.net, votre VP des affaires académiques en études internationales et langues modernes (Kayla).\n\n—\n\n🇸🇪 IPPSSA is offering you the chance to visit the Swedish Emb…"
+    "en": "🇸🇪 IPPSSA is offering you the chance to visit the Swedish Embassy in Ottawa and to meet its staff (377 Dalhousie St). Sign up at the link in our bio, places are limited. Selected participants will be contacted by e-mail prior to the event.\nThe visit will take place on December 7, 2026, at 10:00am. The visit will last approximately one hour.\nIf you have any questions, please contact eil@aeeippssa.net, your VP of Academic Affairs in International Studies and Modern Languages (Kayla).",
+    "fr": "🇸🇪 L’AÉÉIP vous offre la possibilité de visiter l’ambassade de Suède à Ottawa et de rencontrer son personnel (377 Dalhousie St). Inscrivez-vous au lien dans notre bio, les places sont limitées. Les personnes sélectionnées seront contactées par courriel avant l’événement.\nLa visite aura lieu le 7 décembre 2026 à 10 h 00. La visite durera environ une heure.\nSi vous avez des questions, veuillez contacter eil@aeeippssa.net, votre VP des affaires académiques en études internationales et langues modernes (Kayla)."
    },
    "start": "2026-12-07T10:00:00-05:00",
    "end": null,
@@ -439,21 +811,1092 @@
    "dependency": null,
    "updates": [],
    "status": "active",
+   "image": "data/posters/d840f28f5acd.jpg",
+   "is_reel": false,
    "posts": [
     {
      "id": "instagram:DgQUjh0oncc",
      "url": "https://www.instagram.com/p/DgQUjh0oncc/",
      "posted_at": "2026-11-27T18:31:43+00:00",
      "is_reel": false,
+     "image": "data/posters/d840f28f5acd.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgf4Qi8n5VP",
+   "platform": "instagram",
+   "post_id": "Dgf4Qi8n5VP",
+   "post_url": "https://www.instagram.com/p/Dgf4Qi8n5VP/",
+   "posted_at": "2026-12-03T19:27:21+00:00",
+   "club": {
+    "handle": "uottawa_essaeg",
+    "name": {
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
+    },
+    "acronym": {
+     "en": "ESS",
+     "fr": "AÉG"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic"
+   ],
+   "tags": [
+    "academic"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "So why wear a white ribbon?",
+    "fr": "Alors, pourquoi porter un ruban blanc?"
+   },
+   "description": {
+    "en": "So why wear a white ribbon? \nThe white ribbon is worn to commemorate the lives of the women lost to the 1989 École Polytechnique massacre, and is also a pledge never to commit, condone, or remain silent about violence against women. While this initiative began in 1991, may we reaffirm our commitment to ending gender-based violence, as it is more important than ever.\nYou can find us located at a SITE table on the 1st floor.",
+    "fr": "Alors, pourquoi porter un ruban blanc? \nLe ruban blanc est porté en mémoire des femmes qui ont perdu la vie lors du massacre de l’École polytechnique en 1989; il symbolise également l’engagement à ne jamais commettre, tolérer ou passer sous silence la violence faite aux femmes. Bien que cette initiative ait vu le jour en 1991, réaffirmons notre engagement à mettre fin à la violence sexiste, car cela est plus important que jamais.\nVous pouvez nous trouver à la table de SITE, au 1er étage."
+   },
+   "start": "2026-12-07T14:00:00-05:00",
+   "end": "2026-12-07T18:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 240,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/cb0b7048ee8f.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgf4Qi8n5VP",
+     "url": "https://www.instagram.com/p/Dgf4Qi8n5VP/",
+     "posted_at": "2026-12-03T19:27:21+00:00",
+     "is_reel": false,
+     "image": "data/posters/cb0b7048ee8f.jpg"
+    },
+    {
+     "id": "instagram:DgiuTf8OGDj",
+     "url": "https://www.instagram.com/p/DgiuTf8OGDj/",
+     "posted_at": "2026-12-04T21:59:34+00:00",
+     "is_reel": false,
      "image": null
     }
-   ],
+   ]
+  },
+  {
+   "id": "instagram:DgdZArVpQsB",
+   "platform": "instagram",
+   "post_id": "DgdZArVpQsB",
+   "post_url": "https://www.instagram.com/p/DgdZArVpQsB/",
+   "posted_at": "2026-12-02T20:21:57+00:00",
+   "club": {
+    "handle": "maison_i_house",
+    "name": {
+     "en": "The International House UOSU",
+     "fr": "La Maison internationale de l'UOSU"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "workshops",
    "categories": [
-    "career",
-    "networking"
+    "workshops",
+    "food"
    ],
-   "category_src": "llm",
-   "category_v": "v2"
+   "tags": [
+    "workshops",
+    "food"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Pizzas offertes !",
+    "fr": "Vous terminez bientôt vos études et vous vous demandez comment faire votre demande de…"
+   },
+   "description": {
+    "en": "🍕 Pizzas offertes !\nFinishing your studies soon and wondering how to apply for your post graduate work permit? Come meet Nataly Azzi, immigration lawyer at Azzi Law, to ask all your questions ! 💬\n🍕 Pizza provided!\nSend this to a friend who needs this! 👇",
+    "fr": "Vous terminez bientôt vos études et vous vous demandez comment faire votre demande de Permis de travail post-diplôme? Venez rencontrer Nataly Azzi, avocate en immigration pour poser toutes vos questions ! 💬\n🍕 Pizzas offertes !\nEnvoyez ça un ami qui en a besoin ! 👇\n🍕 Pizza provided!"
+   },
+   "start": "2026-12-07T16:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Bureau d’IHouse, UCU215E",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/254414791fb8.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgdZArVpQsB",
+     "url": "https://www.instagram.com/p/DgdZArVpQsB/",
+     "posted_at": "2026-12-02T20:21:57+00:00",
+     "is_reel": false,
+     "image": "data/posters/254414791fb8.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgoK3GOFZKt",
+   "platform": "instagram",
+   "post_id": "DgoK3GOFZKt",
+   "post_url": "https://www.instagram.com/p/DgoK3GOFZKt/",
+   "posted_at": "2026-12-07T00:43:50+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Cookies & Cram - Day 1!",
+    "fr": "Cookies & Cram - Day 1!"
+   },
+   "description": {
+    "en": "Cookies & Cram - Day 1! 🍪📚\nJoin us for a GNG 1105 tutoring session this Monday, December 7, at 4 PM in SITE 4026.\nBring your questions, grab some cookies, and get ready to study!\nSee you there!\nCookies & Cram - Jour 1! 🍪📚",
+    "fr": "Cookies & Cram - Day 1! 🍪📚\nCookies & Cram - Jour 1! 🍪📚\nJoignez-vous à nous ce lundi 7 décembre à 16h pour une séance de tutorat en GNG 1105 à SITE 4026.\nApportez vos questions, prenez quelques biscuits et préparez-vous à étudier!\nÀ bientôt!"
+   },
+   "start": "2026-12-07T16:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/7711801e9e6e.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgoK3GOFZKt",
+     "url": "https://www.instagram.com/p/DgoK3GOFZKt/",
+     "posted_at": "2026-12-07T00:43:50+00:00",
+     "is_reel": false,
+     "image": "data/posters/7711801e9e6e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DggqRN2JRrh",
+   "platform": "instagram",
+   "post_id": "DggqRN2JRrh",
+   "post_url": "https://www.instagram.com/p/DggqRN2JRrh/",
+   "posted_at": "2026-12-04T02:44:21+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual",
+    "study",
+    "food"
+   ],
+   "tags": [
+    "spiritual",
+    "study",
+    "food"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "As-salamu alaykum!",
+    "fr": "EDIT SISTERS: MRT 251"
+   },
+   "description": {
+    "en": "As-salamu alaykum! ☕📚 \n🚨EDIT ➡️ SISTERS: MRT 251\nJoin us for Sip ’N Study: Hot Cocoa Style! Enjoy free food, warm hot cocoa, and a cozy study session. We can’t wait to see you! 🤎\nAs-salamu alaykum! ☕📚",
+    "fr": "🚨EDIT ➡️ SISTERS: MRT 251\nJoignez-vous à nous pour notre Sip ’N Study : édition chocolat chaud! Venez profiter de nourriture gratuite, d’un bon chocolat chaud et d’une séance d’étude conviviale. On a hâte de vous voir! 🤎"
+   },
+   "start": "2026-12-07T17:30:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Brothers: SMD 422",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/166d6ecc8bd9.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DggqRN2JRrh",
+     "url": "https://www.instagram.com/p/DggqRN2JRrh/",
+     "posted_at": "2026-12-04T02:44:21+00:00",
+     "is_reel": false,
+     "image": "data/posters/166d6ecc8bd9.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgk65eikpgD",
+   "platform": "instagram",
+   "post_id": "Dgk65eikpgD",
+   "post_url": "https://www.instagram.com/p/Dgk65eikpgD/",
+   "posted_at": "2026-12-05T18:26:38+00:00",
+   "club": {
+    "handle": "nsbeuottawa",
+    "name": {
+     "en": "uOttawa chapter of the National Society of Black Engineers",
+     "fr": "Société nationale des ingénieurs noirs chapitre de l'uOttawa"
+    },
+    "acronym": {
+     "en": "NSBE",
+     "fr": "SNIN"
+    },
+    "avatar": null
+   },
+   "category": "social",
+   "categories": [
+    "social"
+   ],
+   "tags": [
+    "social"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "NS-BE LOCKED IN!",
+    "fr": "Les examens approchent, et on se prépare ensemble!"
+   },
+   "description": {
+    "en": "NS-BE LOCKED IN! 🔒\nFinals are approaching, and we’re locking in together! Join NSBE, in collaboration with uOttawa ABAP and Command Add Girls, for an evening of midterm/final prep, peer support, and community. Whether you need a study buddy, a little motivation, or just a space to focus, we’ve got you!\nBring your study materials, bring a friend, and let’s finish strong together! 💪🏿\nNS-BE LOCKED IN! 🔒",
+    "fr": "Les examens approchent, et on se prépare ensemble! Joignez-vous à NSBE, en collaboration avec uOttawa ABAP et Command Add Girls, pour une soirée de préparation aux examens, de soutien entre pairs et de partage.\nQue vous ayez besoin d’un partenaire d’étude, d’un peu de motivation ou simplement d’un espace pour vous concentrer, on vous attend!\nApportez vos notes, invitez un ami et terminons la session en force! 💪🏿"
+   },
+   "start": "2026-12-07T17:30:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "STEM 664",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/d336e5b7623a.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgk65eikpgD",
+     "url": "https://www.instagram.com/p/Dgk65eikpgD/",
+     "posted_at": "2026-12-05T18:26:38+00:00",
+     "is_reel": false,
+     "image": "data/posters/d336e5b7623a.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgqs7ZqFYJP",
+   "platform": "instagram",
+   "post_id": "Dgqs7ZqFYJP",
+   "post_url": "https://www.instagram.com/p/Dgqs7ZqFYJP/",
+   "posted_at": "2026-12-08T00:20:00+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Cookies & Cram - Day 2!",
+    "fr": "Cookies & Cram - Day 2!"
+   },
+   "description": {
+    "en": "Cookies & Cram - Day 2! 🍪📚\nAnother day of tutoring is waiting for you!\n📚 MAT 2384 - 12 PM | SITE 4026\n📚 GNG 1106 - 2:30 PM | SITE 4026\n📚 ELG 2138 - 5:30 PM | SITE 4026\n📚 CHG 4343 -7 PM | CBY A04\nCome ask questions, grab some cookies, and get ready for your exams!\nSee you there! ✨\nCookies & Cram - Jour 2! 🍪📚\n📚 MAT 2384 - 12 h | SITE 4026\n📚 GNG 1106 - 14 h 30 | SITE 4026\n📚 ELG 2138 - 17 h 30 | SITE 4026\n📚 CHG 4343 - 19 h | CBY A04",
+    "fr": "Cookies & Cram - Day 2! 🍪📚\n📚 MAT 2384 - 12 PM | SITE 4026\n📚 GNG 1106 - 2:30 PM | SITE 4026\n📚 ELG 2138 - 5:30 PM | SITE 4026\n📚 CHG 4343 -7 PM | CBY A04\nCookies & Cram - Jour 2! 🍪📚\nUne autre journée de tutorat vous attend!\n📚 MAT 2384 - 12 h | SITE 4026\n📚 GNG 1106 - 14 h 30 | SITE 4026\n📚 ELG 2138 - 17 h 30 | SITE 4026\n📚 CHG 4343 - 19 h | CBY A04\nVenez poser vos questions, prendre quelques biscuits et bien vous préparer pour vos examens!\nOn vous attend! ✨"
+   },
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": null,
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgqs7ZqFYJP",
+     "url": "https://www.instagram.com/p/Dgqs7ZqFYJP/",
+     "posted_at": "2026-12-08T00:20:00+00:00",
+     "is_reel": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DglfYMklUdk",
+   "platform": "instagram",
+   "post_id": "DglfYMklUdk",
+   "post_url": "https://www.instagram.com/p/DglfYMklUdk/",
+   "posted_at": "2026-12-05T23:45:24+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Cookies & Cram Fall 2026 Schedule is here!",
+    "fr": "L’horaire de Cookies & Cram Automne 2026 est là!"
+   },
+   "description": {
+    "en": "Cookies & Cram Fall 2026 Schedule is here!🍪📚\nFinals season is coming up, and we’re here to help you get through it! 💪\nJoin us for tutoring sessions, cookies and productive study time to help you prepare for your exams.\nCheck out the full schedule and plan ahead! \nSee our next post for a calendar view with the location of each session.\nWe can’t wait to see you there! ✨",
+    "fr": "L’horaire de Cookies & Cram Automne 2026 est là! 🍪📚\nLa période des examens approche, et nous sommes là pour vous aider à la traverser! 💪\nJoignez-vous à nous pour des séances de tutorat, des biscuits et du temps d’étude productif afin de bien vous préparer pour vos examens.\nConsultez l’horaire complet et planifiez vos séances!\nConsultez notre prochaine publication pour voir le calendrier avec les emplacements de chaque séance.\nOn a hâte de vous voir! ✨"
+   },
+   "start": "2026-12-08T16:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/9deb021666de.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DglfYMklUdk",
+     "url": "https://www.instagram.com/p/DglfYMklUdk/",
+     "posted_at": "2026-12-05T23:45:24+00:00",
+     "is_reel": false,
+     "image": "data/posters/9deb021666de.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgtD5YjlTOJ",
+   "platform": "instagram",
+   "post_id": "DgtD5YjlTOJ",
+   "post_url": "https://www.instagram.com/p/DgtD5YjlTOJ/",
+   "posted_at": "2026-12-08T22:19:11+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "DAY 3 OF COOKIES & CRAM!",
+    "fr": "CSI 2110 –"
+   },
+   "description": {
+    "en": "🍪📚 DAY 3 OF COOKIES & CRAM!\nWe’ve got more tutoring sessions lined up! Come get some extra help before finals and make the most of your study time.\n📚 CSI 2110 – 2 PM | SITE 4026\n📚 MCG 2130 – 2 PM | CBY A04\n📚 CHG 2312 & 2712 – 4 PM | CBY A04\n📚 ELG 3106 – 5 PM | SITE 4026\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 CSI 2110 – 14 h | SITE 4026\n📚 MCG 2130 – 14 h | CBY A04\n📚 CHG 2312 & 2712 – 16 h | CBY A04\n📚 ELG 3106 – 17 h | SITE 4026",
+    "fr": "📚 CSI 2110 – 2 PM | SITE 4026\n📚 MCG 2130 – 2 PM | CBY A04\n📚 CHG 2312 & 2712 – 4 PM | CBY A04\n📚 ELG 3106 – 5 PM | SITE 4026\n🍪📚 JOUR 3 DE COOKIES & CRAM !\nD’autres séances de tutorat vous attendent ! Venez chercher un peu d’aide supplémentaire avant les examens et profitez-en pour bien vous préparer.\n📚 CSI 2110 – 14 h | SITE 4026\n📚 MCG 2130 – 14 h | CBY A04\n📚 CHG 2312 & 2712 – 16 h | CBY A04\n📚 ELG 3106 – 17 h | SITE 4026\nApportez vos questions, prenez un biscuit et étudions ensemble ! 🍪✨"
+   },
+   "start": "2026-12-09T14:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/ec34efda8b80.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgtD5YjlTOJ",
+     "url": "https://www.instagram.com/p/DgtD5YjlTOJ/",
+     "posted_at": "2026-12-08T22:19:11+00:00",
+     "is_reel": false,
+     "image": "data/posters/ec34efda8b80.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgrDJ7rle66",
+   "platform": "instagram",
+   "post_id": "DgrDJ7rle66",
+   "post_url": "https://www.instagram.com/p/DgrDJ7rle66/",
+   "posted_at": "2026-12-08T03:34:13+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "NEW SESSION ADDED!",
+    "fr": "NOUVELLE SÉANCE AJOUTÉE!"
+   },
+   "description": {
+    "en": "NEW SESSION ADDED! 🍪📚\nWe’ve added another tutoring session to the Cookies & Cram schedule!\n📚 ELG 3106 – Wednesday, December 9 at 5 PM\nSee you there! ✨",
+    "fr": "NOUVELLE SÉANCE AJOUTÉE! 🍪📚\nNous avons ajouté une séance de tutorat à l’horaire de Cookies & Cram!\n📚 ELG 3106 – Mercredi 9 décembre à 17 h\nOn vous attend! ✨"
+   },
+   "start": "2026-12-09T17:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/958c0dcd9089.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgrDJ7rle66",
+     "url": "https://www.instagram.com/p/DgrDJ7rle66/",
+     "posted_at": "2026-12-08T03:34:13+00:00",
+     "is_reel": false,
+     "image": "data/posters/958c0dcd9089.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgxhoz9ypNP",
+   "platform": "instagram",
+   "post_id": "Dgxhoz9ypNP",
+   "post_url": "https://www.instagram.com/p/Dgxhoz9ypNP/",
+   "posted_at": "2026-12-10T15:56:35+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual"
+   ],
+   "tags": [
+    "spiritual"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "As-salamu alaykum,",
+    "fr": "EXAM SEASON - FRIDAY PRAYERS – ONLY 2 JUMU‘AHS"
+   },
+   "description": {
+    "en": "As-salamu alaykum,\n🚨 EXAM SEASON - FRIDAY PRAYERS –  ONLY 2 JUMU‘AHS 🕌\n🕌 JUMU’AH PRAYER — UCU TERMINUS\n 12:00 PM | 1:00 PM\n➡️ Please attend one of these prayers.\n✨ Don’t forget the Jumu’ah Sunnahs:\n- Ghusl\n- Clean clothes\n- Attar (for men)\n- Miswak\n- Sending blessings upon the Prophet ‎ﷺ\n- Surah Al-Kahf\n————FR—————\nAs-salamu alaykum,\n- Ghusl\n- Miswak\n- Sourate Al-Kahf",
+    "fr": "🚨 EXAM SEASON - FRIDAY PRAYERS –  ONLY 2 JUMU‘AHS 🕌\n🕌 JUMU’AH PRAYER — UCU TERMINUS\n 12:00 PM | 1:00 PM\n- Ghusl\n- Clean clothes\n- Miswak\n- Du’a’\n- Surah Al-Kahf\n————FR—————\n🚨 SAISON DES EXAMENS - LA PRIÈRE DU VENDREDI – SEULEMENT 2 JUMU‘AHS 🕌\n🕌 PRIÈRE DU JUMU‘AH — UCU TERMINUS\n➡️ Merci d’assister à une seule de ces prières.\n ✨ N’oubliez pas les Sunnahs du Jumu’ah :\n- Ghusl\n- Vêtements propres\n- Attar (pour les hommes)\n- Miswak\n- Du’a\n- Envoyer les bénédictions au Prophète ‎ﷺ\n- Sourate Al-Kahf"
+   },
+   "start": "2026-12-11T12:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Terminus, 2nd Floor, Jock Turcot University Centre",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/d3603a5bd680.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgxhoz9ypNP",
+     "url": "https://www.instagram.com/p/Dgxhoz9ypNP/",
+     "posted_at": "2026-12-10T15:56:35+00:00",
+     "is_reel": false,
+     "image": "data/posters/d3603a5bd680.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgX5riJIbIa",
+   "platform": "instagram",
+   "post_id": "DgX5riJIbIa",
+   "post_url": "https://www.instagram.com/p/DgX5riJIbIa/",
+   "posted_at": "2026-11-30T17:05:51+00:00",
+   "club": {
+    "handle": "mtlbsauo",
+    "name": {
+     "en": "MATLAB Student Ambassador at uOttawa",
+     "fr": "Ambassadeur Étudiante de MATLAB à l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "freebies",
+   "categories": [
+    "freebies",
+    "competitions"
+   ],
+   "tags": [
+    "freebies",
+    "competitions"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "EXAM SEASON GIVEAWAY!",
+    "fr": "EXAM SEASON GIVEAWAY!"
+   },
+   "description": {
+    "en": "📚 EXAM SEASON GIVEAWAY! 🎁\nExam season is right around the corner, and we’re celebrating with a MATLAB merch giveaway! Whether you’re studying for finals, finishing up assignments, or just need a little motivation, we’ve got some goodies for you!\nHOW TO ENTER:\n1️⃣Follow @mtlbsauo \n2️⃣Like this post\n3️⃣Tag a friend who could use some exam-season motivation!\n✨ WANT EXTRA ENTRIES?\nEvery additional friend you tag in a separate comment = 1 extra entry! Repost this post to your Instagram story and tag us = 2 extra entries!\n🍀3 winners will be selected at random. Good luck, and happy exam season! Contest closes December 14th at 11:59 PM EST. Winners will be contacted by DM.  \nCOMMENT PARTICIPER :\n1️⃣Suivez @mtlbsauo",
+    "fr": "📚 EXAM SEASON GIVEAWAY! 🎁\n1️⃣Follow @mtlbsauo \n✨ WANT EXTRA ENTRIES?\n📚 CONCOURS DE LA PÉRIODE DES EXAMENS ! 🎁\nLa période des examens approche, et nous fêtons ça avec un concours pour gagner de petits cadeaux de MATLAB ! Que vous révisiez pour vos examens finaux, que vous terminiez vos devoirs ou que vous ayez simplement besoin d’un petit coup de pouce, nous avons des cadeaux à vous offrir !\nCOMMENT PARTICIPER :\n1️⃣Suivez @mtlbsauo \n2️⃣Aimez cette publication\n3️⃣Taguez un ami qui aurait bien besoin d’un peu de motivation en cette période d’examens !\n✨ VOUS VOULEZ DES PARTICIPATIONS SUPPLÉMENTAIRES ?\nChaque ami supplémentaire que vous taguez dans un commentaire distinct = 1 participation supplémentaire !\nRepubliez cette publication dans votre story Instagram et taguez-nous = 2 participations supplémentaires !\n🍀3 gagnants seront tirés au sort. Bonne chance et bonne période d’examens ! Le concours se termine le 14 décembre à 23 h 59 EST. Les gagnants seront contactés par message privé."
+   },
+   "start": "2026-12-14T23:59:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": {
+    "deadline": "2026-12-14"
+   },
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/3addcc69e6b2.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgX5riJIbIa",
+     "url": "https://www.instagram.com/p/DgX5riJIbIa/",
+     "posted_at": "2026-11-30T17:05:51+00:00",
+     "is_reel": false,
+     "image": "data/posters/3addcc69e6b2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgqIi4BSOgW",
+   "platform": "instagram",
+   "post_id": "DgqIi4BSOgW",
+   "post_url": "https://www.instagram.com/p/DgqIi4BSOgW/",
+   "posted_at": "2026-12-07T19:03:54+00:00",
+   "club": {
+    "handle": "aeeippssa.uo",
+    "name": {
+     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
+     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "IPPSSA",
+     "fr": "AÉÉIP"
+    },
+    "avatar": null
+   },
+   "category": "food",
+   "categories": [
+    "food"
+   ],
+   "tags": [
+    "food"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Need to study for your exams?",
+    "fr": "Besoin de réviser pour vos examens?"
+   },
+   "description": {
+    "en": "📚 Need to study for your exams? Join IPPSSA on Tuesday, December 15th from 5:30pm at CRX 307! Pizza will be provided!",
+    "fr": "📚 Besoin de réviser pour vos examens? Rejoignez l’AÉÉIP le mardi 15 décembre, de 17 h 30, au CRX 307 ! Des pizzas seront servies !"
+   },
+   "start": "2026-12-15T17:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "CRX 307",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/13cb996521c1.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgqIi4BSOgW",
+     "url": "https://www.instagram.com/p/DgqIi4BSOgW/",
+     "posted_at": "2026-12-07T19:03:54+00:00",
+     "is_reel": false,
+     "image": "data/posters/13cb996521c1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgsRvGLm6fj",
+   "platform": "instagram",
+   "post_id": "DgsRvGLm6fj",
+   "post_url": "https://www.instagram.com/p/DgsRvGLm6fj/",
+   "posted_at": "2026-12-08T15:00:04+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual",
+    "food",
+    "social"
+   ],
+   "tags": [
+    "spiritual",
+    "food",
+    "social"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "As-salamu alaykum,",
+    "fr": "Dinner provided!"
+   },
+   "description": {
+    "en": "As-salamu alaykum,\n🚨 OTTAWA, SAMI HAMDI IS BACK! \nJoin us for a special evening exploring the forgotten humanitarian crises, from Gaza to Cox’s Bazar.\nAn evening of powerful stories, meaningful conversations, and solidarity.\n🍽️ Dinner provided!\n🎟️ Tickets in the bio: ⬆️\nBring your family and friends. Please share!\nAs-salamu alaykum,\n🍽️ Repas offert !",
+    "fr": "🍽️ Dinner provided!\n🚨 OTTAWA, SAMI HAMDI EST DE RETOUR ! \nJoignez-vous à nous pour une soirée spéciale consacrée aux crises humanitaires trop souvent oubliées, de Gaza à Cox’s Bazar.\nDes témoignages poignants, des échanges enrichissants et un moment de solidarité.\n🍽️ Repas offert !\n🎟️ Billets dans bio : https://www.eventbrite.ca/e/sami-hamdi-from-gaza-to-cox-bazaar-tickets-2005969609100?_gl=1*of0dsz*_up*MQ..*_ga*Mzg0MDA5MTQwLjE3OTYzOTg1ODc.*_ga_TQVES5V6SH*czE3OTYzOTg1ODckbzEkZzAkdDE3OTYzOTg1ODckajYwJGwwJGgwJGRqeHpqeG1HSEtPQlpvSmM2RGVWTGFOREpsUHktMkdQdFhn&aff=ebdsoporgprofile\nVenez avec vos proches et partagez l’invitation !"
+   },
+   "start": "2026-12-17T18:15:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Hall of Peace, 241 Northwestern Ave, Ottawa",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/67c2a3b78640.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgsRvGLm6fj",
+     "url": "https://www.instagram.com/p/DgsRvGLm6fj/",
+     "posted_at": "2026-12-08T15:00:04+00:00",
+     "is_reel": false,
+     "image": "data/posters/67c2a3b78640.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg0kYbOSRz7",
+   "platform": "instagram",
+   "post_id": "Dg0kYbOSRz7",
+   "post_url": "https://www.instagram.com/p/Dg0kYbOSRz7/",
+   "posted_at": "2026-12-11T20:19:25+00:00",
+   "club": {
+    "handle": "aeeippssa.uo",
+    "name": {
+     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
+     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "IPPSSA",
+     "fr": "AÉÉIP"
+    },
+    "avatar": null
+   },
+   "category": "career",
+   "categories": [
+    "career"
+   ],
+   "tags": [
+    "career"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Internship applications are now open!",
+    "fr": "Les candidatures pour le programme de stages sont maintenant ouvertes !"
+   },
+   "description": {
+    "en": "💼 Internship applications are now open! Apply by December 27. The application form is available on our bio. For more information, send an email to internship@aeeippssa.net",
+    "fr": "💼 Les candidatures pour le programme de stages sont maintenant ouvertes ! Postulez d’ici le 27 décembre. Le formulaire de candidature est disponible via le lien dans la bio. Pour plus d’informations, envoyez-nous un courriel à internship@aeeippssa.net"
+   },
+   "start": "2026-12-27T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": {
+    "deadline": "2026-12-27"
+   },
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/bb66bded8d90.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg0kYbOSRz7",
+     "url": "https://www.instagram.com/p/Dg0kYbOSRz7/",
+     "posted_at": "2026-12-11T20:19:25+00:00",
+     "is_reel": false,
+     "image": "data/posters/bb66bded8d90.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgc-nsRFsnU",
+   "platform": "instagram",
+   "post_id": "Dgc-nsRFsnU",
+   "post_url": "https://www.instagram.com/p/Dgc-nsRFsnU/",
+   "posted_at": "2026-12-02T16:25:02+00:00",
+   "club": {
+    "handle": "uo.bsa",
+    "name": {
+     "en": "uOttawa Balkan Students’ Association",
+     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "UOBSA",
+     "fr": "UOBSA"
+    },
+    "avatar": null
+   },
+   "category": "cultural",
+   "categories": [
+    "cultural"
+   ],
+   "tags": [
+    "cultural"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Join our executive team!",
+    "fr": "Rejoignez notre équipe de direction !"
+   },
+   "description": {
+    "en": "Join our executive team! 🌟\nWe’re recruiting for the Winter 2027 semester, and would love to have you on board!\n🔗 Application and position descriptions in our bio!",
+    "fr": "Rejoignez notre équipe de direction ! 🌟 \nNous recrutons pour l’hiver 2027 et nous serions ravis de vous avoir à bord ! \n🔗Descriptions des candidatures et des postes dans notre bio !"
+   },
+   "start": "2026-12-31T23:59:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": {
+    "deadline": "2026-12-31"
+   },
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/95e457529cc1.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgc-nsRFsnU",
+     "url": "https://www.instagram.com/p/Dgc-nsRFsnU/",
+     "posted_at": "2026-12-02T16:25:02+00:00",
+     "is_reel": false,
+     "image": "data/posters/95e457529cc1.jpg"
+    }
+   ]
   },
   {
    "id": "instagram:Df_oxE2Fm6-",
@@ -590,6 +2033,217 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
+  },
+  {
+   "id": "instagram:DgYQnvbFBsU",
+   "platform": "instagram",
+   "post_id": "DgYQnvbFBsU",
+   "post_url": "https://www.instagram.com/p/DgYQnvbFBsU/",
+   "posted_at": "2026-11-30T20:26:19+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "networking",
+   "categories": [
+    "networking"
+   ],
+   "tags": [
+    "networking"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "IEEE WIE uOttawa and Carleton are proud to present the 18th Annual Wine & Cheese!",
+    "fr": "Student admission: $20"
+   },
+   "description": {
+    "en": "IEEE WIE uOttawa and Carleton are proud to present the 18th Annual Wine & Cheese! Join us for an unforgettable evening of networking, connection, and celebration at the beautiful Huguette Labelle venue on the uOttawa campus on January 28th, 2027, from 7:00–10:00 PM.\nThis event is open to everyone—whether you’re a student, professional, or someone passionate about meeting inspiring individuals from diverse fields, this is the place to be!\nEarly bird tickets are available NOW for a limited time!\n* Student admission: $20\n* Professional admission: $31.50\nDon’t miss out on these special prices, secure your spot today!\nGot questions? Feel free to reach out to us at celebratewie@gmail.com\nWe can’t wait to see you there!\n* Admission professionnelle : 31,50 $",
+    "fr": "* Student admission: $20\n* Professional admission: $31.50\nL’IEEE WIE uOttawa et Carleton sont fiers de présenter la 18e édition annuelle du Vin et Fromages!\nRejoignez-nous pour une soirée inoubliable de réseautage, de rencontres et de célébration à la magnifique salle Huguette Labelle sur le campus de l’Université d’Ottawa, le 28 janvier 2026, de 19 h à 22 h.\nCet événement est ouvert à tous—que vous soyez étudiant, professionnel, ou simplement passionné par l’idée de rencontrer des personnes inspirantes de divers domaines, c’est l’endroit où il faut être !\nLes billets à tarif préférentiel sont disponibles DÈS MAINTENANT pour une durée limitée!\n* Admission étudiante : 20 $\n* Admission professionnelle : 31,50 $\nProfitez de ces tarifs spéciaux et réservez votre place dès aujourd’hui!\nDes questions? N’hésitez pas à nous écrire à celebratewie@gmail.com.\nNous avons hâte de vous y voir !"
+   },
+   "start": "2027-01-28T19:00:00-05:00",
+   "end": "2027-01-28T22:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 180,
+   "location": {
+    "text": "TABARET HALL",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "mixed",
+    "amount": "$20"
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/e0a7c53fa685.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgYQnvbFBsU",
+     "url": "https://www.instagram.com/p/DgYQnvbFBsU/",
+     "posted_at": "2026-11-30T20:26:19+00:00",
+     "is_reel": false,
+     "image": "data/posters/e0a7c53fa685.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgn7V_ilqhY",
+   "platform": "instagram",
+   "post_id": "Dgn7V_ilqhY",
+   "post_url": "https://www.instagram.com/p/Dgn7V_ilqhY/",
+   "posted_at": "2026-12-06T22:28:14+00:00",
+   "club": {
+    "handle": "uottawa_essaeg",
+    "name": {
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
+    },
+    "acronym": {
+     "en": "ESS",
+     "fr": "AÉG"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic"
+   ],
+   "tags": [
+    "academic"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "(English on second slide)",
+    "fr": "(English on second slide)"
+   },
+   "description": {
+    "en": "(English on second slide)\nThe Engineering Student Societies’ Council of Ontario (ESSCO) and the University of Toronto are proud to present the Conference on Advocacy and Leadership in Engineering (CALE). This is the annual general meeting of ESSCO and their largest and most exciting conference of the year. All participants and representatives from uOttawa’s engineering clubs/societies are invited to apply. CALE is a great opportunity to meet and network with students across Ontario, as well as contribute your ideas to ESSCO initiates.\nReminder that this is a conference where travel to and from the conference, meals during the conference, and accommodations are all covered with a $25 registration fee paid to the ESS. All that is asked is that attendees take notes on sessions, participate in all sessions, and record videos throughout",
+    "fr": "(English on second slide)\nAttention! Conferences de CAÉGO sont seulement en Anglais!\nLe Conseil des associations d’étudiants en génie de l’Ontario (CAÉGO) et l’Université de Toronto sont fiers de présenter la Conférence sur le plaidoyer et le leadership en ingénierie (CPLI). Il s’agit de l’assemblée générale annuelle de l’ESSCO et de sa conférence la plus importante et la plus passionnante de l’année. Tous les participants et représentants des clubs et associations de génie de l’Université d’Ottawa sont invités à s’inscrire. La CALE est une excellente occasion de rencontrer des étudiants de partout en Ontario et de nouer des liens avec eux, ainsi que de partager vos idées sur les initiatives du CAÉGO.\nRappelons qu’il s’agit d’une conférence où le voyage aller-retour, les repas pendant la conférence et l’hébergement sont tous pris en charge moyennant des frais d’inscription de 25 $ à verser à l’AÉG. Tout ce qui est demandé, c’est que les participants enregistrent des vidéos tout au long de la conférence pour les utiliser dans une Instagram reel après l’événement.\nCette conférence aura lieu du 4 au 7 février à l’Université de Toronto. Pour toute question concernant le contenu ou l’organisation de la conférence, veuillez communiquer avec external@uottawaess.ca\nDate limite de candidature: le 16 décembre, 2026\nPostulez-vous en suivant le lien en description!"
+   },
+   "start": "2027-02-04T00:00:00-05:00",
+   "end": "2027-02-07T23:59:00-05:00",
+   "end_date": "2027-02-07",
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "paid",
+    "amount": "$25"
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/817126507385.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgn7V_ilqhY",
+     "url": "https://www.instagram.com/p/Dgn7V_ilqhY/",
+     "posted_at": "2026-12-06T22:28:14+00:00",
+     "is_reel": false,
+     "image": "data/posters/817126507385.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgsikHJloQq",
+   "platform": "instagram",
+   "post_id": "DgsikHJloQq",
+   "post_url": "https://www.instagram.com/p/DgsikHJloQq/",
+   "posted_at": "2026-12-08T17:27:55+00:00",
+   "club": {
+    "handle": "uottawa_essaeg",
+    "name": {
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
+    },
+    "acronym": {
+     "en": "ESS",
+     "fr": "AÉG"
+    },
+    "avatar": null
+   },
+   "category": "social",
+   "categories": [
+    "social",
+    "fundraising",
+    "food"
+   ],
+   "tags": [
+    "social",
+    "fundraising",
+    "food"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Engineering Charity Ball is here!!",
+    "fr": "Le bal de bienfaisance de l’AÉG est de retour!!"
+   },
+   "description": {
+    "en": "✨Engineering Charity Ball is here!!✨\nDon’t miss your chance to get dressed up and enjoy an elegant evening with friends, all while supporting a good cause! With food, drinks, dancing, a silent auction, and more, you don’t want to miss out on this memorable night!\nThis year’s event is in support of Shepherds of Good Hope. Their mission is to support adults at risk of and experiencing homelessness by responding to the diverse and complex needs of individuals in their supportive housing and shelter programs.",
+    "fr": "✨Le bal de bienfaisance de l’AÉG est de retour!!✨\nNe manquez pas l’occasion de vous vêtir de façon élégante et de passer une belle soirée entre amis, tout en soutenant une bonne cause! Au programme : repas, boissons, danse, encan silencieux et bien plus encore. Ne manquez pas cette soirée mémorable!\nCette année, l’événement est organisé au profit de l’organisme Bergers de l’espoir. Sa mission consiste à venir en aide aux personnes en situation d’itinérance en répondant aux besoins variés et complexes de chaque personne dans le cadre de ses programmes de logement avec services de soutien et de refuges."
+   },
+   "start": "2027-02-06T23:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "mixed",
+    "amount": "$60"
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/7284b35e55e7.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgsikHJloQq",
+     "url": "https://www.instagram.com/p/DgsikHJloQq/",
+     "posted_at": "2026-12-08T17:27:55+00:00",
+     "is_reel": false,
+     "image": "data/posters/7284b35e55e7.jpg"
+    }
+   ]
   },
   {
    "id": "instagram:DfFdpRlof_Z",
