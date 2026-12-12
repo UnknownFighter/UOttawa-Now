@@ -1,153 +1,186 @@
 {
- "last_run": "2026-12-11T18:14:08.678672-05:00",
+ "last_run": "2026-12-12T17:28:50.047710-05:00",
  "accounts": {
   "instagram:uo.ebc": {
    "ok": true,
-   "posts": 13,
-   "new": 8,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 5
+   "skipped": 0
   },
   "instagram:mtlbsauo": {
    "ok": true,
-   "posts": 15,
-   "new": 4,
+   "posts": 1,
+   "new": 0,
    "updates": 0,
-   "skipped": 11
+   "skipped": 0
   },
   "instagram:rwsa.uottawa": {
    "ok": true,
-   "posts": 15,
-   "new": 8,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 7
+   "skipped": 0
   },
   "instagram:nsbeuottawa": {
    "ok": true,
-   "posts": 15,
-   "new": 3,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 12
+   "skipped": 0
   },
   "instagram:uossa.aesuo": {
    "ok": true,
-   "posts": 15,
-   "new": 11,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 3
+   "skipped": 0
   },
   "instagram:maison_i_house": {
    "ok": true,
-   "posts": 15,
-   "new": 6,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 6
+   "skipped": 0
   },
   "instagram:ieeeuottawa": {
    "ok": true,
-   "posts": 15,
-   "new": 7,
+   "posts": 1,
+   "new": 1,
    "updates": 0,
-   "skipped": 8
+   "skipped": 0
   },
   "instagram:uottawa_essaeg": {
    "ok": true,
-   "posts": 15,
-   "new": 8,
+   "posts": 2,
+   "new": 0,
    "updates": 0,
-   "skipped": 7
+   "skipped": 0
   },
   "instagram:genie_engineering_uottawa": {
    "ok": true,
-   "posts": 15,
+   "posts": 4,
    "new": 0,
    "updates": 0,
-   "skipped": 13
+   "skipped": 0
   },
   "instagram:uomsa.aemuo": {
    "ok": true,
-   "posts": 15,
-   "new": 14,
+   "posts": 2,
+   "new": 1,
    "updates": 0,
-   "skipped": 1
+   "skipped": 0
   },
   "instagram:aeeippssa.uo": {
+   "ok": true,
+   "posts": 1,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0
+  },
+  "instagram:food_bank_aliment": {
+   "ok": true,
+   "posts": 0,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0
+  },
+  "instagram:uo.bsa": {
+   "ok": true,
+   "posts": 1,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0
+  },
+  "instagram:uo_ysa": {
+   "ok": true,
+   "posts": 0,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0
+  },
+  "instagram:tsa.uottawa": {
+   "ok": true,
+   "posts": 15,
+   "new": 9,
+   "updates": 0,
+   "skipped": 6
+  },
+  "instagram:uottawa.susa": {
+   "ok": true,
+   "posts": 15,
+   "new": 9,
+   "updates": 0,
+   "skipped": 6
+  },
+  "instagram:uottawaesports": {
+   "ok": true,
+   "posts": 15,
+   "new": 13,
+   "updates": 0,
+   "skipped": 2
+  },
+  "instagram:lecteur_avidesuo": {
    "ok": true,
    "posts": 15,
    "new": 12,
    "updates": 0,
    "skipped": 3
   },
-  "instagram:food_bank_aliment": {
+  "instagram:bioethics.uo": {
    "ok": true,
    "posts": 15,
-   "new": 8,
+   "new": 11,
    "updates": 0,
-   "skipped": 7
+   "skipped": 4
   },
-  "instagram:uo.bsa": {
+  "instagram:wiis.uo": {
    "ok": true,
    "posts": 15,
-   "new": 8,
+   "new": 9,
+   "updates": 4,
+   "skipped": 2
+  },
+  "instagram:uocupibond": {
+   "ok": true,
+   "posts": 7,
+   "new": 1,
    "updates": 0,
    "skipped": 6
   },
-  "instagram:uo_ysa": {
+  "instagram:uofreegratuit": {
    "ok": true,
    "posts": 15,
-   "new": 7,
+   "new": 5,
    "updates": 0,
-   "skipped": 8
-  },
-  "instagram:tsa.uottawa": {
-   "ok": false,
-   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
-  },
-  "instagram:uottawa.susa": {
-   "ok": false,
-   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
-  },
-  "instagram:uottawaesports": {
-   "ok": false,
-   "error": "RuntimeError: LoginRequiredException: Redirected to login page. Use --login or --load-cookies."
-  },
-  "instagram:lecteur_avidesuo": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
-  },
-  "instagram:bioethics.uo": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
-  },
-  "instagram:wiis.uo": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
-  },
-  "instagram:uocupibond": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
-  },
-  "instagram:uofreegratuit": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "skipped": 10
   },
   "instagram:uottawasustain": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 5,
+   "updates": 0,
+   "skipped": 10
   },
   "instagram:uottawacampus": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 1,
+   "updates": 0,
+   "skipped": 14
   },
   "instagram:geegeesrec": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (LoginRequiredException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 6,
+   "updates": 0,
+   "skipped": 8
   }
  },
  "llm": {
   "llm_calls": 2,
-  "cache_hits": 1,
-  "keyword_fallbacks": 208,
+  "cache_hits": 5,
+  "keyword_fallbacks": 185,
   "rate_limited": 0,
   "errors": 2,
   "budget_skipped": 0,

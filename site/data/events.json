@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:14:08.678672-05:00",
+ "generated_at": "2026-12-12T17:28:50.047710-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -244,9 +244,14 @@
     "avatar": null
    },
    "category": "academic",
+   "categories": [
+    "academic"
+   ],
    "tags": [
     "academic"
    ],
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "Your favorite series is back!",
     "fr": "Your favorite series is back!"
@@ -321,12 +326,7 @@
      "is_reel": true,
      "image": "data/posters/cb2e3e4da5c7.jpg"
     }
-   ],
-   "categories": [
-    "academic"
-   ],
-   "category_src": "keywords",
-   "category_v": null
+   ]
   },
   {
    "id": "instagram:DgQGoEOvwYy",
@@ -428,155 +428,52 @@
    "category_v": "v2"
   },
   {
-   "id": "instagram:DgRJUzHFOuh",
+   "id": "instagram:DgthN9eGPLe",
    "platform": "instagram",
-   "post_id": "DgRJUzHFOuh",
-   "post_url": "https://www.instagram.com/p/DgRJUzHFOuh/",
-   "posted_at": "2026-11-28T02:07:53+00:00",
+   "post_id": "DgthN9eGPLe",
+   "post_url": "https://www.instagram.com/p/DgthN9eGPLe/",
+   "posted_at": "2026-12-09T02:35:24+00:00",
    "club": {
-    "handle": "uo.ebc",
+    "handle": "wiis.uo",
     "name": {
-     "en": "Engineering Business Club",
-     "fr": "Club de génie et commerce"
+     "en": "Women in International Security uOttawa",
+     "fr": "Femmes en sécurité internationale uOttawa"
     },
     "acronym": {
-     "en": "UOEBC",
-     "fr": "CGCUO"
+     "en": "WIIS",
+     "fr": "WIIS"
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "career",
    "categories": [
-    "food",
-    "study",
-    "wellness"
+    "career",
+    "activism",
+    "campus"
    ],
    "tags": [
-    "food",
-    "study",
-    "wellness"
+    "career",
+    "activism",
+    "campus"
    ],
    "category_src": "keywords",
    "category_v": null,
    "title": {
-    "en": "Locked in for finals? Come study with the EBC for a calm, productive session",
-    "fr": "À fond dans les révisions ?"
+    "en": "We’re back with our Week in Brief!",
+    "fr": "Nous sommes de retour avec notre semaine en résumé!"
    },
    "description": {
-    "en": "Locked in for finals? 📚 Come study with the EBC for a calm, productive session, whether you’re alone or with friends! Free drinks & snacks on us to keep you fueled. All you need to do is fill out the sign-up form in our bio!🧃🥨",
-    "fr": "À fond dans les révisions ? 📚 Venez étudier avec le CGC dans une ambiance calme et productive, seul(e) ou entre amis ! Boissons et collations offertes sur place pour garder le rythme. Il vous suffit de remplir le formulaire d'inscription dans notre bio ! 🧃🥨"
+    "en": "We’re back with our Week in Brief! Good luck to everyone tackling finals over the next few weeks. Thanks for an amazing semester 🤍\nLearn more:",
+    "fr": "Nous sommes de retour avec notre semaine en résumé! Bonne chance tout le monde pour vos examens de fin de session dans les prochaines semaines. Merci pour ce merveilleux semestre 🤍\nEn savoir plus:"
    },
-   "start": "2026-12-04T16:00:00-05:00",
-   "end": "2026-12-04T21:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 300,
-   "location": {
-    "text": "STM 364",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/61a94d42b92a.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgRJUzHFOuh",
-     "url": "https://www.instagram.com/p/DgRJUzHFOuh/",
-     "posted_at": "2026-11-28T02:07:53+00:00",
-     "is_reel": false,
-     "image": "data/posters/61a94d42b92a.jpg"
-    },
-    {
-     "id": "instagram:Dgft9NhmqIv",
-     "url": "https://www.instagram.com/p/Dgft9NhmqIv/",
-     "posted_at": "2026-12-03T17:57:20+00:00",
-     "is_reel": false,
-     "image": null
-    },
-    {
-     "id": "instagram:DgfuV8zGvyq",
-     "url": "https://www.instagram.com/p/DgfuV8zGvyq/",
-     "posted_at": "2026-12-03T18:00:43+00:00",
-     "is_reel": false,
-     "image": null
-    },
-    {
-     "id": "instagram:DgfuoILGiN9",
-     "url": "https://www.instagram.com/p/DgfuoILGiN9/",
-     "posted_at": "2026-12-03T18:03:12+00:00",
-     "is_reel": false,
-     "image": null
-    },
-    {
-     "id": "instagram:DgfvVgPla0K",
-     "url": "https://www.instagram.com/p/DgfvVgPla0K/",
-     "posted_at": "2026-12-03T18:09:23+00:00",
-     "is_reel": false,
-     "image": null
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgYxyqBEcan",
-   "platform": "instagram",
-   "post_id": "DgYxyqBEcan",
-   "post_url": "https://www.instagram.com/p/DgYxyqBEcan/",
-   "posted_at": "2026-12-01T01:16:10+00:00",
-   "club": {
-    "handle": "uossa.aesuo",
-    "name": {
-     "en": "University of Ottawa Senegalese Student Association",
-     "fr": "Association des étudiants sénégalais de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "UOSSA",
-     "fr": "AESUO"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study",
-    "food",
-    "social"
-   ],
-   "tags": [
-    "study",
-    "food",
-    "social"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "Whether you want to study, enjoy a hot drink, recharge your batteries or simply unwind",
-    "fr": "Que ce soit pour réviser, profiter d’une boisson chaude"
-   },
-   "description": {
-    "en": "Whether you want to study, enjoy a hot drink, recharge your batteries or simply unwind, join us this Friday, December 4 at 5 PM in room Morisset 221 for a study night! 📚",
-    "fr": "Que ce soit pour réviser, profiter d’une boisson chaude, recharger vos batteries ou simplement vous détendre, retrouvez-nous ce vendredi 4 décembre à 17 h en salle Morisset 221 pour une study night! 📚"
-   },
-   "start": "2026-12-04T17:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
+   "start": "2026-11-30T00:00:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "end_date": "2026-12-06",
+   "date_only": true,
    "duration_min": null,
    "location": {
-    "text": "Morisset 221",
-    "online": false
+    "text": "Online",
+    "online": true
    },
    "rsvp_required": false,
    "cost": {
@@ -593,22 +490,83 @@
    "dependency": null,
    "updates": [],
    "status": "active",
-   "image": "data/posters/32a9880ae071.jpg",
+   "image": "data/posters/a5d066a53afd.jpg",
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:DgYxyqBEcan",
-     "url": "https://www.instagram.com/p/DgYxyqBEcan/",
-     "posted_at": "2026-12-01T01:16:10+00:00",
+     "id": "instagram:DgthN9eGPLe",
+     "url": "https://www.instagram.com/p/DgthN9eGPLe/",
+     "posted_at": "2026-12-09T02:35:24+00:00",
      "is_reel": false,
-     "image": "data/posters/32a9880ae071.jpg"
+     "image": "data/posters/a5d066a53afd.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dgh-V2Vkart",
+   "platform": "instagram",
+   "post_id": "Dgh-V2Vkart",
+   "post_url": "https://www.instagram.com/p/Dgh-V2Vkart/",
+   "posted_at": "2026-12-04T14:58:59+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
     },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "workshops",
+   "categories": [
+    "workshops"
+   ],
+   "tags": [
+    "workshops"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Did you know you can get certified right here on campus?",
+    "fr": "Saviez-vous que vous pouvez obtenir une certification ici même sur le campus?"
+   },
+   "description": {
+    "en": "//\n ⛑️ Did you know you can get certified right here on campus?\nThis month, we are offering:\nDec. 5-6 - Intermediate First Aid with CPR-C & AED\nDec. 16 - Airway Management\n💡 Trusted instructors, no travel, certification on main campus!\n🔗 Register today using the link in our bio!",
+    "fr": "⛑️ Saviez-vous que vous pouvez obtenir une certification ici même sur le campus?\nCe mois-ci, nous proposons:\n5 et 6 décembre - Premiers soins intermédiaires avec DEA et RCR-C\n16 décembre - Gestion des voies respiratoires\n💡 Un personnel instructeur de confiance, aucun déplacement et une certification sur le campus principal!\n🔗 Inscrivez-vous dès aujourd’hui en utilisant le lien dans notre bio!\n//\nDec. 16 - Airway Management\n💡 Trusted instructors, no travel, certification on main campus!"
+   },
+   "start": "2026-12-06T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/c39b51eb7a87.jpg",
+   "is_reel": false,
+   "posts": [
     {
-     "id": "instagram:DggYusNBLb6",
-     "url": "https://www.instagram.com/p/DggYusNBLb6/",
-     "posted_at": "2026-12-04T00:11:02+00:00",
-     "is_reel": true,
-     "image": null
+     "id": "instagram:Dgh-V2Vkart",
+     "url": "https://www.instagram.com/p/Dgh-V2Vkart/",
+     "posted_at": "2026-12-04T14:58:59+00:00",
+     "is_reel": false,
+     "image": "data/posters/c39b51eb7a87.jpg"
     }
    ]
   },
@@ -1189,6 +1147,143 @@
    ]
   },
   {
+   "id": "instagram:DgGNL_oBEz3",
+   "platform": "instagram",
+   "post_id": "DgGNL_oBEz3",
+   "post_url": "https://www.instagram.com/p/DgGNL_oBEz3/",
+   "posted_at": "2026-11-23T20:10:55+00:00",
+   "club": {
+    "handle": "uofreegratuit",
+    "name": {
+     "en": "uOttawa Free Store",
+     "fr": "Magasin gratuit de l'uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "freebies",
+   "categories": [
+    "freebies"
+   ],
+   "tags": [
+    "freebies"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…",
+    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…"
+   },
+   "description": {
+    "en": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à 14h). Nous ré-ouvrirons en janvier ! ✨",
+    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à 14h). Nous ré-ouvrirons en janvier ! ✨"
+   },
+   "start": "2026-12-08T10:00:00-05:00",
+   "end": "2026-12-08T14:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 240,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "fr"
+   ],
+   "language_note": "maybe_fr",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/7e804071c0ef.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgGNL_oBEz3",
+     "url": "https://www.instagram.com/p/DgGNL_oBEz3/",
+     "posted_at": "2026-11-23T20:10:55+00:00",
+     "is_reel": false,
+     "image": "data/posters/7e804071c0ef.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgsYsM2F3nE",
+   "platform": "instagram",
+   "post_id": "DgsYsM2F3nE",
+   "post_url": "https://www.instagram.com/p/DgsYsM2F3nE/",
+   "posted_at": "2026-12-08T16:01:45+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "competitions",
+   "categories": [
+    "competitions",
+    "workshops"
+   ],
+   "tags": [
+    "competitions",
+    "workshops"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "We’ve got another festive prize package with your name on it! (well, hopefully.)",
+    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
+   },
+   "description": {
+    "en": "We’ve got another festive prize package with your name on it! (well, hopefully.)\nCheck out today’s haul and enter for your chance to bring it home. \nHow to Enter for a Chance to Win\n• Follow @uottawageegees and @geegeesrec\n• Like this post.\n• Tag a friend in the comments.\nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message.\nFor the full contest rules, visit the link in our bio.\nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
+    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED \nUn autre ensemble-cadeau des Fêtes vous attend! (Enfin… on l’espère!)\nDécouvrez ce qu’on vous réserve aujourd’hui et tentez votre chance! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees et @geegeesrec\n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram."
+   },
+   "start": "2026-12-08T10:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/d7ebec049680.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgsYsM2F3nE",
+     "url": "https://www.instagram.com/p/DgsYsM2F3nE/",
+     "posted_at": "2026-12-08T16:01:45+00:00",
+     "is_reel": false,
+     "image": "data/posters/d7ebec049680.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dgqs7ZqFYJP",
    "platform": "instagram",
    "post_id": "Dgqs7ZqFYJP",
@@ -1324,6 +1419,152 @@
      "posted_at": "2026-12-05T23:45:24+00:00",
      "is_reel": false,
      "image": "data/posters/9deb021666de.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgqSW50E6F9",
+   "platform": "instagram",
+   "post_id": "DgqSW50E6F9",
+   "post_url": "https://www.instagram.com/p/DgqSW50E6F9/",
+   "posted_at": "2026-12-07T20:27:49+00:00",
+   "club": {
+    "handle": "lecteur_avidesuo",
+    "name": {
+     "en": "Avid Readers Club",
+     "fr": "Club des lecteurs avides"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "food",
+   "categories": [
+    "food",
+    "arts",
+    "social"
+   ],
+   "tags": [
+    "food",
+    "arts",
+    "social"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Come for the pizza, stay for the words",
+    "fr": "Viens pour la pizza, reste pour les mots"
+   },
+   "description": {
+    "en": "🍕 Come for the pizza, stay for the words.\n🎤 A Moment of Freedom: Slam & Poetry Night\n🏆 Win a $50 gift card from Perfect Books!\n✍️ Want to perform? Register through the link in bio.\n━━━━━━━━━━",
+    "fr": "━━━━━━━━━━\n🍕 Viens pour la pizza, reste pour les mots.\n🎤 Un moment de liberté : soirée slam et poésie\n🏆 Gagne une carte-cadeau de 50 $ chez Perfect Books!\n✍️ Envie de monter sur scène? Inscris-toi grâce au lien dans la bio."
+   },
+   "start": "2026-12-08T18:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Tabaret Hall, Room 323",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/ea82495e0964.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgqSW50E6F9",
+     "url": "https://www.instagram.com/p/DgqSW50E6F9/",
+     "posted_at": "2026-12-07T20:27:49+00:00",
+     "is_reel": false,
+     "image": "data/posters/ea82495e0964.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DgsK0bxNcvE",
+   "platform": "instagram",
+   "post_id": "DgsK0bxNcvE",
+   "post_url": "https://www.instagram.com/p/DgsK0bxNcvE/",
+   "posted_at": "2026-12-08T13:30:02+00:00",
+   "club": {
+    "handle": "lecteur_avidesuo",
+    "name": {
+     "en": "Avid Readers Club",
+     "fr": "Club des lecteurs avides"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "tags": [
+    "arts"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Some things are only free once they’re spoken",
+    "fr": "Certaines choses ne sont libres qu’une fois dites"
+   },
+   "description": {
+    "en": "~\nSome things are only free once they’re spoken.\nTonight, we speak.\nA moment of freedom.",
+    "fr": "Certaines choses ne sont libres qu’une fois dites.\nCe soir, on les dit.\nUn moment de liberté.\n~"
+   },
+   "start": "2026-12-08T18:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Tabaret 323",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/8a99486745ad.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DgsK0bxNcvE",
+     "url": "https://www.instagram.com/p/DgsK0bxNcvE/",
+     "posted_at": "2026-12-08T13:30:02+00:00",
+     "is_reel": true,
+     "image": "data/posters/8a99486745ad.jpg"
     }
    ]
   },
@@ -1470,6 +1711,78 @@
    ]
   },
   {
+   "id": "instagram:DgxsT8HDbL1",
+   "platform": "instagram",
+   "post_id": "DgxsT8HDbL1",
+   "post_url": "https://www.instagram.com/p/DgxsT8HDbL1/",
+   "posted_at": "2026-12-10T17:29:24+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sports",
+   "categories": [
+    "sports",
+    "competitions",
+    "freebies"
+   ],
+   "tags": [
+    "sports",
+    "competitions",
+    "freebies"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "These Holiday Hauls just keep getting better",
+    "fr": "Nos cadeaux des Fêtes sont de plus en plus beaux!"
+   },
+   "description": {
+    "en": "These Holiday Hauls just keep getting better. \nIt’s day four and this bundle of goodies is the best yet. Get your entries in for a chance to make it yours! \nHow to Enter for a Chance to Win \n- Follow @uottawageegees @geegeesrec \n- Like this post. \n- Tag a friend in the comments. \nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message. \nFor the full contest rules, visit the link in our bio. \nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
+    "fr": "Nos cadeaux des Fêtes sont de plus en plus beaux! \nNous en sommes déjà au jour 4, et cet ensemble-cadeau est notre meilleur jusqu’ici. Participez pour courir la chance de le remporter! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees @geegeesrec \n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram.\n- Follow @uottawageegees @geegeesrec"
+   },
+   "start": "2026-12-11T10:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/9e2d546429c8.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DgxsT8HDbL1",
+     "url": "https://www.instagram.com/p/DgxsT8HDbL1/",
+     "posted_at": "2026-12-10T17:29:24+00:00",
+     "is_reel": false,
+     "image": "data/posters/9e2d546429c8.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dgxhoz9ypNP",
    "platform": "instagram",
    "post_id": "Dgxhoz9ypNP",
@@ -1537,6 +1850,149 @@
      "posted_at": "2026-12-10T15:56:35+00:00",
      "is_reel": false,
      "image": "data/posters/d3603a5bd680.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg0HHIFjOwE",
+   "platform": "instagram",
+   "post_id": "Dg0HHIFjOwE",
+   "post_url": "https://www.instagram.com/p/Dg0HHIFjOwE/",
+   "posted_at": "2026-12-11T16:02:04+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "competitions",
+   "categories": [
+    "competitions",
+    "freebies",
+    "sports"
+   ],
+   "tags": [
+    "competitions",
+    "freebies",
+    "sports"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win!",
+    "fr": "Nous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner!"
+   },
+   "description": {
+    "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win! Don’t miss out on our final giveaway of the season. Good luck Gee-Gees! \nHow to Enter for a Chance to Win\n• Follow @uottawageegees and @geegeesrec\n• Like this post.\n• Tag a friend in the comments.\nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message.\nFor the full contest rules, visit the link in our bio.\nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
+    "fr": "Nous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner! Ne manquez pas notre dernier prix à gagner de la saison. Bonne chance, Gee-Gees! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees et @geegeesrec\n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram."
+   },
+   "start": "2026-12-12T10:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/01c6f91bc2af.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg0HHIFjOwE",
+     "url": "https://www.instagram.com/p/Dg0HHIFjOwE/",
+     "posted_at": "2026-12-11T16:02:04+00:00",
+     "is_reel": false,
+     "image": "data/posters/01c6f91bc2af.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg1Zls8lXM6",
+   "platform": "instagram",
+   "post_id": "Dg1Zls8lXM6",
+   "post_url": "https://www.instagram.com/p/Dg1Zls8lXM6/",
+   "posted_at": "2026-12-12T04:02:39+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "DAY 4 OF COOKIES & CRAM!",
+    "fr": "MAT 1322 –"
+   },
+   "description": {
+    "en": "🍪📚 DAY 4 OF COOKIES & CRAM!\nWe’re back with another day of tutoring sessions! Come get some extra help, review your course material, and prepare for finals.\n📚 MAT 1322 – 10 AM | SITE 4026\n📚 MCG 3340 – 1 PM | SITE 4026\n📚 ELG 3125 – 4 PM | SITE 4026\n📚 CEG 3136 – 7:30 PM | SITE 4026\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 MAT 1322 – 10 h | SITE 4026\n📚 MCG 3340 – 13 h | SITE 4026\n📚 ELG 3125 – 16 h | SITE 4026\n📚 CEG 3136 – 19 h 30 | SITE 4026",
+    "fr": "📚 MAT 1322 – 10 AM | SITE 4026\n📚 MCG 3340 – 1 PM | SITE 4026\n📚 ELG 3125 – 4 PM | SITE 4026\n📚 CEG 3136 – 7:30 PM | SITE 4026\n🍪📚 JOUR 4 DE COOKIES & CRAM!\nUne nouvelle journée de séances de tutorat vous attend ! Venez obtenir un peu d’aide supplémentaire, réviser la matière et vous préparer pour les examens.\n📚 MAT 1322 – 10 h | SITE 4026\n📚 MCG 3340 – 13 h | SITE 4026\n📚 ELG 3125 – 16 h | SITE 4026\n📚 CEG 3136 – 19 h 30 | SITE 4026\nApportez vos questions, prenez un biscuit et étudions ensemble! 🍪✨"
+   },
+   "start": "2026-12-12T10:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/34aacf1d30a0.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg1Zls8lXM6",
+     "url": "https://www.instagram.com/p/Dg1Zls8lXM6/",
+     "posted_at": "2026-12-12T04:02:39+00:00",
+     "is_reel": false,
+     "image": "data/posters/34aacf1d30a0.jpg"
     }
    ]
   },
@@ -1759,6 +2215,77 @@
    ]
   },
   {
+   "id": "instagram:Dg3OpdymM1b",
+   "platform": "instagram",
+   "post_id": "Dg3OpdymM1b",
+   "post_url": "https://www.instagram.com/p/Dg3OpdymM1b/",
+   "posted_at": "2026-12-12T21:05:16+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual"
+   ],
+   "tags": [
+    "spiritual"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "As-salamu alaykum,",
+    "fr": "Carpooling available"
+   },
+   "description": {
+    "en": "As-salamu alaykum,\n📚 As exams come to an end, take a break from the books and nourish your soul. Join us for a visit to the Ottawa Muslim Cemetery to reflect on death and learn the Islamic rites of burial. 🤍\n🚗 Carpooling available\nRegister through the link in bio!\nAs-salamu alaykum,\n🚗 Covoiturage disponible",
+    "fr": "🚗 Carpooling available\n📚 Alors que les examens tirent à leur fin, prenons une pause des études pour nourrir notre âme. Joignez-vous à nous pour une visite du cimetière musulman d’Ottawa afin de méditer sur la mort et d’apprendre les rites funéraires islamiques. 🤍\n🚗 Covoiturage disponible\nInscription via le lien dans la bio !"
+   },
+   "start": "2026-12-19T09:45:00-05:00",
+   "end": "2026-12-19T12:15:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 150,
+   "location": {
+    "text": "Pick-up at MRT, uOttawa",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/4406820837b9.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg3OpdymM1b",
+     "url": "https://www.instagram.com/p/Dg3OpdymM1b/",
+     "posted_at": "2026-12-12T21:05:16+00:00",
+     "is_reel": false,
+     "image": "data/posters/4406820837b9.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dg0kYbOSRz7",
    "platform": "instagram",
    "post_id": "Dg0kYbOSRz7",
@@ -1967,6 +2494,82 @@
    "category_v": "v2"
   },
   {
+   "id": "instagram:Dgv2fKpRTni",
+   "platform": "instagram",
+   "post_id": "Dgv2fKpRTni",
+   "post_url": "https://www.instagram.com/p/Dgv2fKpRTni/",
+   "posted_at": "2026-12-10T00:22:14+00:00",
+   "club": {
+    "handle": "tsa.uottawa",
+    "name": {
+     "en": "Tunisian Students Association",
+     "fr": "Association Étudiantes Tunisienne"
+    },
+    "acronym": {
+     "en": "UOTSA",
+     "fr": "AETUO"
+    },
+    "avatar": null
+   },
+   "category": "cultural",
+   "categories": [
+    "cultural",
+    "social"
+   ],
+   "tags": [
+    "cultural",
+    "social"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Different flags, different roots, ONE shared spirit",
+    "fr": "Different flags, different roots, ONE shared spirit"
+   },
+   "description": {
+    "en": "Different flags, different roots, ONE shared spirit. 🌍❤️‍🔥\n\n🇪🇬🇸🇾🇹🇳🇵🇸🇮🇶\nWhen the Arab spirit takes over, you already know it’s a different kind of energy. 😮‍💨🔥\n\nThe countdown is ON! ⏳\nJanuary 15th, we’re waiting for you! 🕺🏻",
+    "fr": "Different flags, different roots, ONE shared spirit. 🌍❤️‍🔥\n\n🇪🇬🇸🇾🇹🇳🇵🇸🇮🇶\nWhen the Arab spirit takes over, you already know it’s a different kind of energy. 😮‍💨🔥\n\nThe countdown is ON! ⏳\nJanuary 15th, we’re waiting for you! 🕺🏻"
+   },
+   "start": "2027-01-15T19:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/cbd603e99543.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dgv2fKpRTni",
+     "url": "https://www.instagram.com/p/Dgv2fKpRTni/",
+     "posted_at": "2026-12-10T00:22:14+00:00",
+     "is_reel": true,
+     "image": null
+    },
+    {
+     "id": "instagram:DgyYN6HR5oG",
+     "url": "https://www.instagram.com/p/DgyYN6HR5oG/",
+     "posted_at": "2026-12-10T23:56:40+00:00",
+     "is_reel": false,
+     "image": "data/posters/cbd603e99543.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:DgIgzHxljqw",
    "platform": "instagram",
    "post_id": "DgIgzHxljqw",
@@ -2102,6 +2705,80 @@
      "posted_at": "2026-11-30T20:26:19+00:00",
      "is_reel": false,
      "image": "data/posters/e0a7c53fa685.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg1cCUBSOtI",
+   "platform": "instagram",
+   "post_id": "Dg1cCUBSOtI",
+   "post_url": "https://www.instagram.com/p/Dg1cCUBSOtI/",
+   "posted_at": "2026-12-12T04:25:12+00:00",
+   "club": {
+    "handle": "uottawa.susa",
+    "name": {
+     "en": "Sudanese Students Association",
+     "fr": "Association des étudiants soudanais"
+    },
+    "acronym": {
+     "en": "SUSA",
+     "fr": "AÉS"
+    },
+    "avatar": null
+   },
+   "category": "social",
+   "categories": [
+    "social",
+    "fundraising",
+    "food"
+   ],
+   "tags": [
+    "social",
+    "fundraising",
+    "food"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "A night to celebrate our roots, reconnect with our culture, and give back to our homeland",
+    "fr": "A night to celebrate our roots, reconnect with our culture, and give back to our homeland"
+   },
+   "description": {
+    "en": "A night to celebrate our roots, reconnect with our culture, and give back to our homeland. ✨\n\nIntroducing Night on the Nile | ليلة على النيل 🌙\n\nTo conclude Sudan Week 2027, we invite you to our Third Annual Sudanese Charity Gala! Join us for an unforgettable evening filled with Sudanese culture, music, food, and dance, all in support of our beloved Sudan. 🇸🇩\n\nGet dressed in your finest attire and experience a night that brings a little piece of home closer to us all.\n\n👗 Formal attire\n\nNine universities. One community. One unforgettable night.\n\nGet your tickets link in bio!!\n\n- Credits to @aminsubki for the poster.",
+    "fr": "A night to celebrate our roots, reconnect with our culture, and give back to our homeland. ✨\n\nIntroducing Night on the Nile | ليلة على النيل 🌙\n\nTo conclude Sudan Week 2027, we invite you to our Third Annual Sudanese Charity Gala! Join us for an unforgettable evening filled with Sudanese culture, music, food, and dance, all in support of our beloved Sudan. 🇸🇩\n\nGet dressed in your finest attire and experience a night that brings a little piece of home closer to us all.\n\n👗 Formal attire\n\nNine universities. One community. One unforgettable night.\n\nGet your tickets link in bio!!\n\n- Credits to @aminsubki for the poster."
+   },
+   "start": "2027-01-30T17:30:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Candles Banquet Hall, Mississauga, ON",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/6dd84495debb.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg1cCUBSOtI",
+     "url": "https://www.instagram.com/p/Dg1cCUBSOtI/",
+     "posted_at": "2026-12-12T04:25:12+00:00",
+     "is_reel": false,
+     "image": "data/posters/6dd84495debb.jpg"
     }
    ]
   },
@@ -2264,10 +2941,18 @@
     "avatar": null
    },
    "category": "career",
+   "categories": [
+    "career",
+    "gaming",
+    "networking"
+   ],
    "tags": [
     "career",
-    "gaming"
+    "gaming",
+    "networking"
    ],
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Hello everyone! For stage two in our work with Gen.G",
     "fr": "Bonjour à tous ! Deuxième étape de notre collaboration avec Gen.G"
@@ -2317,13 +3002,7 @@
      "is_reel": false,
      "image": "data/posters/92d9cf800789.jpg"
     }
-   ],
-   "categories": [
-    "career",
-    "gaming"
-   ],
-   "category_src": "llm",
-   "category_v": "v2"
+   ]
   }
  ]
 }
