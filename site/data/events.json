@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:28:50.047710-05:00",
+ "generated_at": "2026-12-13T16:49:57.155829-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -2513,12 +2513,10 @@
    },
    "category": "cultural",
    "categories": [
-    "cultural",
-    "social"
+    "cultural"
    ],
    "tags": [
-    "cultural",
-    "social"
+    "cultural"
    ],
    "category_src": "keywords",
    "category_v": null,
