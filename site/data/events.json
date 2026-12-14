@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:49:57.155829-05:00",
+ "generated_at": "2026-12-14T12:32:59.979044-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -426,360 +426,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:DgthN9eGPLe",
-   "platform": "instagram",
-   "post_id": "DgthN9eGPLe",
-   "post_url": "https://www.instagram.com/p/DgthN9eGPLe/",
-   "posted_at": "2026-12-09T02:35:24+00:00",
-   "club": {
-    "handle": "wiis.uo",
-    "name": {
-     "en": "Women in International Security uOttawa",
-     "fr": "Femmes en sécurité internationale uOttawa"
-    },
-    "acronym": {
-     "en": "WIIS",
-     "fr": "WIIS"
-    },
-    "avatar": null
-   },
-   "category": "career",
-   "categories": [
-    "career",
-    "activism",
-    "campus"
-   ],
-   "tags": [
-    "career",
-    "activism",
-    "campus"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "We’re back with our Week in Brief!",
-    "fr": "Nous sommes de retour avec notre semaine en résumé!"
-   },
-   "description": {
-    "en": "We’re back with our Week in Brief! Good luck to everyone tackling finals over the next few weeks. Thanks for an amazing semester 🤍\nLearn more:",
-    "fr": "Nous sommes de retour avec notre semaine en résumé! Bonne chance tout le monde pour vos examens de fin de session dans les prochaines semaines. Merci pour ce merveilleux semestre 🤍\nEn savoir plus:"
-   },
-   "start": "2026-11-30T00:00:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "end_date": "2026-12-06",
-   "date_only": true,
-   "duration_min": null,
-   "location": {
-    "text": "Online",
-    "online": true
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/a5d066a53afd.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgthN9eGPLe",
-     "url": "https://www.instagram.com/p/DgthN9eGPLe/",
-     "posted_at": "2026-12-09T02:35:24+00:00",
-     "is_reel": false,
-     "image": "data/posters/a5d066a53afd.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dgh-V2Vkart",
-   "platform": "instagram",
-   "post_id": "Dgh-V2Vkart",
-   "post_url": "https://www.instagram.com/p/Dgh-V2Vkart/",
-   "posted_at": "2026-12-04T14:58:59+00:00",
-   "club": {
-    "handle": "geegeesrec",
-    "name": {
-     "en": "Gee-Gees Recreation",
-     "fr": "Loisirs Gee-Gees"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "workshops",
-   "categories": [
-    "workshops"
-   ],
-   "tags": [
-    "workshops"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "Did you know you can get certified right here on campus?",
-    "fr": "Saviez-vous que vous pouvez obtenir une certification ici même sur le campus?"
-   },
-   "description": {
-    "en": "//\n ⛑️ Did you know you can get certified right here on campus?\nThis month, we are offering:\nDec. 5-6 - Intermediate First Aid with CPR-C & AED\nDec. 16 - Airway Management\n💡 Trusted instructors, no travel, certification on main campus!\n🔗 Register today using the link in our bio!",
-    "fr": "⛑️ Saviez-vous que vous pouvez obtenir une certification ici même sur le campus?\nCe mois-ci, nous proposons:\n5 et 6 décembre - Premiers soins intermédiaires avec DEA et RCR-C\n16 décembre - Gestion des voies respiratoires\n💡 Un personnel instructeur de confiance, aucun déplacement et une certification sur le campus principal!\n🔗 Inscrivez-vous dès aujourd’hui en utilisant le lien dans notre bio!\n//\nDec. 16 - Airway Management\n💡 Trusted instructors, no travel, certification on main campus!"
-   },
-   "start": "2026-12-06T00:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/c39b51eb7a87.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dgh-V2Vkart",
-     "url": "https://www.instagram.com/p/Dgh-V2Vkart/",
-     "posted_at": "2026-12-04T14:58:59+00:00",
-     "is_reel": false,
-     "image": "data/posters/c39b51eb7a87.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgnC_j5xb0J",
-   "platform": "instagram",
-   "post_id": "DgnC_j5xb0J",
-   "post_url": "https://www.instagram.com/p/DgnC_j5xb0J/",
-   "posted_at": "2026-12-06T14:15:05+00:00",
-   "club": {
-    "handle": "uottawa_essaeg",
-    "name": {
-     "en": "uOttawa Engineering Student Society",
-     "fr": "Association des étudiant(e)s en génie d’uOttawa"
-    },
-    "acronym": {
-     "en": "ESS",
-     "fr": "AÉG"
-    },
-    "avatar": null
-   },
-   "category": "academic",
-   "categories": [
-    "academic"
-   ],
-   "tags": [
-    "academic"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique…",
-    "fr": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique…"
-   },
-   "description": {
-    "en": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique Montréal in 1989 in an act of gender-based violence that forever changed Canada. \n \nOn the National Day of Remembrance and Action on Violence Against Women, we honour their memory and recognize that gender-based violence remains a reality.\n \nAs a university community, we share a responsibility to help create environments where everyone feels safe, respected and supported.\n \nWe remember. We reflect. And we remain committed to meaningful change🤍  @polymtl",
-    "fr": "On December 6, we remember the 14 young women whose lives were taken at Polytechnique Montréal in 1989 in an act of gender-based violence that forever changed Canada. \n \nOn the National Day of Remembrance and Action on Violence Against Women, we honour their memory and recognize that gender-based violence remains a reality.\n \nAs a university community, we share a responsibility to help create environments where everyone feels safe, respected and supported.\n \nWe remember. We reflect. And we remain committed to meaningful change🤍  @polymtl"
-   },
-   "start": "2026-12-06T00:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/8a9c9d56ed57.jpg",
-   "is_reel": true,
-   "posts": [
-    {
-     "id": "instagram:DgnC_j5xb0J",
-     "url": "https://www.instagram.com/p/DgnC_j5xb0J/",
-     "posted_at": "2026-12-06T14:15:05+00:00",
-     "is_reel": true,
-     "image": "data/posters/8a9c9d56ed57.jpg"
-    },
-    {
-     "id": "instagram:DgnDfsLRYN5",
-     "url": "https://www.instagram.com/p/DgnDfsLRYN5/",
-     "posted_at": "2026-12-06T14:20:05+00:00",
-     "is_reel": true,
-     "image": null
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgnOdssJ3aL",
-   "platform": "instagram",
-   "post_id": "DgnOdssJ3aL",
-   "post_url": "https://www.instagram.com/p/DgnOdssJ3aL/",
-   "posted_at": "2026-12-06T15:56:59+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "networking",
-   "categories": [
-    "networking"
-   ],
-   "tags": [
-    "networking"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "On this National Day of Remembrance and Action on Violence Against Women",
-    "fr": "En cette Journée nationale de commémoration et d’action contre la violence faite aux…"
-   },
-   "description": {
-    "en": "On this National Day of Remembrance and Action on Violence Against Women, we honour the 14 women who lost their lives in the École Polytechnique tragedy. We remember their stories and reflect on the importance of standing against gender-based violence. Their memory strengthens our commitment to fostering equality and safety in STEM.",
-    "fr": "En cette Journée nationale de commémoration et d’action contre la violence faite aux femmes, nous rendons hommage aux 14 femmes qui ont perdu la vie lors de la tragédie de l’École Polytechnique. Nous nous souvenons de leurs histoires et réfléchissons à l’importance de lutter contre la violence fondée sur le genre. Leur mémoire renforce notre engagement envers la promotion de l’égalité et de la sécurité dans les domaines des STEM."
-   },
-   "start": "2026-12-06T00:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/efe743bef2d5.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgnOdssJ3aL",
-     "url": "https://www.instagram.com/p/DgnOdssJ3aL/",
-     "posted_at": "2026-12-06T15:56:59+00:00",
-     "is_reel": false,
-     "image": "data/posters/efe743bef2d5.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgQUjh0oncc",
-   "platform": "instagram",
-   "post_id": "DgQUjh0oncc",
-   "post_url": "https://www.instagram.com/p/DgQUjh0oncc/",
-   "posted_at": "2026-11-27T18:31:43+00:00",
-   "club": {
-    "handle": "aeeippssa.uo",
-    "name": {
-     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
-     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "IPPSSA",
-     "fr": "AÉÉIP"
-    },
-    "avatar": null
-   },
-   "category": "cultural",
-   "categories": [
-    "cultural"
-   ],
-   "tags": [
-    "cultural"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "IPPSSA is offering you the chance to visit the Swedish Embassy in Ottawa and to meet its…",
-    "fr": "L’AÉÉIP vous offre la possibilité de visiter l’ambassade de Suède à Ottawa et de…"
-   },
-   "description": {
-    "en": "🇸🇪 IPPSSA is offering you the chance to visit the Swedish Embassy in Ottawa and to meet its staff (377 Dalhousie St). Sign up at the link in our bio, places are limited. Selected participants will be contacted by e-mail prior to the event.\nThe visit will take place on December 7, 2026, at 10:00am. The visit will last approximately one hour.\nIf you have any questions, please contact eil@aeeippssa.net, your VP of Academic Affairs in International Studies and Modern Languages (Kayla).",
-    "fr": "🇸🇪 L’AÉÉIP vous offre la possibilité de visiter l’ambassade de Suède à Ottawa et de rencontrer son personnel (377 Dalhousie St). Inscrivez-vous au lien dans notre bio, les places sont limitées. Les personnes sélectionnées seront contactées par courriel avant l’événement.\nLa visite aura lieu le 7 décembre 2026 à 10 h 00. La visite durera environ une heure.\nSi vous avez des questions, veuillez contacter eil@aeeippssa.net, votre VP des affaires académiques en études internationales et langues modernes (Kayla)."
-   },
-   "start": "2026-12-07T10:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/d840f28f5acd.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgQUjh0oncc",
-     "url": "https://www.instagram.com/p/DgQUjh0oncc/",
-     "posted_at": "2026-11-27T18:31:43+00:00",
-     "is_reel": false,
-     "image": "data/posters/d840f28f5acd.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:Dgf4Qi8n5VP",
@@ -1993,6 +1639,148 @@
      "posted_at": "2026-12-12T04:02:39+00:00",
      "is_reel": false,
      "image": "data/posters/34aacf1d30a0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg3g_ZFlmx-",
+   "platform": "instagram",
+   "post_id": "Dg3g_ZFlmx-",
+   "post_url": "https://www.instagram.com/p/Dg3g_ZFlmx-/",
+   "posted_at": "2026-12-12T23:45:49+00:00",
+   "club": {
+    "handle": "rwsa.uottawa",
+    "name": {
+     "en": "Rwandan Student Association",
+     "fr": "Association des étudiants rwandais"
+    },
+    "acronym": {
+     "en": "RWSA",
+     "fr": "AÉRW"
+    },
+    "avatar": null
+   },
+   "category": "food",
+   "categories": [
+    "food"
+   ],
+   "tags": [
+    "food"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Collations offertes !",
+    "fr": "Les examens approchent !"
+   },
+   "description": {
+    "en": "Collations offertes !\n📚 Exams are just around the corner!\nRwSA invites you to join us for a group study session this Sunday, December 13!\nSnacks provided!\nCome study together in a welcoming atmosphere. Good luck on your exams! ❤️🇷🇼",
+    "fr": "📚Les examens approchent !\nL’AÉRw vous invite à venir réviser ensemble ce dimanche 13 décembre !\nCollations offertes !\nVenez étudier dans une ambiance conviviale. Bon courage pour vos examens ! ❤️🇷🇼\nSnacks provided!"
+   },
+   "start": "2026-12-13T14:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "CRX 520 • CRX 527 • CRX 542",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/be6d6bee082b.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg3g_ZFlmx-",
+     "url": "https://www.instagram.com/p/Dg3g_ZFlmx-/",
+     "posted_at": "2026-12-12T23:45:49+00:00",
+     "is_reel": false,
+     "image": "data/posters/be6d6bee082b.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg6K9qDFUMB",
+   "platform": "instagram",
+   "post_id": "Dg6K9qDFUMB",
+   "post_url": "https://www.instagram.com/p/Dg6K9qDFUMB/",
+   "posted_at": "2026-12-14T00:31:03+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "DAY 5 OF COOKIES & CRAM!",
+    "fr": "CHG 1125 & 1525 –"
+   },
+   "description": {
+    "en": "🍪📚 DAY 5 OF COOKIES & CRAM!\nAnother day of tutoring sessions is here! Come get some extra help, review your course material, and prepare for finals.\n📚 CHG 1125 & 1525 – 5 PM | CBY A04\n📚 CHM 1311 – 6 PM | VNR 2095\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 CHG 1125 & 1525 – 17 h | CBY A04\n📚 CHM 1311 – 18 h | VNR 2095",
+    "fr": "📚 CHG 1125 & 1525 – 5 PM | CBY A04\n📚 CHM 1311 – 6 PM | VNR 2095\n🍪📚 JOUR 5 DE COOKIES & CRAM !\nUne autre journée de séances de tutorat vous attend ! Venez obtenir un peu d’aide supplémentaire, réviser la matière et vous préparer pour les examens.\n📚 CHG 1125 & 1525 – 17 h | CBY A04\n📚 CHM 1311 – 18 h | VNR 2095\nApportez vos questions, prenez un biscuit et étudions ensemble ! 🍪✨"
+   },
+   "start": "2026-12-14T17:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Vanier 2095",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/59819a48cc4d.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg6K9qDFUMB",
+     "url": "https://www.instagram.com/p/Dg6K9qDFUMB/",
+     "posted_at": "2026-12-14T00:31:03+00:00",
+     "is_reel": false,
+     "image": "data/posters/59819a48cc4d.jpg"
     }
    ]
   },
