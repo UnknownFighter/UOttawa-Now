@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:44:59.013626-05:00",
+ "generated_at": "2026-12-14T20:04:48.606242-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -222,109 +222,6 @@
      "posted_at": "2026-09-21T17:26:35+00:00",
      "is_reel": false,
      "image": "data/posters/c9659014fdd4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DdZ1LXpKtAJ",
-   "platform": "instagram",
-   "post_id": "DdZ1LXpKtAJ",
-   "post_url": "https://www.instagram.com/p/DdZ1LXpKtAJ/",
-   "posted_at": "2026-09-17T21:37:47+00:00",
-   "club": {
-    "handle": "bioethics.uo",
-    "name": {
-     "en": "uOttawa Bioethics Society",
-     "fr": "Société de bioéthique de l'uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "academic",
-   "categories": [
-    "academic"
-   ],
-   "tags": [
-    "academic"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Your favorite series is back!",
-    "fr": "Your favorite series is back!"
-   },
-   "description": {
-    "en": "Your favorite series is back! ✨🧬\n\nUOBA’s Think About It Thursday series breaks down a new bioethical topic, case study, or paper each week, giving you something new to think about and discuss! 💭\n\nThis week, we’re diving into genome editing and the ethical questions that come with it. From treating genetic diseases to altering human traits, genome editing opens the door to an important question: how far should we go when it comes to editing our DNA? 🤔🧬\n\nInterested in gene editing and its implications? Join us for our gene editing-themed event on Monday, October 5th! Stay tuned for more details coming in the next few days. 👀✨",
-    "fr": "Your favorite series is back! ✨🧬\n\nUOBA’s Think About It Thursday series breaks down a new bioethical topic, case study, or paper each week, giving you something new to think about and discuss! 💭\n\nThis week, we’re diving into genome editing and the ethical questions that come with it. From treating genetic diseases to altering human traits, genome editing opens the door to an important question: how far should we go when it comes to editing our DNA? 🤔🧬\n\nInterested in gene editing and its implications? Join us for our gene editing-themed event on Monday, October 5th! Stay tuned for more details coming in the next few days. 👀✨"
-   },
-   "start": "2026-10-05T00:00:00-04:00",
-   "end": null,
-   "end_date": null,
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en"
-   ],
-   "language_note": "maybe_en",
-   "translated_from": null,
-   "recurrence": {
-    "freq": "weekly",
-    "until": "2027-04-30",
-    "until_assumed": true,
-    "occurrences": [
-     "2026-10-05T00:00:00-04:00",
-     "2026-10-12T00:00:00-04:00",
-     "2026-10-19T00:00:00-04:00",
-     "2026-10-26T00:00:00-04:00",
-     "2026-11-02T00:00:00-05:00",
-     "2026-11-09T00:00:00-05:00",
-     "2026-11-16T00:00:00-05:00",
-     "2026-11-23T00:00:00-05:00",
-     "2026-11-30T00:00:00-05:00",
-     "2026-12-07T00:00:00-05:00",
-     "2026-12-14T00:00:00-05:00",
-     "2026-12-21T00:00:00-05:00",
-     "2026-12-28T00:00:00-05:00",
-     "2027-01-04T00:00:00-05:00",
-     "2027-01-11T00:00:00-05:00",
-     "2027-01-18T00:00:00-05:00",
-     "2027-01-25T00:00:00-05:00",
-     "2027-02-01T00:00:00-05:00",
-     "2027-02-08T00:00:00-05:00",
-     "2027-02-15T00:00:00-05:00",
-     "2027-02-22T00:00:00-05:00",
-     "2027-03-01T00:00:00-05:00",
-     "2027-03-08T00:00:00-05:00",
-     "2027-03-15T00:00:00-04:00",
-     "2027-03-22T00:00:00-04:00",
-     "2027-03-29T00:00:00-04:00",
-     "2027-04-05T00:00:00-04:00",
-     "2027-04-12T00:00:00-04:00",
-     "2027-04-19T00:00:00-04:00",
-     "2027-04-26T00:00:00-04:00"
-    ]
-   },
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/cb2e3e4da5c7.jpg",
-   "is_reel": true,
-   "posts": [
-    {
-     "id": "instagram:DdZ1LXpKtAJ",
-     "url": "https://www.instagram.com/p/DdZ1LXpKtAJ/",
-     "posted_at": "2026-09-17T21:37:47+00:00",
-     "is_reel": true,
-     "image": "data/posters/cb2e3e4da5c7.jpg"
     }
    ]
   },
@@ -721,17 +618,15 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "arts",
    "categories": [
-    "food",
     "arts"
    ],
    "tags": [
-    "food",
     "arts"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Come for the pizza, stay for the words",
     "fr": "Viens pour la pizza, reste pour les mots"
@@ -801,8 +696,8 @@
    "tags": [
     "arts"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Some things are only free once they’re spoken",
     "fr": "Certaines choses ne sont libres qu’une fois dites"
@@ -872,8 +767,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "DAY 3 OF COOKIES & CRAM!",
     "fr": "CSI 2110 –"
@@ -943,8 +838,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "NEW SESSION ADDED!",
     "fr": "NOUVELLE SÉANCE AJOUTÉE!"
@@ -1007,19 +902,15 @@
     },
     "avatar": null
    },
-   "category": "competitions",
+   "category": "freebies",
    "categories": [
-    "competitions",
-    "freebies",
-    "workshops"
+    "freebies"
    ],
    "tags": [
-    "competitions",
-    "freebies",
-    "workshops"
+    "freebies"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "These Holiday Hauls just keep getting better",
     "fr": "Nos cadeaux des Fêtes sont de plus en plus beaux!"
@@ -1086,8 +977,8 @@
    "tags": [
     "spiritual"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "As-salamu alaykum,",
     "fr": "EXAM SEASON - FRIDAY PRAYERS – ONLY 2 JUMU‘AHS"
@@ -1152,17 +1043,13 @@
    },
    "category": "competitions",
    "categories": [
-    "competitions",
-    "freebies",
-    "sports"
+    "competitions"
    ],
    "tags": [
-    "competitions",
-    "freebies",
-    "sports"
+    "competitions"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win!",
     "fr": "Nous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner!"
@@ -1229,8 +1116,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "DAY 4 OF COOKIES & CRAM!",
     "fr": "MAT 1322 –"
@@ -1293,15 +1180,15 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "study",
    "categories": [
-    "food"
+    "study"
    ],
    "tags": [
-    "food"
+    "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Collations offertes !",
     "fr": "Les examens approchent !"
@@ -1371,8 +1258,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "DAY 5 OF COOKIES & CRAM!",
     "fr": "CHG 1125 & 1525 –"
