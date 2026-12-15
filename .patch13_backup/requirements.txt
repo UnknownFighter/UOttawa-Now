@@ -1,0 +1,10 @@
+PyYAML
+requests
+beautifulsoup4
+Pillow
+pytesseract
+# Instaloader 4.16.1 (Nov 29, 2026) is the official release that contains the fixes we used to take from a pull request:
+# reading posts without login AND working logged-in sessions (login check, post metadata).
+instaloader==4.16.1
+yt-dlp
+deep-translator

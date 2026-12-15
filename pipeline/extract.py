@@ -192,12 +192,19 @@ EVENT_CUE_RE = re.compile(r"\b(?:screening|projection|viewing party|watch party|
                           r"inscri\w+|doors|tickets?|billets?|recording|enregistrement|panel|workshop|atelier|salle|room \w*\d|local \w*\d)\b")
 
 
+SERIES_RE = re.compile(r"\b(?:series|serie|serial)\b")
+WEEKLY_RE = re.compile(r"\b(?:each|every|chaque) (?:week|semaine)\b|\bweekly\b|\bhebdo\w*")
+
+
 def _non_event_match(text, has_time, has_location):
     """Returns the reason (a short text) if the post is an announcement, else None."""
     n = dates.norm(text or "")
     m = STRONG_NON_EVENT_RE.search(n)
     if m and not EVENT_CUE_RE.search(n):
         return f"announcement: '{m.group(0)}' (video series / informational post)"
+    if (SERIES_RE.search(n) and WEEKLY_RE.search(n) and not has_time and not has_location
+            and not EVENT_CUE_RE.search(n)):           # "our weekly ... series" teaser, no time, no place
+        return "announcement: a weekly series described without a time or place"
     m = NON_EVENT_RE.search(n)
     if m and not (has_time and has_location):
         return f"announcement: '{m.group(0)}' without a specific time and place"

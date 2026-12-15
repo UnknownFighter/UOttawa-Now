@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 site/data/events.demo.json
 local_run.log
+ig_session.b64
+*.session

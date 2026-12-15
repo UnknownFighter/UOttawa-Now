@@ -6,6 +6,7 @@ Flow:  read config -> fetch posts (all accounts at once) -> OCR -> extract event
        -> save poster picture -> delete expired events -> write site/data/events.json
 """
 import hashlib
+import os
 import random
 import sys
 import time
@@ -127,7 +128,14 @@ def main(demo=False):
                         results[a["handle"]] = mod.fetch(a, lim, first)
                     except Exception as e:            # one broken account must never stop the others
                         results[a["handle"]] = e
-                    time.sleep(random.uniform(4, 8))
+                    if not os.environ.get("SKIP_INSTALOADER"):         # nothing was requested, so no pause is needed
+                        time.sleep(random.uniform(4, 8))
+            if plat == "instagram":                   # fallbacks, in this order: instagrapi (free), then Apify (paid, at most once a week)
+                from .sources import apify_instagram, instagrapi_instagram
+                results = instagrapi_instagram.rescue(jobs, results)
+                apify_instagram.track_failures(jobs, results, state, now)
+                results = apify_instagram.rescue(jobs, results, state, now)
+                storage.write_json(ROOT / "data" / "state.json", state)     # remember "Apify was used today" even if the run crashes later
             for acct, skey, first, lim in jobs:
                 res = results.get(acct["handle"])
                 if res is None or isinstance(res, Exception):
@@ -143,6 +151,7 @@ def main(demo=False):
                 if not partial:                               # a cut-short first scrape must be repeated next time
                     state["accounts"][skey] = {"first_scraped": state["accounts"].get(skey, {}).get("first_scraped", now.isoformat()),
                                                "last_ok": now.isoformat()}
+                    state.get("fail_since", {}).pop(skey, None)
                 status[skey] = {"ok": not partial, "posts": len(posts), "new": outcome.count("new"), "updates": outcome.count("updated"),
                                 "skipped": outcome.count("skipped")}
                 if info.get("note"):

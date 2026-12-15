@@ -8,6 +8,9 @@ To be gentle with Instagram (and avoid blocks) this adapter:
   * waits a few seconds between posts and between accounts,
   * stops the whole run as soon as Instagram says "too many requests", and keeps what it already got.
 Later, if you ever want a logged-in account, this is the one file to change (see _get_loader)."""
+import base64
+import json
+import os
 import random
 import time
 from datetime import datetime, timedelta, timezone
@@ -22,13 +25,38 @@ ACCOUNT_DELAY = (6.0, 10.0) # seconds between two accounts
 MAX_SKIPS = 3               # give up on an account after this many posts in a row that cannot be read
 
 _loader = None
+_session_note = None        # what happened with the optional logged-in session (shown in status.json, never the cookies themselves)
 _blocked = None             # set to a message once Instagram refuses us: every later account fails fast
 _hard_streak = 0            # accounts in a row whose profile page could not be opened
 _last_account_at = None
 
 
+def _use_session(L):
+    """OPTIONAL logged-in session (never a password): IG_USERNAME + IG_SESSION_B64 (base64 of the browser's Instagram cookies as JSON,
+    made on your PC by tools/make_session.py). If it is missing or rejected we carry on anonymously and say so in status.json."""
+    global _session_note
+    user, blob = (os.environ.get("IG_USERNAME") or "").strip(), (os.environ.get("IG_SESSION_B64") or "").strip()
+    if not (user and blob):
+        return
+    try:
+        cookies = json.loads(base64.b64decode(blob))
+        L.load_session(user, cookies)
+        who = L.test_login()
+    except Exception as e:                          # bad secret, network problem ... (the message never contains the cookies)
+        _session_note = f"logged-in session could not be used ({type(e).__name__}); reading anonymously"
+        print("  [instagram] " + _session_note)
+        return
+    if who and who.lower() == user.lower():
+        _session_note = f"logged in as {who} (saved session)"
+    else:
+        _session_note = "saved Instagram session is no longer valid (make a new one with tools/make_session.py); reading anonymously"
+        L.context.username = None
+        L.context._session.cookies.clear()          # do not send half-valid cookies
+    print("  [instagram] " + _session_note)
+
+
 def _get_loader():
-    """One shared anonymous Instaloader. (To use a logged-in session in the future: load it here.)"""
+    """One shared Instaloader: logged in when a saved session is provided (see _use_session), else anonymous."""
     global _loader
     if _loader is None:
         import instaloader
@@ -36,6 +64,7 @@ def _get_loader():
             download_pictures=False, download_videos=False, download_video_thumbnails=False,
             download_geotags=False, download_comments=False, save_metadata=False, compress_json=False,
             quiet=True, max_connection_attempts=2, request_timeout=30)
+        _use_session(_loader)
     return _loader
 
 
@@ -60,6 +89,8 @@ def fetch(account, limit, first=False):
     import instaloader
     from instaloader.exceptions import (AbortDownloadException, ConnectionException, InstaloaderException,
                                         LoginRequiredException, TooManyRequestsException)
+    if os.environ.get("SKIP_INSTALOADER"):          # set on GitHub, where Instagram always shows its login wall
+        raise RuntimeError("free Instaloader route switched off (SKIP_INSTALOADER)")
     if _blocked:
         raise RuntimeError(_blocked)
     if _last_account_at is not None:
@@ -121,4 +152,6 @@ def fetch(account, limit, first=False):
         _blocked = f"Instagram asked us to slow down ({type(e).__name__}); remaining accounts skipped, will retry next run"
         note = _blocked
     partial = bool(_blocked) or skipped >= MAX_SKIPS
+    if _session_note and not note:
+        note = _session_note
     return {"avatar_url": None, "partial": partial, "note": note}, posts

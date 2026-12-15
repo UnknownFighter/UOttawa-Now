@@ -3,8 +3,10 @@ requests
 beautifulsoup4
 Pillow
 pytesseract
-# Instaloader with pull request #2807 (reads posts without login). Pinned to this exact commit so it never changes under us.
-# Replace by a plain "instaloader" once a release newer than 4.16 includes the fix.
-instaloader @ git+https://github.com/instaloader/instaloader.git@47377e419e9606c023ffd4c4415409465b48bb4c
+# Instaloader 4.16.1 (Nov 29, 2026) is the official release that contains the fixes we used to take from a pull request:
+# reading posts without login AND working logged-in sessions (login check, post metadata).
+instaloader==4.16.1
+# Second free route (Instagram mobile API); uses the same saved session. Pinned to a release older than 14 days.
+instagrapi==3.2.22
 yt-dlp
 deep-translator

@@ -25,7 +25,9 @@ def firefox_cookie_files():
 def read_instagram_cookies(cookie_file):
     conn = sqlite3.connect(f"file:{cookie_file}?immutable=1", uri=True)     # read-only, works while Firefox is open
     try:
-        rows = conn.execute("SELECT name, value FROM moz_cookies WHERE baseDomain='instagram.com'").fetchall()
+        rows = conn.execute(
+            "SELECT name, value FROM moz_cookies WHERE host = 'instagram.com' OR host LIKE '%.instagram.com'"
+        ).fetchall()
     finally:
         conn.close()
     return dict(rows)

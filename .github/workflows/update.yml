@@ -1,9 +1,14 @@
 name: Update events and deploy site
 
 on:
-  # schedule:   (switched off: scraping runs on this PC, see tools/LOCAL_RUNNER.md; remove the # signs to switch it back on)
-  #   - cron: "17 11 * * *"
+  schedule:
+    - cron: "17 11 * * *"          # once a day (11:17 UTC = about 06:17 in Ottawa)
   workflow_dispatch:               # lets you press "Run workflow" by hand
+    inputs:
+      force_apify:
+        description: "Use the paid Apify backup now (skips the one-week waiting rules once; still capped by APIFY_MAX_USD)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["site/**"]             # redeploy when you edit the website (no scraping on push)
@@ -44,6 +49,12 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}      # optional: your own comma-separated list of free models
           LLM_MAX_CALLS: ${{ vars.LLM_MAX_CALLS }}            # optional: empty = default (45 per run)
+          IG_USERNAME: ${{ vars.IG_USERNAME }}                # optional logged-in session (see tools/PATCH_12.md); no password is ever used
+          IG_SESSION_B64: ${{ secrets.IG_SESSION_B64 }}
+          APIFY_FORCE: ${{ inputs.force_apify && '1' || '' }}      # only true when you tick the box on a manual run
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}             # paid backup for Instagram; no token = no backup, no cost
+          APIFY_MAX_USD: ${{ vars.APIFY_MAX_USD }}            # optional: spending cap per Apify run (default 1.0)
+          SKIP_INSTALOADER: ${{ vars.SKIP_INSTALOADER }}      # optional: set to 1 to go straight to the backup (saves ~1 min)
         run: python -m pipeline.run
 
       - name: Save new data to the repository
