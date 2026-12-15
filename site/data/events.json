@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:32:59.979044-05:00",
+ "generated_at": "2026-12-14T19:44:59.013626-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -250,8 +250,8 @@
    "tags": [
     "academic"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Your favorite series is back!",
     "fr": "Your favorite series is back!"
@@ -428,371 +428,6 @@
    "category_v": "v2"
   },
   {
-   "id": "instagram:Dgf4Qi8n5VP",
-   "platform": "instagram",
-   "post_id": "Dgf4Qi8n5VP",
-   "post_url": "https://www.instagram.com/p/Dgf4Qi8n5VP/",
-   "posted_at": "2026-12-03T19:27:21+00:00",
-   "club": {
-    "handle": "uottawa_essaeg",
-    "name": {
-     "en": "uOttawa Engineering Student Society",
-     "fr": "Association des étudiant(e)s en génie d’uOttawa"
-    },
-    "acronym": {
-     "en": "ESS",
-     "fr": "AÉG"
-    },
-    "avatar": null
-   },
-   "category": "academic",
-   "categories": [
-    "academic"
-   ],
-   "tags": [
-    "academic"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "So why wear a white ribbon?",
-    "fr": "Alors, pourquoi porter un ruban blanc?"
-   },
-   "description": {
-    "en": "So why wear a white ribbon? \nThe white ribbon is worn to commemorate the lives of the women lost to the 1989 École Polytechnique massacre, and is also a pledge never to commit, condone, or remain silent about violence against women. While this initiative began in 1991, may we reaffirm our commitment to ending gender-based violence, as it is more important than ever.\nYou can find us located at a SITE table on the 1st floor.",
-    "fr": "Alors, pourquoi porter un ruban blanc? \nLe ruban blanc est porté en mémoire des femmes qui ont perdu la vie lors du massacre de l’École polytechnique en 1989; il symbolise également l’engagement à ne jamais commettre, tolérer ou passer sous silence la violence faite aux femmes. Bien que cette initiative ait vu le jour en 1991, réaffirmons notre engagement à mettre fin à la violence sexiste, car cela est plus important que jamais.\nVous pouvez nous trouver à la table de SITE, au 1er étage."
-   },
-   "start": "2026-12-07T14:00:00-05:00",
-   "end": "2026-12-07T18:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 240,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/cb0b7048ee8f.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dgf4Qi8n5VP",
-     "url": "https://www.instagram.com/p/Dgf4Qi8n5VP/",
-     "posted_at": "2026-12-03T19:27:21+00:00",
-     "is_reel": false,
-     "image": "data/posters/cb0b7048ee8f.jpg"
-    },
-    {
-     "id": "instagram:DgiuTf8OGDj",
-     "url": "https://www.instagram.com/p/DgiuTf8OGDj/",
-     "posted_at": "2026-12-04T21:59:34+00:00",
-     "is_reel": false,
-     "image": null
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgdZArVpQsB",
-   "platform": "instagram",
-   "post_id": "DgdZArVpQsB",
-   "post_url": "https://www.instagram.com/p/DgdZArVpQsB/",
-   "posted_at": "2026-12-02T20:21:57+00:00",
-   "club": {
-    "handle": "maison_i_house",
-    "name": {
-     "en": "The International House UOSU",
-     "fr": "La Maison internationale de l'UOSU"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "workshops",
-   "categories": [
-    "workshops",
-    "food"
-   ],
-   "tags": [
-    "workshops",
-    "food"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "Pizzas offertes !",
-    "fr": "Vous terminez bientôt vos études et vous vous demandez comment faire votre demande de…"
-   },
-   "description": {
-    "en": "🍕 Pizzas offertes !\nFinishing your studies soon and wondering how to apply for your post graduate work permit? Come meet Nataly Azzi, immigration lawyer at Azzi Law, to ask all your questions ! 💬\n🍕 Pizza provided!\nSend this to a friend who needs this! 👇",
-    "fr": "Vous terminez bientôt vos études et vous vous demandez comment faire votre demande de Permis de travail post-diplôme? Venez rencontrer Nataly Azzi, avocate en immigration pour poser toutes vos questions ! 💬\n🍕 Pizzas offertes !\nEnvoyez ça un ami qui en a besoin ! 👇\n🍕 Pizza provided!"
-   },
-   "start": "2026-12-07T16:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Bureau d’IHouse, UCU215E",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/254414791fb8.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgdZArVpQsB",
-     "url": "https://www.instagram.com/p/DgdZArVpQsB/",
-     "posted_at": "2026-12-02T20:21:57+00:00",
-     "is_reel": false,
-     "image": "data/posters/254414791fb8.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgoK3GOFZKt",
-   "platform": "instagram",
-   "post_id": "DgoK3GOFZKt",
-   "post_url": "https://www.instagram.com/p/DgoK3GOFZKt/",
-   "posted_at": "2026-12-07T00:43:50+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "Cookies & Cram - Day 1!",
-    "fr": "Cookies & Cram - Day 1!"
-   },
-   "description": {
-    "en": "Cookies & Cram - Day 1! 🍪📚\nJoin us for a GNG 1105 tutoring session this Monday, December 7, at 4 PM in SITE 4026.\nBring your questions, grab some cookies, and get ready to study!\nSee you there!\nCookies & Cram - Jour 1! 🍪📚",
-    "fr": "Cookies & Cram - Day 1! 🍪📚\nCookies & Cram - Jour 1! 🍪📚\nJoignez-vous à nous ce lundi 7 décembre à 16h pour une séance de tutorat en GNG 1105 à SITE 4026.\nApportez vos questions, prenez quelques biscuits et préparez-vous à étudier!\nÀ bientôt!"
-   },
-   "start": "2026-12-07T16:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "SITE 4026",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/7711801e9e6e.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgoK3GOFZKt",
-     "url": "https://www.instagram.com/p/DgoK3GOFZKt/",
-     "posted_at": "2026-12-07T00:43:50+00:00",
-     "is_reel": false,
-     "image": "data/posters/7711801e9e6e.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DggqRN2JRrh",
-   "platform": "instagram",
-   "post_id": "DggqRN2JRrh",
-   "post_url": "https://www.instagram.com/p/DggqRN2JRrh/",
-   "posted_at": "2026-12-04T02:44:21+00:00",
-   "club": {
-    "handle": "uomsa.aemuo",
-    "name": {
-     "en": "uOttawa Muslim Students Association",
-     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "uOMSA",
-     "fr": "AÉMuO"
-    },
-    "avatar": null
-   },
-   "category": "spiritual",
-   "categories": [
-    "spiritual",
-    "study",
-    "food"
-   ],
-   "tags": [
-    "spiritual",
-    "study",
-    "food"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "As-salamu alaykum!",
-    "fr": "EDIT SISTERS: MRT 251"
-   },
-   "description": {
-    "en": "As-salamu alaykum! ☕📚 \n🚨EDIT ➡️ SISTERS: MRT 251\nJoin us for Sip ’N Study: Hot Cocoa Style! Enjoy free food, warm hot cocoa, and a cozy study session. We can’t wait to see you! 🤎\nAs-salamu alaykum! ☕📚",
-    "fr": "🚨EDIT ➡️ SISTERS: MRT 251\nJoignez-vous à nous pour notre Sip ’N Study : édition chocolat chaud! Venez profiter de nourriture gratuite, d’un bon chocolat chaud et d’une séance d’étude conviviale. On a hâte de vous voir! 🤎"
-   },
-   "start": "2026-12-07T17:30:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Brothers: SMD 422",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/166d6ecc8bd9.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DggqRN2JRrh",
-     "url": "https://www.instagram.com/p/DggqRN2JRrh/",
-     "posted_at": "2026-12-04T02:44:21+00:00",
-     "is_reel": false,
-     "image": "data/posters/166d6ecc8bd9.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dgk65eikpgD",
-   "platform": "instagram",
-   "post_id": "Dgk65eikpgD",
-   "post_url": "https://www.instagram.com/p/Dgk65eikpgD/",
-   "posted_at": "2026-12-05T18:26:38+00:00",
-   "club": {
-    "handle": "nsbeuottawa",
-    "name": {
-     "en": "uOttawa chapter of the National Society of Black Engineers",
-     "fr": "Société nationale des ingénieurs noirs chapitre de l'uOttawa"
-    },
-    "acronym": {
-     "en": "NSBE",
-     "fr": "SNIN"
-    },
-    "avatar": null
-   },
-   "category": "social",
-   "categories": [
-    "social"
-   ],
-   "tags": [
-    "social"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "NS-BE LOCKED IN!",
-    "fr": "Les examens approchent, et on se prépare ensemble!"
-   },
-   "description": {
-    "en": "NS-BE LOCKED IN! 🔒\nFinals are approaching, and we’re locking in together! Join NSBE, in collaboration with uOttawa ABAP and Command Add Girls, for an evening of midterm/final prep, peer support, and community. Whether you need a study buddy, a little motivation, or just a space to focus, we’ve got you!\nBring your study materials, bring a friend, and let’s finish strong together! 💪🏿\nNS-BE LOCKED IN! 🔒",
-    "fr": "Les examens approchent, et on se prépare ensemble! Joignez-vous à NSBE, en collaboration avec uOttawa ABAP et Command Add Girls, pour une soirée de préparation aux examens, de soutien entre pairs et de partage.\nQue vous ayez besoin d’un partenaire d’étude, d’un peu de motivation ou simplement d’un espace pour vous concentrer, on vous attend!\nApportez vos notes, invitez un ami et terminons la session en force! 💪🏿"
-   },
-   "start": "2026-12-07T17:30:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "STEM 664",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/d336e5b7623a.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dgk65eikpgD",
-     "url": "https://www.instagram.com/p/Dgk65eikpgD/",
-     "posted_at": "2026-12-05T18:26:38+00:00",
-     "is_reel": false,
-     "image": "data/posters/d336e5b7623a.jpg"
-    }
-   ]
-  },
-  {
    "id": "instagram:DgGNL_oBEz3",
    "platform": "instagram",
    "post_id": "DgGNL_oBEz3",
@@ -812,13 +447,15 @@
    },
    "category": "freebies",
    "categories": [
-    "freebies"
+    "freebies",
+    "sustainability"
    ],
    "tags": [
-    "freebies"
+    "freebies",
+    "sustainability"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…",
     "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…"
@@ -879,15 +516,13 @@
    },
    "category": "competitions",
    "categories": [
-    "competitions",
-    "workshops"
+    "competitions"
    ],
    "tags": [
-    "competitions",
-    "workshops"
+    "competitions"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "We’ve got another festive prize package with your name on it! (well, hopefully.)",
     "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
@@ -954,8 +589,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Cookies & Cram - Day 2!",
     "fr": "Cookies & Cram - Day 2!"
@@ -1025,8 +660,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Cookies & Cram Fall 2026 Schedule is here!",
     "fr": "L’horaire de Cookies & Cram Automne 2026 est là!"
@@ -1089,13 +724,11 @@
    "category": "food",
    "categories": [
     "food",
-    "arts",
-    "social"
+    "arts"
    ],
    "tags": [
     "food",
-    "arts",
-    "social"
+    "arts"
    ],
    "category_src": "keywords",
    "category_v": null,
@@ -1374,16 +1007,16 @@
     },
     "avatar": null
    },
-   "category": "sports",
+   "category": "competitions",
    "categories": [
-    "sports",
     "competitions",
-    "freebies"
+    "freebies",
+    "workshops"
    ],
    "tags": [
-    "sports",
     "competitions",
-    "freebies"
+    "freebies",
+    "workshops"
    ],
    "category_src": "keywords",
    "category_v": null,
@@ -1804,12 +1437,10 @@
    },
    "category": "freebies",
    "categories": [
-    "freebies",
-    "competitions"
+    "freebies"
    ],
    "tags": [
-    "freebies",
-    "competitions"
+    "freebies"
    ],
    "category_src": "keywords",
    "category_v": null,
@@ -1949,12 +1580,12 @@
    "categories": [
     "spiritual",
     "food",
-    "social"
+    "activism"
    ],
    "tags": [
     "spiritual",
     "food",
-    "social"
+    "activism"
    ],
    "category_src": "keywords",
    "category_v": null,
@@ -2443,10 +2074,12 @@
    },
    "category": "networking",
    "categories": [
-    "networking"
+    "networking",
+    "social"
    ],
    "tags": [
-    "networking"
+    "networking",
+    "social"
    ],
    "category_src": "keywords",
    "category_v": null,
@@ -2654,16 +2287,14 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "fundraising",
    "categories": [
-    "social",
     "fundraising",
-    "food"
+    "social"
    ],
    "tags": [
-    "social",
     "fundraising",
-    "food"
+    "social"
    ],
    "category_src": "keywords",
    "category_v": null,
