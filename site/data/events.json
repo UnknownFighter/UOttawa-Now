@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:04:48.606242-05:00",
+ "generated_at": "2026-12-15T16:27:56.205314-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -323,214 +323,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:DgGNL_oBEz3",
-   "platform": "instagram",
-   "post_id": "DgGNL_oBEz3",
-   "post_url": "https://www.instagram.com/p/DgGNL_oBEz3/",
-   "posted_at": "2026-11-23T20:10:55+00:00",
-   "club": {
-    "handle": "uofreegratuit",
-    "name": {
-     "en": "uOttawa Free Store",
-     "fr": "Magasin gratuit de l'uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "freebies",
-   "categories": [
-    "freebies",
-    "sustainability"
-   ],
-   "tags": [
-    "freebies",
-    "sustainability"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…",
-    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à…"
-   },
-   "description": {
-    "en": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à 14h). Nous ré-ouvrirons en janvier ! ✨",
-    "fr": "Le dernier jour pour magasiner à la Gratuiterie cette session sera le 8 décembre (10h à 14h). Nous ré-ouvrirons en janvier ! ✨"
-   },
-   "start": "2026-12-08T10:00:00-05:00",
-   "end": "2026-12-08T14:00:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 240,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "fr"
-   ],
-   "language_note": "maybe_fr",
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/7e804071c0ef.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgGNL_oBEz3",
-     "url": "https://www.instagram.com/p/DgGNL_oBEz3/",
-     "posted_at": "2026-11-23T20:10:55+00:00",
-     "is_reel": false,
-     "image": "data/posters/7e804071c0ef.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgsYsM2F3nE",
-   "platform": "instagram",
-   "post_id": "DgsYsM2F3nE",
-   "post_url": "https://www.instagram.com/p/DgsYsM2F3nE/",
-   "posted_at": "2026-12-08T16:01:45+00:00",
-   "club": {
-    "handle": "geegeesrec",
-    "name": {
-     "en": "Gee-Gees Recreation",
-     "fr": "Loisirs Gee-Gees"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "competitions",
-   "categories": [
-    "competitions"
-   ],
-   "tags": [
-    "competitions"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "We’ve got another festive prize package with your name on it! (well, hopefully.)",
-    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
-   },
-   "description": {
-    "en": "We’ve got another festive prize package with your name on it! (well, hopefully.)\nCheck out today’s haul and enter for your chance to bring it home. \nHow to Enter for a Chance to Win\n• Follow @uottawageegees and @geegeesrec\n• Like this post.\n• Tag a friend in the comments.\nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message.\nFor the full contest rules, visit the link in our bio.\nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
-    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED \nUn autre ensemble-cadeau des Fêtes vous attend! (Enfin… on l’espère!)\nDécouvrez ce qu’on vous réserve aujourd’hui et tentez votre chance! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees et @geegeesrec\n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram."
-   },
-   "start": "2026-12-08T10:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": true,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/d7ebec049680.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgsYsM2F3nE",
-     "url": "https://www.instagram.com/p/DgsYsM2F3nE/",
-     "posted_at": "2026-12-08T16:01:45+00:00",
-     "is_reel": false,
-     "image": "data/posters/d7ebec049680.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dgqs7ZqFYJP",
-   "platform": "instagram",
-   "post_id": "Dgqs7ZqFYJP",
-   "post_url": "https://www.instagram.com/p/Dgqs7ZqFYJP/",
-   "posted_at": "2026-12-08T00:20:00+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Cookies & Cram - Day 2!",
-    "fr": "Cookies & Cram - Day 2!"
-   },
-   "description": {
-    "en": "Cookies & Cram - Day 2! 🍪📚\nAnother day of tutoring is waiting for you!\n📚 MAT 2384 - 12 PM | SITE 4026\n📚 GNG 1106 - 2:30 PM | SITE 4026\n📚 ELG 2138 - 5:30 PM | SITE 4026\n📚 CHG 4343 -7 PM | CBY A04\nCome ask questions, grab some cookies, and get ready for your exams!\nSee you there! ✨\nCookies & Cram - Jour 2! 🍪📚\n📚 MAT 2384 - 12 h | SITE 4026\n📚 GNG 1106 - 14 h 30 | SITE 4026\n📚 ELG 2138 - 17 h 30 | SITE 4026\n📚 CHG 4343 - 19 h | CBY A04",
-    "fr": "Cookies & Cram - Day 2! 🍪📚\n📚 MAT 2384 - 12 PM | SITE 4026\n📚 GNG 1106 - 2:30 PM | SITE 4026\n📚 ELG 2138 - 5:30 PM | SITE 4026\n📚 CHG 4343 -7 PM | CBY A04\nCookies & Cram - Jour 2! 🍪📚\nUne autre journée de tutorat vous attend!\n📚 MAT 2384 - 12 h | SITE 4026\n📚 GNG 1106 - 14 h 30 | SITE 4026\n📚 ELG 2138 - 17 h 30 | SITE 4026\n📚 CHG 4343 - 19 h | CBY A04\nVenez poser vos questions, prendre quelques biscuits et bien vous préparer pour vos examens!\nOn vous attend! ✨"
-   },
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "SITE 4026",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": null,
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dgqs7ZqFYJP",
-     "url": "https://www.instagram.com/p/Dgqs7ZqFYJP/",
-     "posted_at": "2026-12-08T00:20:00+00:00",
-     "is_reel": false,
-     "image": null
-    }
-   ]
   },
   {
    "id": "instagram:DglfYMklUdk",
@@ -1180,15 +972,15 @@
     },
     "avatar": null
    },
-   "category": "study",
+   "category": "food",
    "categories": [
-    "study"
+    "food"
    ],
    "tags": [
-    "study"
+    "food"
    ],
-   "category_src": "llm",
-   "category_v": "v2",
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "Collations offertes !",
     "fr": "Les examens approchent !"
@@ -1301,76 +1093,6 @@
      "posted_at": "2026-12-14T00:31:03+00:00",
      "is_reel": false,
      "image": "data/posters/59819a48cc4d.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgX5riJIbIa",
-   "platform": "instagram",
-   "post_id": "DgX5riJIbIa",
-   "post_url": "https://www.instagram.com/p/DgX5riJIbIa/",
-   "posted_at": "2026-11-30T17:05:51+00:00",
-   "club": {
-    "handle": "mtlbsauo",
-    "name": {
-     "en": "MATLAB Student Ambassador at uOttawa",
-     "fr": "Ambassadeur Étudiante de MATLAB à l'uOttawa"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "freebies",
-   "categories": [
-    "freebies"
-   ],
-   "tags": [
-    "freebies"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "EXAM SEASON GIVEAWAY!",
-    "fr": "EXAM SEASON GIVEAWAY!"
-   },
-   "description": {
-    "en": "📚 EXAM SEASON GIVEAWAY! 🎁\nExam season is right around the corner, and we’re celebrating with a MATLAB merch giveaway! Whether you’re studying for finals, finishing up assignments, or just need a little motivation, we’ve got some goodies for you!\nHOW TO ENTER:\n1️⃣Follow @mtlbsauo \n2️⃣Like this post\n3️⃣Tag a friend who could use some exam-season motivation!\n✨ WANT EXTRA ENTRIES?\nEvery additional friend you tag in a separate comment = 1 extra entry! Repost this post to your Instagram story and tag us = 2 extra entries!\n🍀3 winners will be selected at random. Good luck, and happy exam season! Contest closes December 14th at 11:59 PM EST. Winners will be contacted by DM.  \nCOMMENT PARTICIPER :\n1️⃣Suivez @mtlbsauo",
-    "fr": "📚 EXAM SEASON GIVEAWAY! 🎁\n1️⃣Follow @mtlbsauo \n✨ WANT EXTRA ENTRIES?\n📚 CONCOURS DE LA PÉRIODE DES EXAMENS ! 🎁\nLa période des examens approche, et nous fêtons ça avec un concours pour gagner de petits cadeaux de MATLAB ! Que vous révisiez pour vos examens finaux, que vous terminiez vos devoirs ou que vous ayez simplement besoin d’un petit coup de pouce, nous avons des cadeaux à vous offrir !\nCOMMENT PARTICIPER :\n1️⃣Suivez @mtlbsauo \n2️⃣Aimez cette publication\n3️⃣Taguez un ami qui aurait bien besoin d’un peu de motivation en cette période d’examens !\n✨ VOUS VOULEZ DES PARTICIPATIONS SUPPLÉMENTAIRES ?\nChaque ami supplémentaire que vous taguez dans un commentaire distinct = 1 participation supplémentaire !\nRepubliez cette publication dans votre story Instagram et taguez-nous = 2 participations supplémentaires !\n🍀3 gagnants seront tirés au sort. Bonne chance et bonne période d’examens ! Le concours se termine le 14 décembre à 23 h 59 EST. Les gagnants seront contactés par message privé."
-   },
-   "start": "2026-12-14T23:59:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": {
-    "deadline": "2026-12-14"
-   },
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/3addcc69e6b2.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgX5riJIbIa",
-     "url": "https://www.instagram.com/p/DgX5riJIbIa/",
-     "posted_at": "2026-11-30T17:05:51+00:00",
-     "is_reel": false,
-     "image": "data/posters/3addcc69e6b2.jpg"
     }
    ]
   },

@@ -1,120 +1,135 @@
 {
- "last_run": "2026-12-14T20:04:48.606242-05:00",
+ "last_run": "2026-12-15T16:27:56.205314-05:00",
  "accounts": {
   "instagram:uo.ebc": {
-   "ok": false,
-   "error": "RuntimeError: instagrapi ChallengeRequired"
+   "ok": true,
+   "posts": 13,
+   "new": 8,
+   "updates": 0,
+   "skipped": 5
   },
   "instagram:mtlbsauo": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 4,
+   "updates": 1,
+   "skipped": 10
   },
   "instagram:rwsa.uottawa": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 9,
+   "updates": 0,
+   "skipped": 6
   },
   "instagram:nsbeuottawa": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 3,
+   "updates": 0,
+   "skipped": 12
   },
   "instagram:uossa.aesuo": {
-   "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "ok": true,
+   "posts": 15,
+   "new": 11,
+   "updates": 0,
+   "skipped": 3
   },
   "instagram:maison_i_house": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "posts": 6,
+   "new": 2,
+   "updates": 0,
+   "skipped": 4,
+   "note": "Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:ieeeuottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawa_essaeg": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:genie_engineering_uottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uomsa.aemuo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:aeeippssa.uo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:food_bank_aliment": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uo.bsa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uo_ysa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:tsa.uottawa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawa.susa": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawaesports": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:lecteur_avidesuo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:bioethics.uo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:wiis.uo": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uocupibond": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uofreegratuit": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawasustain": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:uottawacampus": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   },
   "instagram:geegeesrec": {
    "ok": false,
-   "error": "RuntimeError: Instagram is refusing this connection (AbortDownloadException); remaining accounts skipped, will retry next run"
+   "error": "RuntimeError: Instagram asked us to slow down (ConnectionException); remaining accounts skipped, will retry next run"
   }
  },
  "llm": {
-  "llm_calls": 45,
-  "cache_hits": 0,
-  "keyword_fallbacks": 12,
-  "rate_limited": 33,
-  "errors": 35,
-  "budget_skipped": 11,
-  "last_error": "openrouter: HTTP 429, waiting 30s",
-  "by_model": {
-   "nvidia/nemotron-3.5-lightning:free": 10
-  },
-  "disabled": {
-   "groq": "HTTP 403: check the API key"
-  }
+  "llm_calls": 2,
+  "cache_hits": 1,
+  "keyword_fallbacks": 84,
+  "rate_limited": 0,
+  "errors": 2,
+  "budget_skipped": 0,
+  "last_error": "openrouter: model model-two:free not available (HTTP 400), trying the next one",
+  "by_model": {},
+  "disabled": {}
  }
 }
