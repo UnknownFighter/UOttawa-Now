@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:27:56.205314-05:00",
+ "generated_at": "2026-12-16T00:01:09.078477-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -323,216 +323,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:DglfYMklUdk",
-   "platform": "instagram",
-   "post_id": "DglfYMklUdk",
-   "post_url": "https://www.instagram.com/p/DglfYMklUdk/",
-   "posted_at": "2026-12-05T23:45:24+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Cookies & Cram Fall 2026 Schedule is here!",
-    "fr": "L’horaire de Cookies & Cram Automne 2026 est là!"
-   },
-   "description": {
-    "en": "Cookies & Cram Fall 2026 Schedule is here!🍪📚\nFinals season is coming up, and we’re here to help you get through it! 💪\nJoin us for tutoring sessions, cookies and productive study time to help you prepare for your exams.\nCheck out the full schedule and plan ahead! \nSee our next post for a calendar view with the location of each session.\nWe can’t wait to see you there! ✨",
-    "fr": "L’horaire de Cookies & Cram Automne 2026 est là! 🍪📚\nLa période des examens approche, et nous sommes là pour vous aider à la traverser! 💪\nJoignez-vous à nous pour des séances de tutorat, des biscuits et du temps d’étude productif afin de bien vous préparer pour vos examens.\nConsultez l’horaire complet et planifiez vos séances!\nConsultez notre prochaine publication pour voir le calendrier avec les emplacements de chaque séance.\nOn a hâte de vous voir! ✨"
-   },
-   "start": "2026-12-08T16:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/9deb021666de.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DglfYMklUdk",
-     "url": "https://www.instagram.com/p/DglfYMklUdk/",
-     "posted_at": "2026-12-05T23:45:24+00:00",
-     "is_reel": false,
-     "image": "data/posters/9deb021666de.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgqSW50E6F9",
-   "platform": "instagram",
-   "post_id": "DgqSW50E6F9",
-   "post_url": "https://www.instagram.com/p/DgqSW50E6F9/",
-   "posted_at": "2026-12-07T20:27:49+00:00",
-   "club": {
-    "handle": "lecteur_avidesuo",
-    "name": {
-     "en": "Avid Readers Club",
-     "fr": "Club des lecteurs avides"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "tags": [
-    "arts"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Come for the pizza, stay for the words",
-    "fr": "Viens pour la pizza, reste pour les mots"
-   },
-   "description": {
-    "en": "🍕 Come for the pizza, stay for the words.\n🎤 A Moment of Freedom: Slam & Poetry Night\n🏆 Win a $50 gift card from Perfect Books!\n✍️ Want to perform? Register through the link in bio.\n━━━━━━━━━━",
-    "fr": "━━━━━━━━━━\n🍕 Viens pour la pizza, reste pour les mots.\n🎤 Un moment de liberté : soirée slam et poésie\n🏆 Gagne une carte-cadeau de 50 $ chez Perfect Books!\n✍️ Envie de monter sur scène? Inscris-toi grâce au lien dans la bio."
-   },
-   "start": "2026-12-08T18:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Tabaret Hall, Room 323",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/ea82495e0964.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgqSW50E6F9",
-     "url": "https://www.instagram.com/p/DgqSW50E6F9/",
-     "posted_at": "2026-12-07T20:27:49+00:00",
-     "is_reel": false,
-     "image": "data/posters/ea82495e0964.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DgsK0bxNcvE",
-   "platform": "instagram",
-   "post_id": "DgsK0bxNcvE",
-   "post_url": "https://www.instagram.com/p/DgsK0bxNcvE/",
-   "posted_at": "2026-12-08T13:30:02+00:00",
-   "club": {
-    "handle": "lecteur_avidesuo",
-    "name": {
-     "en": "Avid Readers Club",
-     "fr": "Club des lecteurs avides"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "tags": [
-    "arts"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Some things are only free once they’re spoken",
-    "fr": "Certaines choses ne sont libres qu’une fois dites"
-   },
-   "description": {
-    "en": "~\nSome things are only free once they’re spoken.\nTonight, we speak.\nA moment of freedom.",
-    "fr": "Certaines choses ne sont libres qu’une fois dites.\nCe soir, on les dit.\nUn moment de liberté.\n~"
-   },
-   "start": "2026-12-08T18:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Tabaret 323",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/8a99486745ad.jpg",
-   "is_reel": true,
-   "posts": [
-    {
-     "id": "instagram:DgsK0bxNcvE",
-     "url": "https://www.instagram.com/p/DgsK0bxNcvE/",
-     "posted_at": "2026-12-08T13:30:02+00:00",
-     "is_reel": true,
-     "image": "data/posters/8a99486745ad.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:DgtD5YjlTOJ",
@@ -972,15 +762,15 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "study",
    "categories": [
-    "food"
+    "study"
    ],
    "tags": [
-    "food"
+    "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Collations offertes !",
     "fr": "Les examens approchent !"
@@ -1114,15 +904,15 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "study",
    "categories": [
-    "food"
+    "study"
    ],
    "tags": [
-    "food"
+    "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Need to study for your exams?",
     "fr": "Besoin de réviser pour vos examens?"
@@ -1188,16 +978,16 @@
    "category": "spiritual",
    "categories": [
     "spiritual",
-    "food",
+    "academic",
     "activism"
    ],
    "tags": [
     "spiritual",
-    "food",
+    "academic",
     "activism"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "As-salamu alaykum,",
     "fr": "Dinner provided!"
@@ -1267,8 +1057,8 @@
    "tags": [
     "spiritual"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "As-salamu alaykum,",
     "fr": "Carpooling available"
@@ -1338,8 +1128,8 @@
    "tags": [
     "career"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Internship applications are now open!",
     "fr": "Les candidatures pour le programme de stages sont maintenant ouvertes !"
@@ -1401,15 +1191,15 @@
     },
     "avatar": null
    },
-   "category": "cultural",
+   "category": "campus",
    "categories": [
-    "cultural"
+    "campus"
    ],
    "tags": [
-    "cultural"
+    "campus"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Join our executive team!",
     "fr": "Rejoignez notre équipe de direction !"
@@ -1546,8 +1336,8 @@
    "tags": [
     "cultural"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Different flags, different roots, ONE shared spirit",
     "fr": "Different flags, different roots, ONE shared spirit"
@@ -1683,15 +1473,13 @@
    },
    "category": "networking",
    "categories": [
-    "networking",
-    "social"
+    "networking"
    ],
    "tags": [
-    "networking",
-    "social"
+    "networking"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "IEEE WIE uOttawa and Carleton are proud to present the 18th Annual Wine & Cheese!",
     "fr": "Student admission: $20"
@@ -1754,19 +1542,17 @@
     },
     "avatar": null
    },
-   "category": "social",
+   "category": "cultural",
    "categories": [
-    "social",
-    "fundraising",
-    "food"
+    "cultural",
+    "fundraising"
    ],
    "tags": [
-    "social",
-    "fundraising",
-    "food"
+    "cultural",
+    "fundraising"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "A night to celebrate our roots, reconnect with our culture, and give back to our homeland",
     "fr": "A night to celebrate our roots, reconnect with our culture, and give back to our homeland"
@@ -1828,15 +1614,17 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "campus",
    "categories": [
+    "campus",
     "academic"
    ],
    "tags": [
+    "campus",
     "academic"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "(English on second slide)",
     "fr": "(English on second slide)"
