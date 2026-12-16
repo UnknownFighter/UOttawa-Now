@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:18:32.246642-05:00",
+ "generated_at": "2026-12-16T15:17:01.356458-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -1693,8 +1693,8 @@
     "fundraising",
     "social"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Engineering Charity Ball is here!!",
     "fr": "Le bal de bienfaisance de l’AÉG est de retour!!"
