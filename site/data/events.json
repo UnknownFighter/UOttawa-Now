@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:40:51.191670-05:00",
+ "generated_at": "2026-12-18T11:45:48.965294-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -114,6 +114,80 @@
   }
  ],
  "events": [
+  {
+   "id": "instagram:Dg_L94KF9IY",
+   "platform": "instagram",
+   "post_id": "Dg_L94KF9IY",
+   "post_url": "https://www.instagram.com/p/Dg_L94KF9IY/",
+   "posted_at": "2026-12-15T23:16:07+00:00",
+   "club": {
+    "handle": "uottawacampus",
+    "name": {
+     "en": "uOttawa Campus Life",
+     "fr": "Vie sur le campus uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic",
+    "career",
+    "campus"
+   ],
+   "tags": [
+    "academic",
+    "career",
+    "campus"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Looking for meaningful on-campus work?",
+    "fr": "Vous êtes à la recherche d’un emploi gratifiant sur le campus?"
+   },
+   "description": {
+    "en": "Looking for meaningful on-campus work? Join the Residence team and make a meaningful impact on student life. Build community, support fellow students and gain transferable skills for your future career.\nPositions available:\n- Community advisor\n- Team lead\n- Peer support\n- Residence safety ambassador\n- Residence safety team lead\n📅 Hiring for: Spring–Summer 2027 and Fall–Winter 2027–2028\n⏳ Apply by January 31, 2027\n🔗 Learn more and apply — link in bio",
+    "fr": "Vous êtes à la recherche d’un emploi gratifiant sur le campus? Joignez-vous à l’équipe des résidences et contribuez à améliorer la vie étudiante! Renforcez l’esprit de communauté, soutenez les autres étudiantes et étudiants et développez des compétences transférables à votre future carrière. \nPostes à pourvoir :\n- Conseillère ou conseiller communautaire\n- Responsable d’équipe\n- Soutien à la communauté\n- Ambassadrice ou ambassadeur de la sûreté en résidence\n- Responsable de l’équipe de la sûreté en résidence\n📅 Nous embauchons pour les trimestres de printemps-été 2027, d’automne 2027 et d’hiver 2028.\n⏳ Soumettez votre candidature d’ici le 31 janvier 2026.\n🔗 Lien dans la bio pour plus d’info et postuler!\nPositions available:\n- Community advisor\n- Team lead\n- Peer support\n- Residence safety ambassador\n- Residence safety team lead\n⏳ Apply by January 31, 2027"
+   },
+   "start": "2026-01-31T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": {
+    "deadline": "2027-01-31"
+   },
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/84c638dfae9e.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg_L94KF9IY",
+     "url": "https://www.instagram.com/p/Dg_L94KF9IY/",
+     "posted_at": "2026-12-15T23:16:07+00:00",
+     "is_reel": false,
+     "image": "data/posters/84c638dfae9e.jpg"
+    }
+   ]
+  },
   {
    "id": "instagram:DdjsaIZmzub",
    "platform": "instagram",
@@ -342,22 +416,22 @@
     },
     "avatar": null
    },
-   "category": "freebies",
+   "category": "competitions",
    "categories": [
-    "freebies"
+    "competitions"
    ],
    "tags": [
-    "freebies"
+    "competitions"
    ],
-   "category_src": "llm",
-   "category_v": "v2",
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "These Holiday Hauls just keep getting better",
-    "fr": "Nos cadeaux des Fêtes sont de plus en plus beaux!"
+    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
    },
    "description": {
     "en": "These Holiday Hauls just keep getting better. \nIt’s day four and this bundle of goodies is the best yet. Get your entries in for a chance to make it yours! \nHow to Enter for a Chance to Win \n- Follow @uottawageegees @geegeesrec \n- Like this post. \n- Tag a friend in the comments. \nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message. \nFor the full contest rules, visit the link in our bio. \nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
-    "fr": "Nos cadeaux des Fêtes sont de plus en plus beaux! \nNous en sommes déjà au jour 4, et cet ensemble-cadeau est notre meilleur jusqu’ici. Participez pour courir la chance de le remporter! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees @geegeesrec \n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram.\n- Follow @uottawageegees @geegeesrec"
+    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED\nNos cadeaux des Fêtes sont de plus en plus beaux! \nNous en sommes déjà au jour 4, et cet ensemble-cadeau est notre meilleur jusqu’ici. Participez pour courir la chance de le remporter! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees @geegeesrec \n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram.\n- Follow @uottawageegees @geegeesrec"
    },
    "start": "2026-12-11T10:00:00-05:00",
    "end": null,
@@ -483,20 +557,24 @@
    },
    "category": "competitions",
    "categories": [
-    "competitions"
+    "competitions",
+    "sports",
+    "freebies"
    ],
    "tags": [
-    "competitions"
+    "competitions",
+    "sports",
+    "freebies"
    ],
-   "category_src": "llm",
-   "category_v": "v2",
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win!",
-    "fr": "Nous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner!"
+    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
    },
    "description": {
     "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win! Don’t miss out on our final giveaway of the season. Good luck Gee-Gees! \nHow to Enter for a Chance to Win\n• Follow @uottawageegees and @geegeesrec\n• Like this post.\n• Tag a friend in the comments.\nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message.\nFor the full contest rules, visit the link in our bio.\nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
-    "fr": "Nous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner! Ne manquez pas notre dernier prix à gagner de la saison. Bonne chance, Gee-Gees! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees et @geegeesrec\n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram."
+    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED\nNous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner! Ne manquez pas notre dernier prix à gagner de la saison. Bonne chance, Gee-Gees! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees et @geegeesrec\n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram."
    },
    "start": "2026-12-12T10:00:00-05:00",
    "end": null,
@@ -816,6 +894,219 @@
    ]
   },
   {
+   "id": "instagram:Dg-UW45FcdB",
+   "platform": "instagram",
+   "post_id": "Dg-UW45FcdB",
+   "post_url": "https://www.instagram.com/p/Dg-UW45FcdB/",
+   "posted_at": "2026-12-15T15:10:06+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "networking",
+   "categories": [
+    "networking"
+   ],
+   "tags": [
+    "networking"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "DAY 6 OF COOKIES & CRAM!",
+    "fr": "MCG 4141"
+   },
+   "description": {
+    "en": "🍪📚 DAY 6 OF COOKIES & CRAM!\n📚 MCG 4141 - 11 AM | SITE 4026\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 MCG 4141 – 11 h | SITE 4026",
+    "fr": "📚 MCG 4141 - 11 AM | SITE 4026\n🍪📚 JOUR 6 DE COOKIES & CRAM !\n📚 MCG 4141 – 11 h | SITE 4026\nApportez vos questions, prenez un biscuit et étudions ensemble ! 🍪✨"
+   },
+   "start": "2026-12-16T11:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/f8d8fb8f586d.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg-UW45FcdB",
+     "url": "https://www.instagram.com/p/Dg-UW45FcdB/",
+     "posted_at": "2026-12-15T15:10:06+00:00",
+     "is_reel": false,
+     "image": "data/posters/f8d8fb8f586d.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg-tvsoldr4",
+   "platform": "instagram",
+   "post_id": "Dg-tvsoldr4",
+   "post_url": "https://www.instagram.com/p/Dg-tvsoldr4/",
+   "posted_at": "2026-12-15T18:51:57+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "COOKIE & CRAM SCHEDULE UPDATE!",
+    "fr": "COOKIE & CRAM SCHEDULE UPDATE!"
+   },
+   "description": {
+    "en": "📢 COOKIE & CRAM SCHEDULE UPDATE!\nA date change for our tutoring sessions! Make sure to update your calendars.\n📚 MAT 2322 – Thursday, December 17 at 12 PM\n📚 CHG 3127 & 3527 – Thursday, December 17 at 3 PM\nSee you there! 🍪✨",
+    "fr": "📢 COOKIE & CRAM SCHEDULE UPDATE!\n📢 MISE À JOUR DE L’HORAIRE DE COOKIES & CRAM!\nUne modification de date pour nos séances de tutorat! N’oubliez pas de mettre vos calendriers à jour.\n📚 MAT 2322 – Jeudi 17 décembre à 12 h\n📚 CHG 3127 & 3527 – Jeudi 17 décembre à 15 h\nOn vous y attend! 🍪✨"
+   },
+   "start": "2026-12-17T12:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "CBY A04",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/a9b5d9724f04.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg-tvsoldr4",
+     "url": "https://www.instagram.com/p/Dg-tvsoldr4/",
+     "posted_at": "2026-12-15T18:51:57+00:00",
+     "is_reel": false,
+     "image": "data/posters/a9b5d9724f04.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhBm6nalUym",
+   "platform": "instagram",
+   "post_id": "DhBm6nalUym",
+   "post_url": "https://www.instagram.com/p/DhBm6nalUym/",
+   "posted_at": "2026-12-16T21:50:00+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "networking",
+   "categories": [
+    "networking"
+   ],
+   "tags": [
+    "networking"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "DAY 7 OF COOKIES & CRAM!",
+    "fr": "ITI 1120 –"
+   },
+   "description": {
+    "en": "🍪📚 DAY 7 OF COOKIES & CRAM!\n📚 ITI 1120 – 2 PM | SITE 4026\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 ITI 1120 – 14 h | SITE 4026",
+    "fr": "📚 ITI 1120 – 2 PM | SITE 4026\n🍪📚 JOUR 7 DE COOKIES & CRAM!\n📚 ITI 1120 – 14 h | SITE 4026\nApportez vos questions, prenez un biscuit et étudions ensemble! 🍪✨"
+   },
+   "start": "2026-12-17T14:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/ae4f4df859bd.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhBm6nalUym",
+     "url": "https://www.instagram.com/p/DhBm6nalUym/",
+     "posted_at": "2026-12-16T21:50:00+00:00",
+     "is_reel": false,
+     "image": "data/posters/ae4f4df859bd.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:DgsRvGLm6fj",
    "platform": "instagram",
    "post_id": "DgsRvGLm6fj",
@@ -891,6 +1182,147 @@
    ]
   },
   {
+   "id": "instagram:Dg_6JP3hYAm",
+   "platform": "instagram",
+   "post_id": "Dg_6JP3hYAm",
+   "post_url": "https://www.instagram.com/p/Dg_6JP3hYAm/",
+   "posted_at": "2026-12-16T15:00:03+00:00",
+   "club": {
+    "handle": "uo.bsa",
+    "name": {
+     "en": "uOttawa Balkan Students’ Association",
+     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "UOBSA",
+     "fr": "UOBSA"
+    },
+    "avatar": null
+   },
+   "category": "fundraising",
+   "categories": [
+    "fundraising"
+   ],
+   "tags": [
+    "fundraising"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "In response to the devastating factory explosions in Barič, Serbia",
+    "fr": "In response to the devastating factory explosions in Barič, Serbia"
+   },
+   "description": {
+    "en": "In response to the devastating factory explosions in Barič, Serbia, we are partnering with @nostalgica_pub to bring our community together for a fundraising initiative in support of those affected by the tragedy.\n\n- All proceeds from Serbian Lager tall can sales will go directly towards the fundraiser. ❤️‍🩹🇷🇸\n\nJoin us for an evening of solidarity, compassion, and community.",
+    "fr": "In response to the devastating factory explosions in Barič, Serbia, we are partnering with @nostalgica_pub to bring our community together for a fundraising initiative in support of those affected by the tragedy.\n\n- All proceeds from Serbian Lager tall can sales will go directly towards the fundraiser. ❤️‍🩹🇷🇸\n\nJoin us for an evening of solidarity, compassion, and community."
+   },
+   "start": "2026-12-17T19:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Nostalgica Pub & Beer Garden",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en"
+   ],
+   "language_note": "maybe_en",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/ef6cec399828.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg_6JP3hYAm",
+     "url": "https://www.instagram.com/p/Dg_6JP3hYAm/",
+     "posted_at": "2026-12-16T15:00:03+00:00",
+     "is_reel": false,
+     "image": "data/posters/ef6cec399828.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhGGNGLFZGz",
+   "platform": "instagram",
+   "post_id": "DhGGNGLFZGz",
+   "post_url": "https://www.instagram.com/p/DhGGNGLFZGz/",
+   "posted_at": "2026-12-18T15:40:22+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "DAY 8 OF COOKIES & CRAM!",
+    "fr": "MAT 1341 –"
+   },
+   "description": {
+    "en": "🍪📚 DAY 8 OF COOKIES & CRAM!\nAnother day of tutoring sessions is here! Come get some extra help, review your course material, and prepare for finals.\n📚 MAT 1341 – 1 PM | Vanier 2095\n📚 MAT 1320 – 6 PM | CBY A04\n📚 CEG 2136 – 8 PM | CBY A04\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 MAT 1341 – 13 h | Vanier 2095\n📚 MAT 1320 – 18 h | CBY A04\n📚 CEG 2136 – 20 h | CBY A04",
+    "fr": "📚 MAT 1341 – 1 PM | Vanier 2095\n📚 MAT 1320 – 6 PM | CBY A04\n📚 CEG 2136 – 8 PM | CBY A04\n🍪📚 JOUR 8 DE COOKIES & CRAM !\nUne autre journée de séances de tutorat vous attend ! Venez obtenir un peu d’aide supplémentaire, réviser la matière et vous préparer pour les examens.\n📚 MAT 1341 – 13 h | Vanier 2095\n📚 MAT 1320 – 18 h | CBY A04\n📚 CEG 2136 – 20 h | CBY A04\nApportez vos questions, prenez un biscuit et étudions ensemble ! 🍪✨"
+   },
+   "start": "2026-12-18T13:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Vanier 2095",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/f68b00c0e253.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhGGNGLFZGz",
+     "url": "https://www.instagram.com/p/DhGGNGLFZGz/",
+     "posted_at": "2026-12-18T15:40:22+00:00",
+     "is_reel": false,
+     "image": "data/posters/f68b00c0e253.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dg3OpdymM1b",
    "platform": "instagram",
    "post_id": "Dg3OpdymM1b",
@@ -915,8 +1347,8 @@
    "tags": [
     "spiritual"
    ],
-   "category_src": "llm",
-   "category_v": "v2",
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "As-salamu alaykum,",
     "fr": "Carpooling available"
@@ -962,6 +1394,289 @@
    ]
   },
   {
+   "id": "instagram:Dg-t5HDlXu3",
+   "platform": "instagram",
+   "post_id": "Dg-t5HDlXu3",
+   "post_url": "https://www.instagram.com/p/Dg-t5HDlXu3/",
+   "posted_at": "2026-12-15T18:53:14+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "COOKIE & CRAM SCHEDULE UPDATE!",
+    "fr": "COOKIE & CRAM SCHEDULE UPDATE!"
+   },
+   "description": {
+    "en": "📢 COOKIE & CRAM SCHEDULE UPDATE!\nWe’ve got a date change for one of our tutoring sessions!\n📚 CEG 3155 – Saturday, December 19 at 1 PM\nMake sure to update your calendars! See you there! 🍪✨",
+    "fr": "📢 COOKIE & CRAM SCHEDULE UPDATE!\n📢 MISE À JOUR DE L’HORAIRE DE COOKIES & CRAM!\nLa date d’une de nos séances de tutorat a été modifiée!\n📚 CEG 3155 – Samedi 19 décembre à 13 h\nN’oubliez pas de mettre vos calendriers à jour! On vous y attend! 🍪✨"
+   },
+   "start": "2026-12-19T13:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "SITE 4026",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/e805e71cac65.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg-t5HDlXu3",
+     "url": "https://www.instagram.com/p/Dg-t5HDlXu3/",
+     "posted_at": "2026-12-15T18:53:14+00:00",
+     "is_reel": false,
+     "image": "data/posters/e805e71cac65.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhD_W2eFm8K",
+   "platform": "instagram",
+   "post_id": "DhD_W2eFm8K",
+   "post_url": "https://www.instagram.com/p/DhD_W2eFm8K/",
+   "posted_at": "2026-12-17T20:02:03+00:00",
+   "club": {
+    "handle": "uo.bsa",
+    "name": {
+     "en": "uOttawa Balkan Students’ Association",
+     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "UOBSA",
+     "fr": "UOBSA"
+    },
+    "avatar": null
+   },
+   "category": "food",
+   "categories": [
+    "food",
+    "social"
+   ],
+   "tags": [
+    "food",
+    "social"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Join UOBSA for our last event of the year!",
+    "fr": "Rejoignez l’UOBSA pour notre dernier événement de l’année !"
+   },
+   "description": {
+    "en": "Join UOBSA for our last event of the year! ❄️🎄\nThis Saturday we’re taking a trip to the Lansdowne Christmas Market, and then a dinner at Nando’s PERi-PERi! Appetizers will be covered. 😉\nFeel free to join us at any time!",
+    "fr": "Rejoignez l’UOBSA pour notre dernier événement de l’année ! ❄️🎄\nCe samedi, nous nous rendons au marché de Noël de Lansdowne, suivi d’un dîner chez Nando’s PERi-PERi ! Les entrées sont offertes. 😉\nN’hésitez pas à vous joindre à nous à tout moment !"
+   },
+   "start": "2026-12-19T16:30:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "free",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/dc5cdfabf890.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhD_W2eFm8K",
+     "url": "https://www.instagram.com/p/DhD_W2eFm8K/",
+     "posted_at": "2026-12-17T20:02:03+00:00",
+     "is_reel": false,
+     "image": "data/posters/dc5cdfabf890.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:Dg_di3Rui_e",
+   "platform": "instagram",
+   "post_id": "Dg_di3Rui_e",
+   "post_url": "https://www.instagram.com/p/Dg_di3Rui_e/",
+   "posted_at": "2026-12-16T01:49:40+00:00",
+   "club": {
+    "handle": "uottawa_essaeg",
+    "name": {
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
+    },
+    "acronym": {
+     "en": "ESS",
+     "fr": "AÉG"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic"
+   ],
+   "tags": [
+    "academic"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Exam season is almost over and you survived",
+    "fr": "La période des examens touche à sa fin et vous avez tenu le coup"
+   },
+   "description": {
+    "en": "Exam season is almost over and you survived, which means it's time to Go Out Après Tes Examens! (GOAT)\nCome celebrate the end of the semester with us.",
+    "fr": "La période des examens touche à sa fin et vous avez tenu le coup, ce qui veut dire qu’il est temps de Go Out Après Tes Examens! (GOAT)\nVenir célébrer la fin du semestre avec nous."
+   },
+   "start": "2026-12-22T21:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Au Nelson",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/bf9dc69013df.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:Dg_di3Rui_e",
+     "url": "https://www.instagram.com/p/Dg_di3Rui_e/",
+     "posted_at": "2026-12-16T01:49:40+00:00",
+     "is_reel": false,
+     "image": "data/posters/bf9dc69013df.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhB1eCZmJgR",
+   "platform": "instagram",
+   "post_id": "DhB1eCZmJgR",
+   "post_url": "https://www.instagram.com/p/DhB1eCZmJgR/",
+   "posted_at": "2026-12-16T23:57:10+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual"
+   ],
+   "tags": [
+    "spiritual"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Qiyaam Night",
+    "fr": "Nuit de Qiyaam"
+   },
+   "description": {
+    "en": "Qiyaam Night 🌙 📿\nTake a break from the busyness of everyday life and join us for a night of connection, reminders, and prayer.\nTogether, we'll reflect on the connection between patience & prayer, strengthen our relationship with Allah, and come together for an evening of worship and reflection.\nEnjoy beneficial reminders, qiyaam, and time to connect with fellow brothers and sisters over *chai and snacks!*☕🍪 \nRegister here: https://forms.gle/rHjyb4xfLTED34uT8\nBring an open heart and come ready to spend an evening reconnecting with Allah. We hope to see you there! ✨\nQiyaam Night 🌙 📿\nTake a break from the busyness of everyday life and join us for a night of connection, reminders, and prayer.\nTogether, we'll reflect on the connection between patience & prayer, strengthen our relationship with Allah, and come together for an evening of worship and reflection.\nEnjoy beneficial reminders, qiyaam, and time to connect with fellow brothers and sisters over *chai and snacks!*☕🍪 \nRegister here: https://forms.gle/rHjyb4xfLTED34uT8\nBring an open heart and come ready to spend an evening reconnecting with Allah. We hope to see you there! ✨",
+    "fr": "Nuit de Qiyaam 🌙 📿\nPrends une pause loin du tumulte du quotidien et rejoins-nous pour une nuit de connexion, de rappels et de prière. Ensemble, nous réfléchirons au lien entre la patience et la prière, nous renforcerons notre relation avec Allah, et nous nous réunirons pour une soirée d'adoration et de réflexion.\nProfite de rappels bénéfiques, du qiyaam, et d'un moment pour connecter avec tes frères et sœurs autour d'un *chai et de collations !*☕🍪\nInscrivez-vous ici: https://forms.gle/rHjyb4xfLTED34uT8\nViens avec un cœur ouvert, prêt(e) à passer une soirée à te reconnecter avec Allah. On espère te voir là-bas ! ✨\nNuit de Qiyaam 🌙 📿\nPrends une pause loin du tumulte du quotidien et rejoins-nous pour une nuit de connexion, de"
+   },
+   "start": "2026-12-25T19:30:00-05:00",
+   "end": "2026-12-25T22:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 150,
+   "location": {
+    "text": "Imam ash-Shafii Centre (ISC) – 1792 Bank St",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/b391f1d9acc1.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhB1eCZmJgR",
+     "url": "https://www.instagram.com/p/DhB1eCZmJgR/",
+     "posted_at": "2026-12-16T23:57:10+00:00",
+     "is_reel": false,
+     "image": "data/posters/b391f1d9acc1.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dg0kYbOSRz7",
    "platform": "instagram",
    "post_id": "Dg0kYbOSRz7",
@@ -986,8 +1701,8 @@
    "tags": [
     "career"
    ],
-   "category_src": "llm",
-   "category_v": "v2",
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "Internship applications are now open!",
     "fr": "Les candidatures pour le programme de stages sont maintenant ouvertes !"
@@ -1032,6 +1747,74 @@
    ]
   },
   {
+   "id": "instagram:DhDWKbRAc86",
+   "platform": "instagram",
+   "post_id": "DhDWKbRAc86",
+   "post_url": "https://www.instagram.com/p/DhDWKbRAc86/",
+   "posted_at": "2026-12-17T14:03:37+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "networking",
+   "categories": [
+    "networking"
+   ],
+   "tags": [
+    "networking"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Warming up to promote our biggest event of the year…",
+    "fr": "On s’échauffe pour promouvoir notre plus grand événement de l’année…"
+   },
+   "description": {
+    "en": "Warming up to promote our biggest event of the year… 🍷🧀\nWine & Cheese 2027 is coming, and we’re just getting started! 👀\n🎟️ Tickets are available now through the link in our bio. Don’t miss out on early bird pricing, ending December 31!",
+    "fr": "On s’échauffe pour promouvoir notre plus grand événement de l’année… 🍷🧀\nVin et fromage 2027 approche, et ce n’est que le début! 👀\n🎟️ Les billets sont maintenant disponibles via le lien dans notre bio. Profitez du tarif préférentiel jusqu’au 31 décembre!"
+   },
+   "start": "2026-12-31T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/f8e4d2711131.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DhDWKbRAc86",
+     "url": "https://www.instagram.com/p/DhDWKbRAc86/",
+     "posted_at": "2026-12-17T14:03:37+00:00",
+     "is_reel": true,
+     "image": "data/posters/f8e4d2711131.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dgc-nsRFsnU",
    "platform": "instagram",
    "post_id": "Dgc-nsRFsnU",
@@ -1049,15 +1832,15 @@
     },
     "avatar": null
    },
-   "category": "campus",
+   "category": "cultural",
    "categories": [
-    "campus"
+    "cultural"
    ],
    "tags": [
-    "campus"
+    "cultural"
    ],
-   "category_src": "llm",
-   "category_v": "v2",
+   "category_src": "keywords",
+   "category_v": null,
    "title": {
     "en": "Join our executive team!",
     "fr": "Rejoignez notre équipe de direction !"
@@ -1170,6 +1953,77 @@
    "category_v": "v2"
   },
   {
+   "id": "instagram:DhD_FnJTlb8",
+   "platform": "instagram",
+   "post_id": "DhD_FnJTlb8",
+   "post_url": "https://www.instagram.com/p/DhD_FnJTlb8/",
+   "posted_at": "2026-12-17T20:04:08+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "tags": [
+    "sports"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Our 2027 summer camp lineup is now available online.",
+    "fr": "Les camps des Gee-Gees sont de retour en 2027! Gee-Gees Camps are back for 2027!"
+   },
+   "description": {
+    "en": "Our 2027 summer camp lineup is now available online. Browse the available programs, explore the different camp experiences and start planning your camper’s summer. Explore summer camps at the link in bio. 🔗",
+    "fr": "Les camps des Gee-Gees sont de retour en 2027! 🐎 Gee-Gees Camps are back for 2027! \nÀ vos agendas : les inscriptions aux camps d’été ouvrent le 13 janvier 2027! ☀️ Save the date: summer camp registration opens January 13, 2027!\nLa programmation des camps d’été 2027 est maintenant disponible en ligne. Parcourez les programmes offerts, découvrez les différentes expériences proposées et commencez dès maintenant à planifier l’été de votre enfant. Suivez le lien dans la bio pour en savoir plus. 🔗"
+   },
+   "start": "2027-01-13T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": {
+    "text": "Online",
+    "online": true
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/d4e945c39809.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhD_FnJTlb8",
+     "url": "https://www.instagram.com/p/DhD_FnJTlb8/",
+     "posted_at": "2026-12-17T20:04:08+00:00",
+     "is_reel": false,
+     "image": "data/posters/d4e945c39809.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:Dgv2fKpRTni",
    "platform": "instagram",
    "post_id": "Dgv2fKpRTni",
@@ -1189,10 +2043,12 @@
    },
    "category": "cultural",
    "categories": [
-    "cultural"
+    "cultural",
+    "social"
    ],
    "tags": [
-    "cultural"
+    "cultural",
+    "social"
    ],
    "category_src": "llm",
    "category_v": "v2",
@@ -1212,8 +2068,8 @@
    "location": null,
    "rsvp_required": false,
    "cost": {
-    "type": "unknown",
-    "amount": null
+    "type": "paid",
+    "amount": "$65"
    },
    "languages": [
     "en"
@@ -1228,18 +2084,95 @@
    "is_reel": false,
    "posts": [
     {
-     "id": "instagram:Dgv2fKpRTni",
-     "url": "https://www.instagram.com/p/Dgv2fKpRTni/",
-     "posted_at": "2026-12-10T00:22:14+00:00",
-     "is_reel": true,
-     "image": null
-    },
-    {
      "id": "instagram:DgyYN6HR5oG",
      "url": "https://www.instagram.com/p/DgyYN6HR5oG/",
      "posted_at": "2026-12-10T23:56:40+00:00",
      "is_reel": false,
      "image": "data/posters/cbd603e99543.jpg"
+    },
+    {
+     "id": "instagram:Dgv2fKpRTni",
+     "url": "https://www.instagram.com/p/Dgv2fKpRTni/",
+     "posted_at": "2026-12-10T00:22:14+00:00",
+     "is_reel": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhBTlQXpTOv",
+   "platform": "instagram",
+   "post_id": "DhBTlQXpTOv",
+   "post_url": "https://www.instagram.com/p/DhBTlQXpTOv/",
+   "posted_at": "2026-12-16T19:01:08+00:00",
+   "club": {
+    "handle": "genie_engineering_uottawa",
+    "name": {
+     "en": "Official account of the Faculty of Engineering",
+     "fr": "Compte officiel de la Faculté de génie"
+    },
+    "acronym": {
+     "en": "uOttawa Engineering",
+     "fr": "uOttawa Génie"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic",
+    "campus"
+   ],
+   "tags": [
+    "academic",
+    "campus"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Our team is hiring!",
+    "fr": "Notre équipe de recrute!"
+   },
+   "description": {
+    "en": "📣 Our @uottawagenieeng_outreach team is hiring! \n\nAre you looking to get involved with and help inspire youth in your community? Work as a STEM instructor or STEM teacher.\n\n📅 Deadline to apply: January 17 for instructors / February 7 for teachers \n\n🔗 Apply at the link in bio",
+    "fr": "📣 Notre équipe de @uottawagenieeng_outreach recrute! \n\nSouhaitez-vous vous impliquer avec et aider à inspirer les jeunes de votre communauté? Enseignez les STIM avec nous. \n\n📅 Date limite pour postuler : 17 janvier pour les postes de camps de jour / 7 février pour les enseignantes et enseignants \n\n🔗 Postulez au lien dans notre bio."
+   },
+   "start": "2027-01-17T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/1b7adf99b2c8.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhBTlQXpTOv",
+     "url": "https://www.instagram.com/p/DhBTlQXpTOv/",
+     "posted_at": "2026-12-16T19:01:08+00:00",
+     "is_reel": false,
+     "image": "data/posters/1b7adf99b2c8.jpg"
+    },
+    {
+     "id": "instagram:DhBTwYSgIqh",
+     "url": "https://www.instagram.com/p/DhBTwYSgIqh/",
+     "posted_at": "2026-12-16T19:02:40+00:00",
+     "is_reel": false,
+     "image": null
     }
    ]
   },
@@ -1331,10 +2264,12 @@
    },
    "category": "networking",
    "categories": [
-    "networking"
+    "networking",
+    "social"
    ],
    "tags": [
-    "networking"
+    "networking",
+    "social"
    ],
    "category_src": "llm",
    "category_v": "v2",
@@ -1591,6 +2526,74 @@
      "posted_at": "2026-12-08T17:27:55+00:00",
      "is_reel": false,
      "image": "data/posters/7284b35e55e7.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhEGrLiThtk",
+   "platform": "instagram",
+   "post_id": "DhEGrLiThtk",
+   "post_url": "https://www.instagram.com/p/DhEGrLiThtk/",
+   "posted_at": "2026-12-17T21:07:09+00:00",
+   "club": {
+    "handle": "geegeesrec",
+    "name": {
+     "en": "Gee-Gees Recreation",
+     "fr": "Loisirs Gee-Gees"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "tags": [
+    "sports"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "Register now for Gee-Gees March Break camps!",
+    "fr": "Inscrivez-vous aux camps pour la relâche de mars des Gee-Gees!"
+   },
+   "description": {
+    "en": "Register now for Gee-Gees March Break camps! Join us from March 15 to 19, 2027, for a variety of camp options for a range of ages and interests: multisport, theme day and soccer camps.",
+    "fr": "Inscrivez-vous aux camps pour la relâche de mars des Gee-Gees! Du 15 au 19 mars 2027, profitez d’un choix varié de camps pour tous les âges et tous les goûts : multisports, journées thématiques et soccer.\nLien dans la bio. 🔗 Link in bio."
+   },
+   "start": "2027-03-15T00:00:00-04:00",
+   "end": "2027-03-19T23:59:00-04:00",
+   "end_date": "2027-03-19",
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/b87ad10578c6.jpg",
+   "is_reel": true,
+   "posts": [
+    {
+     "id": "instagram:DhEGrLiThtk",
+     "url": "https://www.instagram.com/p/DhEGrLiThtk/",
+     "posted_at": "2026-12-17T21:07:09+00:00",
+     "is_reel": true,
+     "image": "data/posters/b87ad10578c6.jpg"
     }
    ]
   },

@@ -499,5 +499,95 @@
   "model": "nvidia/nemotron-3.5-lightning:free",
   "v": "v2",
   "t": 1797452561
+ },
+ "527f87553aa719fd95ab241ea53fbdd8e83fb692c1ef894f71b0f957d1a23e03": {
+  "tags": [
+   "cultural",
+   "networking"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613171
+ },
+ "eaf6f28bb75cba5449a4f0513c0b8d427e9d98e10c9f7486d35767d2947eabf7": {
+  "tags": [
+   "cultural"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613271
+ },
+ "b6e37dfe072110ed1f6924fea124149f452892b4e2d1b6b72241cd6d97bddb1a": {
+  "tags": [
+   "social"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613395
+ },
+ "cf1e88563692a75e90d29eb705e49ac863d92085bfc3e6d5e69a2398db86c5a2": {
+  "tags": [
+   "networking",
+   "social"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613478
+ },
+ "2f26accceba29ad40e0d0d4a61867413d51255bd13042069dfd9d3828765570f": {
+  "tags": [
+   "activism"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613564
+ },
+ "fbdb10d88fb6880581731cd2f6e42f09a2bcb1a6a183c44a7753b7d8f884e2f1": {
+  "tags": [
+   "study"
+  ],
+  "model": "google/gemma-4-31b-it:free",
+  "v": "v2",
+  "t": 1797613577
+ },
+ "94b221cebe7665abf6f0142c3070041d7b9a8b242b437afb234849782541448f": {
+  "tags": [
+   "study"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613663
+ },
+ "f4e060f213687985b7412f02fb7fb2215634c39cc2b5c5137e621a4026e57182": {
+  "tags": [
+   "study"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613742
+ },
+ "81d32c074d24becd4e681b4db78e9cbb0c3524f70ac2de1c6d24bd5d544dc3e9": {
+  "tags": [
+   "study"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613817
+ },
+ "37102429af67fc53cacd1036acd1158fe94c6a9e456cdb64e7fcfd10e50a9a40": {
+  "tags": [
+   "study"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613892
+ },
+ "6badcb120ddff0bbeca774db03390208771dba357c4d2a3b812a34734d66bb03": {
+  "tags": [
+   "study"
+  ],
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "v": "v2",
+  "t": 1797613974
  }
 }
