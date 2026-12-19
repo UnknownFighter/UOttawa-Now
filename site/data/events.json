@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:45:48.965294-05:00",
+ "generated_at": "2026-12-19T10:53:10.123392-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -132,19 +132,15 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "career",
    "categories": [
-    "academic",
-    "career",
-    "campus"
+    "career"
    ],
    "tags": [
-    "academic",
-    "career",
-    "campus"
+    "career"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Looking for meaningful on-campus work?",
     "fr": "Vous êtes à la recherche d’un emploi gratifiant sur le campus?"
@@ -208,17 +204,13 @@
    },
    "category": "spiritual",
    "categories": [
-    "spiritual",
-    "workshops",
-    "sustainability"
+    "spiritual"
    ],
    "tags": [
-    "spiritual",
-    "workshops",
-    "sustainability"
+    "spiritual"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "As-salamu alaykum,",
     "fr": "Baqatuna | باقتنا"
@@ -399,145 +391,6 @@
    "category_v": "v2"
   },
   {
-   "id": "instagram:DgxsT8HDbL1",
-   "platform": "instagram",
-   "post_id": "DgxsT8HDbL1",
-   "post_url": "https://www.instagram.com/p/DgxsT8HDbL1/",
-   "posted_at": "2026-12-10T17:29:24+00:00",
-   "club": {
-    "handle": "geegeesrec",
-    "name": {
-     "en": "Gee-Gees Recreation",
-     "fr": "Loisirs Gee-Gees"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "competitions",
-   "categories": [
-    "competitions"
-   ],
-   "tags": [
-    "competitions"
-   ],
-   "category_src": "keywords",
-   "category_v": null,
-   "title": {
-    "en": "These Holiday Hauls just keep getting better",
-    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
-   },
-   "description": {
-    "en": "These Holiday Hauls just keep getting better. \nIt’s day four and this bundle of goodies is the best yet. Get your entries in for a chance to make it yours! \nHow to Enter for a Chance to Win \n- Follow @uottawageegees @geegeesrec \n- Like this post. \n- Tag a friend in the comments. \nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message. \nFor the full contest rules, visit the link in our bio. \nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
-    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED\nNos cadeaux des Fêtes sont de plus en plus beaux! \nNous en sommes déjà au jour 4, et cet ensemble-cadeau est notre meilleur jusqu’ici. Participez pour courir la chance de le remporter! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees @geegeesrec \n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram.\n- Follow @uottawageegees @geegeesrec"
-   },
-   "start": "2026-12-11T10:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/9e2d546429c8.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgxsT8HDbL1",
-     "url": "https://www.instagram.com/p/DgxsT8HDbL1/",
-     "posted_at": "2026-12-10T17:29:24+00:00",
-     "is_reel": false,
-     "image": "data/posters/9e2d546429c8.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dgxhoz9ypNP",
-   "platform": "instagram",
-   "post_id": "Dgxhoz9ypNP",
-   "post_url": "https://www.instagram.com/p/Dgxhoz9ypNP/",
-   "posted_at": "2026-12-10T15:56:35+00:00",
-   "club": {
-    "handle": "uomsa.aemuo",
-    "name": {
-     "en": "uOttawa Muslim Students Association",
-     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "uOMSA",
-     "fr": "AÉMuO"
-    },
-    "avatar": null
-   },
-   "category": "spiritual",
-   "categories": [
-    "spiritual"
-   ],
-   "tags": [
-    "spiritual"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "As-salamu alaykum,",
-    "fr": "EXAM SEASON - FRIDAY PRAYERS – ONLY 2 JUMU‘AHS"
-   },
-   "description": {
-    "en": "As-salamu alaykum,\n🚨 EXAM SEASON - FRIDAY PRAYERS –  ONLY 2 JUMU‘AHS 🕌\n🕌 JUMU’AH PRAYER — UCU TERMINUS\n 12:00 PM | 1:00 PM\n➡️ Please attend one of these prayers.\n✨ Don’t forget the Jumu’ah Sunnahs:\n- Ghusl\n- Clean clothes\n- Attar (for men)\n- Miswak\n- Sending blessings upon the Prophet ‎ﷺ\n- Surah Al-Kahf\n————FR—————\nAs-salamu alaykum,\n- Ghusl\n- Miswak\n- Sourate Al-Kahf",
-    "fr": "🚨 EXAM SEASON - FRIDAY PRAYERS –  ONLY 2 JUMU‘AHS 🕌\n🕌 JUMU’AH PRAYER — UCU TERMINUS\n 12:00 PM | 1:00 PM\n- Ghusl\n- Clean clothes\n- Miswak\n- Du’a’\n- Surah Al-Kahf\n————FR—————\n🚨 SAISON DES EXAMENS - LA PRIÈRE DU VENDREDI – SEULEMENT 2 JUMU‘AHS 🕌\n🕌 PRIÈRE DU JUMU‘AH — UCU TERMINUS\n➡️ Merci d’assister à une seule de ces prières.\n ✨ N’oubliez pas les Sunnahs du Jumu’ah :\n- Ghusl\n- Vêtements propres\n- Attar (pour les hommes)\n- Miswak\n- Du’a\n- Envoyer les bénédictions au Prophète ‎ﷺ\n- Sourate Al-Kahf"
-   },
-   "start": "2026-12-11T12:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Terminus, 2nd Floor, Jock Turcot University Centre",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/d3603a5bd680.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dgxhoz9ypNP",
-     "url": "https://www.instagram.com/p/Dgxhoz9ypNP/",
-     "posted_at": "2026-12-10T15:56:35+00:00",
-     "is_reel": false,
-     "image": "data/posters/d3603a5bd680.jpg"
-    }
-   ]
-  },
-  {
    "id": "instagram:Dg0HHIFjOwE",
    "platform": "instagram",
    "post_id": "Dg0HHIFjOwE",
@@ -557,17 +410,13 @@
    },
    "category": "competitions",
    "categories": [
-    "competitions",
-    "sports",
-    "freebies"
+    "competitions"
    ],
    "tags": [
-    "competitions",
-    "sports",
-    "freebies"
+    "competitions"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win!",
     "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
@@ -911,15 +760,15 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "study",
    "categories": [
-    "networking"
+    "study"
    ],
    "tags": [
-    "networking"
+    "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "DAY 6 OF COOKIES & CRAM!",
     "fr": "MCG 4141"
@@ -989,8 +838,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "COOKIE & CRAM SCHEDULE UPDATE!",
     "fr": "COOKIE & CRAM SCHEDULE UPDATE!"
@@ -1053,15 +902,15 @@
     },
     "avatar": null
    },
-   "category": "networking",
+   "category": "study",
    "categories": [
-    "networking"
+    "study"
    ],
    "tags": [
-    "networking"
+    "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "DAY 7 OF COOKIES & CRAM!",
     "fr": "ITI 1120 –"
@@ -1206,8 +1055,8 @@
    "tags": [
     "fundraising"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "In response to the devastating factory explosions in Barič, Serbia",
     "fr": "In response to the devastating factory explosions in Barič, Serbia"
@@ -1390,6 +1239,77 @@
      "posted_at": "2026-12-12T21:05:16+00:00",
      "is_reel": false,
      "image": "data/posters/4406820837b9.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhHeK5_lX4h",
+   "platform": "instagram",
+   "post_id": "DhHeK5_lX4h",
+   "post_url": "https://www.instagram.com/p/DhHeK5_lX4h/",
+   "posted_at": "2026-12-19T04:29:01+00:00",
+   "club": {
+    "handle": "ieeeuottawa",
+    "name": {
+     "en": "IEEE uOttawa Student Branch",
+     "fr": "Branche étudiante IEEE de l'uOttawa"
+    },
+    "acronym": {
+     "en": "IEEE",
+     "fr": "IEEE"
+    },
+    "avatar": null
+   },
+   "category": "study",
+   "categories": [
+    "study"
+   ],
+   "tags": [
+    "study"
+   ],
+   "category_src": "keywords",
+   "category_v": null,
+   "title": {
+    "en": "LAST DAY OF COOKIES & CRAM!",
+    "fr": "SEG 2105 –"
+   },
+   "description": {
+    "en": "🍪📚 LAST DAY OF COOKIES & CRAM!\nIt’s our final day of tutoring sessions! Come get one last bit of extra help, review your course material, and finish strong before finals.\n📚 SEG 2105 – 10 AM | SITE 4026\n📚 CEG 3155 – 1 PM | SITE 4026\n📚 ELG 3136 – 4 PM | Vanier 2095\n📚 SEG 2105 – 10 h | SITE 4026\n📚 CEG 3155 – 13 h | SITE 4026\n📚 ELG 3136 – 16 h | Vanier 2095",
+    "fr": "📚 SEG 2105 – 10 AM | SITE 4026\n📚 CEG 3155 – 1 PM | SITE 4026\n📚 ELG 3136 – 4 PM | Vanier 2095\n🍪📚 DERNIER JOUR DE COOKIES & CRAM !\nC’est notre dernière journée de séances de tutorat ! Profitez d’une dernière occasion pour obtenir de l’aide supplémentaire, réviser la matière et bien vous préparer pour les examens.\n📚 SEG 2105 – 10 h | SITE 4026\n📚 CEG 3155 – 13 h | SITE 4026\n📚 ELG 3136 – 16 h | Vanier 2095"
+   },
+   "start": "2026-12-19T10:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Vanier 2095",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/34cc987732df.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhHeK5_lX4h",
+     "url": "https://www.instagram.com/p/DhHeK5_lX4h/",
+     "posted_at": "2026-12-19T04:29:01+00:00",
+     "is_reel": false,
+     "image": "data/posters/34cc987732df.jpg"
     }
    ]
   },
@@ -1953,6 +1873,77 @@
    "category_v": "v2"
   },
   {
+   "id": "instagram:DhGV3cSjFVB",
+   "platform": "instagram",
+   "post_id": "DhGV3cSjFVB",
+   "post_url": "https://www.instagram.com/p/DhGV3cSjFVB/",
+   "posted_at": "2026-12-18T17:57:19+00:00",
+   "club": {
+    "handle": "uottawacampus",
+    "name": {
+     "en": "uOttawa Campus Life",
+     "fr": "Vie sur le campus uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "campus",
+   "categories": [
+    "campus"
+   ],
+   "tags": [
+    "campus"
+   ],
+   "category_src": "llm",
+   "category_v": "v2",
+   "title": {
+    "en": "Please note the following adjusted hours for on-campus fitness facilities during the…",
+    "fr": "Veuillez noter les heures d’ouverture des installations sportives sur le campus pendant…"
+   },
+   "description": {
+    "en": "Please note the following adjusted hours for on-campus fitness facilities during the holiday break. 🏋🎅\nAll fitness centres will resume regular operating hours on January 11.\n🏃The complete @GeeGeesRec schedule can be found through the link in our bio.",
+    "fr": "Veuillez noter les heures d’ouverture des installations sportives sur le campus pendant le congé des Fêtes. 🏋🎅\nLes centres de conditionnement physique reprendront leur horaire habituel le 11 janvier.\n🏃Pour connaître l’horaire complet de @GeeGeesRec, suivez le lien dans la bio."
+   },
+   "start": "2027-01-11T00:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": true,
+   "duration_min": null,
+   "location": {
+    "text": "Minto",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/3d050b8688c7.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhGV3cSjFVB",
+     "url": "https://www.instagram.com/p/DhGV3cSjFVB/",
+     "posted_at": "2026-12-18T17:57:19+00:00",
+     "is_reel": false,
+     "image": "data/posters/3d050b8688c7.jpg"
+    }
+   ]
+  },
+  {
    "id": "instagram:DhD_FnJTlb8",
    "platform": "instagram",
    "post_id": "DhD_FnJTlb8",
@@ -2117,13 +2108,11 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "campus",
    "categories": [
-    "academic",
     "campus"
    ],
    "tags": [
-    "academic",
     "campus"
    ],
    "category_src": "keywords",
@@ -2173,6 +2162,77 @@
      "posted_at": "2026-12-16T19:02:40+00:00",
      "is_reel": false,
      "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhIYthHlpaQ",
+   "platform": "instagram",
+   "post_id": "DhIYthHlpaQ",
+   "post_url": "https://www.instagram.com/p/DhIYthHlpaQ/",
+   "posted_at": "2026-12-19T13:35:02+00:00",
+   "club": {
+    "handle": "uottawa_essaeg",
+    "name": {
+     "en": "uOttawa Engineering Student Society",
+     "fr": "Association des étudiant(e)s en génie d’uOttawa"
+    },
+    "acronym": {
+     "en": "ESS",
+     "fr": "AÉG"
+    },
+    "avatar": null
+   },
+   "category": "outdoors",
+   "categories": [
+    "outdoors"
+   ],
+   "tags": [
+    "outdoors"
+   ],
+   "category_src": "llm",
+   "category_v": "v2",
+   "title": {
+    "en": "SUNDAY, JANUARY 17th 2027 — Join us for a day full of skiing and snowboarding in the…",
+    "fr": "DIMANCHE 17 JANVIER 2027 — Venez passer une journée de ski et de planche à neige avec…"
+   },
+   "description": {
+    "en": "SUNDAY, JANUARY 17th 2027 — Join us for a day full of skiing and snowboarding in the hills of Mont-Tremblant! 🗻❄️🎿 \n👉 Grab your ticket via the link in our bio! 🔗\n‼️SPOTS ARE LIMITED‼️",
+    "fr": "DIMANCHE 17 JANVIER 2027 — Venez passer une journée de ski et de planche à neige avec nous sur les magnifiques pentes du Mont-Tremblant! 🗻❄️🎿\n👉 Réservez vos billets en cliquant sur le lien dans notre bio! 🔗\n‼️ LES PLACES SONT LIMITÉES ‼️"
+   },
+   "start": "2027-01-17T07:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Départ et retour devant le pavillon FTX, sur le campus de l’Université d’Ottawa",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "paid",
+    "amount": "$85"
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/f02dc364a75d.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhIYthHlpaQ",
+     "url": "https://www.instagram.com/p/DhIYthHlpaQ/",
+     "posted_at": "2026-12-19T13:35:02+00:00",
+     "is_reel": false,
+     "image": "data/posters/f02dc364a75d.jpg"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T11:45:48.965294-05:00",
+ "last_run": "2026-12-19T10:53:10.123392-05:00",
  "accounts": {
   "instagram:uo.ebc": {
    "ok": true,
@@ -43,176 +43,175 @@
   },
   "instagram:maison_i_house": {
    "ok": true,
-   "posts": 15,
-   "new": 4,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 2,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:ieeeuottawa": {
    "ok": true,
-   "posts": 15,
-   "new": 14,
+   "posts": 4,
+   "new": 1,
    "updates": 0,
-   "skipped": 1,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uottawa_essaeg": {
    "ok": true,
-   "posts": 15,
-   "new": 8,
-   "updates": 0,
-   "skipped": 7,
-   "note": "read with instagrapi (second free route)"
-  },
-  "instagram:genie_engineering_uottawa": {
-   "ok": true,
-   "posts": 15,
-   "new": 2,
-   "updates": 0,
-   "skipped": 11,
-   "note": "read with instagrapi (second free route)"
-  },
-  "instagram:uomsa.aemuo": {
-   "ok": true,
-   "posts": 15,
-   "new": 14,
+   "posts": 3,
+   "new": 1,
    "updates": 0,
    "skipped": 1,
    "note": "read with instagrapi (second free route)"
   },
+  "instagram:genie_engineering_uottawa": {
+   "ok": true,
+   "posts": 2,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0,
+   "note": "read with instagrapi (second free route)"
+  },
+  "instagram:uomsa.aemuo": {
+   "ok": true,
+   "posts": 1,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0,
+   "note": "read with instagrapi (second free route)"
+  },
   "instagram:aeeippssa.uo": {
    "ok": true,
-   "posts": 15,
-   "new": 12,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 3,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:food_bank_aliment": {
    "ok": true,
-   "posts": 15,
-   "new": 7,
+   "posts": 1,
+   "new": 0,
    "updates": 0,
-   "skipped": 8,
+   "skipped": 1,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uo.bsa": {
    "ok": true,
-   "posts": 15,
-   "new": 9,
+   "posts": 1,
+   "new": 0,
    "updates": 0,
-   "skipped": 5,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uo_ysa": {
    "ok": true,
-   "posts": 15,
-   "new": 9,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 6,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:tsa.uottawa": {
    "ok": true,
-   "posts": 15,
-   "new": 9,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 6,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uottawa.susa": {
    "ok": true,
-   "posts": 15,
-   "new": 8,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 7,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uottawaesports": {
    "ok": true,
-   "posts": 15,
-   "new": 13,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 2,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:lecteur_avidesuo": {
    "ok": true,
-   "posts": 15,
-   "new": 12,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 3,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:bioethics.uo": {
    "ok": true,
-   "posts": 15,
-   "new": 10,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 5,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:wiis.uo": {
    "ok": true,
-   "posts": 15,
-   "new": 9,
-   "updates": 4,
-   "skipped": 2,
+   "posts": 0,
+   "new": 0,
+   "updates": 0,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uocupibond": {
    "ok": true,
-   "posts": 8,
-   "new": 1,
+   "posts": 1,
+   "new": 0,
    "updates": 0,
-   "skipped": 7,
+   "skipped": 1,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uofreegratuit": {
    "ok": true,
-   "posts": 15,
-   "new": 5,
+   "posts": 2,
+   "new": 0,
    "updates": 0,
-   "skipped": 10,
+   "skipped": 2,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uottawasustain": {
    "ok": true,
-   "posts": 15,
-   "new": 5,
+   "posts": 0,
+   "new": 0,
    "updates": 0,
-   "skipped": 10,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:uottawacampus": {
    "ok": true,
-   "posts": 15,
+   "posts": 6,
    "new": 1,
    "updates": 0,
-   "skipped": 14,
+   "skipped": 0,
    "note": "read with instagrapi (second free route)"
   },
   "instagram:geegeesrec": {
    "ok": true,
-   "posts": 15,
-   "new": 6,
+   "posts": 5,
+   "new": 0,
    "updates": 0,
-   "skipped": 8,
+   "skipped": 2,
    "note": "read with instagrapi (second free route)"
   }
  },
  "llm": {
-  "llm_calls": 47,
-  "cache_hits": 14,
-  "keyword_fallbacks": 280,
-  "rate_limited": 34,
-  "errors": 36,
-  "budget_skipped": 279,
+  "llm_calls": 45,
+  "cache_hits": 0,
+  "keyword_fallbacks": 14,
+  "rate_limited": 33,
+  "errors": 35,
+  "budget_skipped": 13,
   "last_error": "openrouter: HTTP 429, waiting 30s",
   "by_model": {
-   "nvidia/nemotron-3.5-lightning:free": 10,
-   "google/gemma-4-31b-it:free": 1
+   "nvidia/nemotron-3.5-lightning:free": 10
   },
   "disabled": {
    "groq": "HTTP 403: check the API key"
