@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:53:10.123392-05:00",
+ "generated_at": "2026-12-20T11:06:43.409272-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -389,145 +389,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:Dg0HHIFjOwE",
-   "platform": "instagram",
-   "post_id": "Dg0HHIFjOwE",
-   "post_url": "https://www.instagram.com/p/Dg0HHIFjOwE/",
-   "posted_at": "2026-12-11T16:02:04+00:00",
-   "club": {
-    "handle": "geegeesrec",
-    "name": {
-     "en": "Gee-Gees Recreation",
-     "fr": "Loisirs Gee-Gees"
-    },
-    "acronym": {
-     "en": "",
-     "fr": ""
-    },
-    "avatar": null
-   },
-   "category": "competitions",
-   "categories": [
-    "competitions"
-   ],
-   "tags": [
-    "competitions"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win!",
-    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED"
-   },
-   "description": {
-    "en": "We’re wrapping up the 5 Days of Holiday Hauls with one last chance to win! Don’t miss out on our final giveaway of the season. Good luck Gee-Gees! \nHow to Enter for a Chance to Win\n• Follow @uottawageegees and @geegeesrec\n• Like this post.\n• Tag a friend in the comments.\nThe winner will be randomly selected tomorrow at 10:59 a.m. and notified via direct message.\nFor the full contest rules, visit the link in our bio.\nThis contest is in no way sponsored, endorsed or administered by, or associated with, Instagram.",
-    "fr": "LE CONCOURS EST MAINTENANT TERMINÉ. THE CONTEST IS NOW CLOSED\nNous terminons les 5 jours de cadeaux des Fêtes avec une dernière chance de gagner! Ne manquez pas notre dernier prix à gagner de la saison. Bonne chance, Gee-Gees! \nComment participer pour courir la chance de gagner\n• Abonnez-vous à @uottawageegees et @geegeesrec\n• Aimez cette publication\n• Identifiez un de vos contacts en commentaire.\nLa personne gagnante sera désignée au hasard demain, à 10 h 59, et un message privé lui sera transmis directement sur Instagram.\nPour consulter le règlement complet du concours, suivez le lien dans la bio.\nCe concours n’est en aucun cas commandité, approuvé ou administré par, ou associé à, Instagram."
-   },
-   "start": "2026-12-12T10:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/01c6f91bc2af.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg0HHIFjOwE",
-     "url": "https://www.instagram.com/p/Dg0HHIFjOwE/",
-     "posted_at": "2026-12-11T16:02:04+00:00",
-     "is_reel": false,
-     "image": "data/posters/01c6f91bc2af.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dg1Zls8lXM6",
-   "platform": "instagram",
-   "post_id": "Dg1Zls8lXM6",
-   "post_url": "https://www.instagram.com/p/Dg1Zls8lXM6/",
-   "posted_at": "2026-12-12T04:02:39+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "DAY 4 OF COOKIES & CRAM!",
-    "fr": "MAT 1322 –"
-   },
-   "description": {
-    "en": "🍪📚 DAY 4 OF COOKIES & CRAM!\nWe’re back with another day of tutoring sessions! Come get some extra help, review your course material, and prepare for finals.\n📚 MAT 1322 – 10 AM | SITE 4026\n📚 MCG 3340 – 1 PM | SITE 4026\n📚 ELG 3125 – 4 PM | SITE 4026\n📚 CEG 3136 – 7:30 PM | SITE 4026\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 MAT 1322 – 10 h | SITE 4026\n📚 MCG 3340 – 13 h | SITE 4026\n📚 ELG 3125 – 16 h | SITE 4026\n📚 CEG 3136 – 19 h 30 | SITE 4026",
-    "fr": "📚 MAT 1322 – 10 AM | SITE 4026\n📚 MCG 3340 – 1 PM | SITE 4026\n📚 ELG 3125 – 4 PM | SITE 4026\n📚 CEG 3136 – 7:30 PM | SITE 4026\n🍪📚 JOUR 4 DE COOKIES & CRAM!\nUne nouvelle journée de séances de tutorat vous attend ! Venez obtenir un peu d’aide supplémentaire, réviser la matière et vous préparer pour les examens.\n📚 MAT 1322 – 10 h | SITE 4026\n📚 MCG 3340 – 13 h | SITE 4026\n📚 ELG 3125 – 16 h | SITE 4026\n📚 CEG 3136 – 19 h 30 | SITE 4026\nApportez vos questions, prenez un biscuit et étudions ensemble! 🍪✨"
-   },
-   "start": "2026-12-12T10:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "SITE 4026",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/34aacf1d30a0.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg1Zls8lXM6",
-     "url": "https://www.instagram.com/p/Dg1Zls8lXM6/",
-     "posted_at": "2026-12-12T04:02:39+00:00",
-     "is_reel": false,
-     "image": "data/posters/34aacf1d30a0.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:Dg3g_ZFlmx-",
@@ -1196,8 +1057,8 @@
    "tags": [
     "spiritual"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "As-salamu alaykum,",
     "fr": "Carpooling available"
@@ -1267,8 +1128,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "LAST DAY OF COOKIES & CRAM!",
     "fr": "SEG 2105 –"
@@ -1338,8 +1199,8 @@
    "tags": [
     "study"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "COOKIE & CRAM SCHEDULE UPDATE!",
     "fr": "COOKIE & CRAM SCHEDULE UPDATE!"
@@ -1402,17 +1263,15 @@
     },
     "avatar": null
    },
-   "category": "food",
+   "category": "social",
    "categories": [
-    "food",
     "social"
    ],
    "tags": [
-    "food",
     "social"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Join UOBSA for our last event of the year!",
     "fr": "Rejoignez l’UOBSA pour notre dernier événement de l’année !"
@@ -1472,15 +1331,15 @@
     },
     "avatar": null
    },
-   "category": "academic",
+   "category": "social",
    "categories": [
-    "academic"
+    "social"
    ],
    "tags": [
-    "academic"
+    "social"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Exam season is almost over and you survived",
     "fr": "La période des examens touche à sa fin et vous avez tenu le coup"
@@ -1550,8 +1409,8 @@
    "tags": [
     "spiritual"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Qiyaam Night",
     "fr": "Nuit de Qiyaam"
@@ -1621,8 +1480,8 @@
    "tags": [
     "career"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Internship applications are now open!",
     "fr": "Les candidatures pour le programme de stages sont maintenant ouvertes !"
@@ -1691,8 +1550,8 @@
    "tags": [
     "networking"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Warming up to promote our biggest event of the year…",
     "fr": "On s’échauffe pour promouvoir notre plus grand événement de l’année…"
@@ -1752,15 +1611,15 @@
     },
     "avatar": null
    },
-   "category": "cultural",
+   "category": "other",
    "categories": [
-    "cultural"
+    "other"
    ],
    "tags": [
-    "cultural"
+    "other"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Join our executive team!",
     "fr": "Rejoignez notre équipe de direction !"
@@ -1961,15 +1820,15 @@
     },
     "avatar": null
    },
-   "category": "sports",
+   "category": "other",
    "categories": [
-    "sports"
+    "other"
    ],
    "tags": [
-    "sports"
+    "other"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Our 2027 summer camp lineup is now available online.",
     "fr": "Les camps des Gee-Gees sont de retour en 2027! Gee-Gees Camps are back for 2027!"
