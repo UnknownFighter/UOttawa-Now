@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:06:43.409272-05:00",
+ "generated_at": "2026-12-21T15:13:59.223085-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -389,77 +389,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:Dg3g_ZFlmx-",
-   "platform": "instagram",
-   "post_id": "Dg3g_ZFlmx-",
-   "post_url": "https://www.instagram.com/p/Dg3g_ZFlmx-/",
-   "posted_at": "2026-12-12T23:45:49+00:00",
-   "club": {
-    "handle": "rwsa.uottawa",
-    "name": {
-     "en": "Rwandan Student Association",
-     "fr": "Association des étudiants rwandais"
-    },
-    "acronym": {
-     "en": "RWSA",
-     "fr": "AÉRW"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Collations offertes !",
-    "fr": "Les examens approchent !"
-   },
-   "description": {
-    "en": "Collations offertes !\n📚 Exams are just around the corner!\nRwSA invites you to join us for a group study session this Sunday, December 13!\nSnacks provided!\nCome study together in a welcoming atmosphere. Good luck on your exams! ❤️🇷🇼",
-    "fr": "📚Les examens approchent !\nL’AÉRw vous invite à venir réviser ensemble ce dimanche 13 décembre !\nCollations offertes !\nVenez étudier dans une ambiance conviviale. Bon courage pour vos examens ! ❤️🇷🇼\nSnacks provided!"
-   },
-   "start": "2026-12-13T14:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "CRX 520 • CRX 527 • CRX 542",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/be6d6bee082b.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg3g_ZFlmx-",
-     "url": "https://www.instagram.com/p/Dg3g_ZFlmx-/",
-     "posted_at": "2026-12-12T23:45:49+00:00",
-     "is_reel": false,
-     "image": "data/posters/be6d6bee082b.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:Dg6K9qDFUMB",
@@ -1967,15 +1896,15 @@
     },
     "avatar": null
    },
-   "category": "campus",
+   "category": "career",
    "categories": [
-    "campus"
+    "career"
    ],
    "tags": [
-    "campus"
+    "career"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Our team is hiring!",
     "fr": "Notre équipe de recrute!"
@@ -2473,8 +2402,8 @@
    "tags": [
     "sports"
    ],
-   "category_src": "keywords",
-   "category_v": null,
+   "category_src": "llm",
+   "category_v": "v2",
    "title": {
     "en": "Register now for Gee-Gees March Break camps!",
     "fr": "Inscrivez-vous aux camps pour la relâche de mars des Gee-Gees!"
