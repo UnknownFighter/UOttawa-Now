@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:13:59.223085-05:00",
+ "generated_at": "2026-12-22T12:57:54.464242-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -389,77 +389,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:Dg6K9qDFUMB",
-   "platform": "instagram",
-   "post_id": "Dg6K9qDFUMB",
-   "post_url": "https://www.instagram.com/p/Dg6K9qDFUMB/",
-   "posted_at": "2026-12-14T00:31:03+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "DAY 5 OF COOKIES & CRAM!",
-    "fr": "CHG 1125 & 1525 –"
-   },
-   "description": {
-    "en": "🍪📚 DAY 5 OF COOKIES & CRAM!\nAnother day of tutoring sessions is here! Come get some extra help, review your course material, and prepare for finals.\n📚 CHG 1125 & 1525 – 5 PM | CBY A04\n📚 CHM 1311 – 6 PM | VNR 2095\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 CHG 1125 & 1525 – 17 h | CBY A04\n📚 CHM 1311 – 18 h | VNR 2095",
-    "fr": "📚 CHG 1125 & 1525 – 5 PM | CBY A04\n📚 CHM 1311 – 6 PM | VNR 2095\n🍪📚 JOUR 5 DE COOKIES & CRAM !\nUne autre journée de séances de tutorat vous attend ! Venez obtenir un peu d’aide supplémentaire, réviser la matière et vous préparer pour les examens.\n📚 CHG 1125 & 1525 – 17 h | CBY A04\n📚 CHM 1311 – 18 h | VNR 2095\nApportez vos questions, prenez un biscuit et étudions ensemble ! 🍪✨"
-   },
-   "start": "2026-12-14T17:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Vanier 2095",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/59819a48cc4d.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg6K9qDFUMB",
-     "url": "https://www.instagram.com/p/Dg6K9qDFUMB/",
-     "posted_at": "2026-12-14T00:31:03+00:00",
-     "is_reel": false,
-     "image": "data/posters/59819a48cc4d.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:DgqIi4BSOgW",
