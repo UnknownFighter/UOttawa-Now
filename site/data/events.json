@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:57:54.464242-05:00",
+ "generated_at": "2026-12-23T12:54:05.032243-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -389,77 +389,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:DgqIi4BSOgW",
-   "platform": "instagram",
-   "post_id": "DgqIi4BSOgW",
-   "post_url": "https://www.instagram.com/p/DgqIi4BSOgW/",
-   "posted_at": "2026-12-07T19:03:54+00:00",
-   "club": {
-    "handle": "aeeippssa.uo",
-    "name": {
-     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
-     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "IPPSSA",
-     "fr": "AÉÉIP"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Need to study for your exams?",
-    "fr": "Besoin de réviser pour vos examens?"
-   },
-   "description": {
-    "en": "📚 Need to study for your exams? Join IPPSSA on Tuesday, December 15th from 5:30pm at CRX 307! Pizza will be provided!",
-    "fr": "📚 Besoin de réviser pour vos examens? Rejoignez l’AÉÉIP le mardi 15 décembre, de 17 h 30, au CRX 307 ! Des pizzas seront servies !"
-   },
-   "start": "2026-12-15T17:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "CRX 307",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/13cb996521c1.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DgqIi4BSOgW",
-     "url": "https://www.instagram.com/p/DgqIi4BSOgW/",
-     "posted_at": "2026-12-07T19:03:54+00:00",
-     "is_reel": false,
-     "image": "data/posters/13cb996521c1.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:Dg-UW45FcdB",
