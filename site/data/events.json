@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:54:05.032243-05:00",
+ "generated_at": "2026-12-24T12:42:50.574073-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -389,77 +389,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:Dg-UW45FcdB",
-   "platform": "instagram",
-   "post_id": "Dg-UW45FcdB",
-   "post_url": "https://www.instagram.com/p/Dg-UW45FcdB/",
-   "posted_at": "2026-12-15T15:10:06+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "DAY 6 OF COOKIES & CRAM!",
-    "fr": "MCG 4141"
-   },
-   "description": {
-    "en": "🍪📚 DAY 6 OF COOKIES & CRAM!\n📚 MCG 4141 - 11 AM | SITE 4026\nBring your questions, grab a cookie, and let’s get studying! 🍪✨\n📚 MCG 4141 – 11 h | SITE 4026",
-    "fr": "📚 MCG 4141 - 11 AM | SITE 4026\n🍪📚 JOUR 6 DE COOKIES & CRAM !\n📚 MCG 4141 – 11 h | SITE 4026\nApportez vos questions, prenez un biscuit et étudions ensemble ! 🍪✨"
-   },
-   "start": "2026-12-16T11:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "SITE 4026",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/f8d8fb8f586d.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg-UW45FcdB",
-     "url": "https://www.instagram.com/p/Dg-UW45FcdB/",
-     "posted_at": "2026-12-15T15:10:06+00:00",
-     "is_reel": false,
-     "image": "data/posters/f8d8fb8f586d.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:Dg-tvsoldr4",
