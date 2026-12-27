@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:50:44.185552-05:00",
+ "generated_at": "2026-12-27T12:22:23.709984-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -391,287 +391,6 @@
    "category_v": "v2"
   },
   {
-   "id": "instagram:Dg3OpdymM1b",
-   "platform": "instagram",
-   "post_id": "Dg3OpdymM1b",
-   "post_url": "https://www.instagram.com/p/Dg3OpdymM1b/",
-   "posted_at": "2026-12-12T21:05:16+00:00",
-   "club": {
-    "handle": "uomsa.aemuo",
-    "name": {
-     "en": "uOttawa Muslim Students Association",
-     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "uOMSA",
-     "fr": "AÉMuO"
-    },
-    "avatar": null
-   },
-   "category": "spiritual",
-   "categories": [
-    "spiritual"
-   ],
-   "tags": [
-    "spiritual"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "As-salamu alaykum,",
-    "fr": "Carpooling available"
-   },
-   "description": {
-    "en": "As-salamu alaykum,\n📚 As exams come to an end, take a break from the books and nourish your soul. Join us for a visit to the Ottawa Muslim Cemetery to reflect on death and learn the Islamic rites of burial. 🤍\n🚗 Carpooling available\nRegister through the link in bio!\nAs-salamu alaykum,\n🚗 Covoiturage disponible",
-    "fr": "🚗 Carpooling available\n📚 Alors que les examens tirent à leur fin, prenons une pause des études pour nourrir notre âme. Joignez-vous à nous pour une visite du cimetière musulman d’Ottawa afin de méditer sur la mort et d’apprendre les rites funéraires islamiques. 🤍\n🚗 Covoiturage disponible\nInscription via le lien dans la bio !"
-   },
-   "start": "2026-12-19T09:45:00-05:00",
-   "end": "2026-12-19T12:15:00-05:00",
-   "end_date": null,
-   "date_only": false,
-   "duration_min": 150,
-   "location": {
-    "text": "Pick-up at MRT, uOttawa",
-    "online": false
-   },
-   "rsvp_required": true,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/4406820837b9.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg3OpdymM1b",
-     "url": "https://www.instagram.com/p/Dg3OpdymM1b/",
-     "posted_at": "2026-12-12T21:05:16+00:00",
-     "is_reel": false,
-     "image": "data/posters/4406820837b9.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DhHeK5_lX4h",
-   "platform": "instagram",
-   "post_id": "DhHeK5_lX4h",
-   "post_url": "https://www.instagram.com/p/DhHeK5_lX4h/",
-   "posted_at": "2026-12-19T04:29:01+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "LAST DAY OF COOKIES & CRAM!",
-    "fr": "SEG 2105 –"
-   },
-   "description": {
-    "en": "🍪📚 LAST DAY OF COOKIES & CRAM!\nIt’s our final day of tutoring sessions! Come get one last bit of extra help, review your course material, and finish strong before finals.\n📚 SEG 2105 – 10 AM | SITE 4026\n📚 CEG 3155 – 1 PM | SITE 4026\n📚 ELG 3136 – 4 PM | Vanier 2095\n📚 SEG 2105 – 10 h | SITE 4026\n📚 CEG 3155 – 13 h | SITE 4026\n📚 ELG 3136 – 16 h | Vanier 2095",
-    "fr": "📚 SEG 2105 – 10 AM | SITE 4026\n📚 CEG 3155 – 1 PM | SITE 4026\n📚 ELG 3136 – 4 PM | Vanier 2095\n🍪📚 DERNIER JOUR DE COOKIES & CRAM !\nC’est notre dernière journée de séances de tutorat ! Profitez d’une dernière occasion pour obtenir de l’aide supplémentaire, réviser la matière et bien vous préparer pour les examens.\n📚 SEG 2105 – 10 h | SITE 4026\n📚 CEG 3155 – 13 h | SITE 4026\n📚 ELG 3136 – 16 h | Vanier 2095"
-   },
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Vanier 2095",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/34cc987732df.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DhHeK5_lX4h",
-     "url": "https://www.instagram.com/p/DhHeK5_lX4h/",
-     "posted_at": "2026-12-19T04:29:01+00:00",
-     "is_reel": false,
-     "image": "data/posters/34cc987732df.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dg-t5HDlXu3",
-   "platform": "instagram",
-   "post_id": "Dg-t5HDlXu3",
-   "post_url": "https://www.instagram.com/p/Dg-t5HDlXu3/",
-   "posted_at": "2026-12-15T18:53:14+00:00",
-   "club": {
-    "handle": "ieeeuottawa",
-    "name": {
-     "en": "IEEE uOttawa Student Branch",
-     "fr": "Branche étudiante IEEE de l'uOttawa"
-    },
-    "acronym": {
-     "en": "IEEE",
-     "fr": "IEEE"
-    },
-    "avatar": null
-   },
-   "category": "study",
-   "categories": [
-    "study"
-   ],
-   "tags": [
-    "study"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "COOKIE & CRAM SCHEDULE UPDATE!",
-    "fr": "COOKIE & CRAM SCHEDULE UPDATE!"
-   },
-   "description": {
-    "en": "📢 COOKIE & CRAM SCHEDULE UPDATE!\nWe’ve got a date change for one of our tutoring sessions!\n📚 CEG 3155 – Saturday, December 19 at 1 PM\nMake sure to update your calendars! See you there! 🍪✨",
-    "fr": "📢 COOKIE & CRAM SCHEDULE UPDATE!\n📢 MISE À JOUR DE L’HORAIRE DE COOKIES & CRAM!\nLa date d’une de nos séances de tutorat a été modifiée!\n📚 CEG 3155 – Samedi 19 décembre à 13 h\nN’oubliez pas de mettre vos calendriers à jour! On vous y attend! 🍪✨"
-   },
-   "start": "2026-12-19T13:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "SITE 4026",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/e805e71cac65.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg-t5HDlXu3",
-     "url": "https://www.instagram.com/p/Dg-t5HDlXu3/",
-     "posted_at": "2026-12-15T18:53:14+00:00",
-     "is_reel": false,
-     "image": "data/posters/e805e71cac65.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:DhD_W2eFm8K",
-   "platform": "instagram",
-   "post_id": "DhD_W2eFm8K",
-   "post_url": "https://www.instagram.com/p/DhD_W2eFm8K/",
-   "posted_at": "2026-12-17T20:02:03+00:00",
-   "club": {
-    "handle": "uo.bsa",
-    "name": {
-     "en": "uOttawa Balkan Students’ Association",
-     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "UOBSA",
-     "fr": "UOBSA"
-    },
-    "avatar": null
-   },
-   "category": "social",
-   "categories": [
-    "social"
-   ],
-   "tags": [
-    "social"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Join UOBSA for our last event of the year!",
-    "fr": "Rejoignez l’UOBSA pour notre dernier événement de l’année !"
-   },
-   "description": {
-    "en": "Join UOBSA for our last event of the year! ❄️🎄\nThis Saturday we’re taking a trip to the Lansdowne Christmas Market, and then a dinner at Nando’s PERi-PERi! Appetizers will be covered. 😉\nFeel free to join us at any time!",
-    "fr": "Rejoignez l’UOBSA pour notre dernier événement de l’année ! ❄️🎄\nCe samedi, nous nous rendons au marché de Noël de Lansdowne, suivi d’un dîner chez Nando’s PERi-PERi ! Les entrées sont offertes. 😉\nN’hésitez pas à vous joindre à nous à tout moment !"
-   },
-   "start": "2026-12-19T16:30:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "free",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/dc5cdfabf890.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:DhD_W2eFm8K",
-     "url": "https://www.instagram.com/p/DhD_W2eFm8K/",
-     "posted_at": "2026-12-17T20:02:03+00:00",
-     "is_reel": false,
-     "image": "data/posters/dc5cdfabf890.jpg"
-    }
-   ]
-  },
-  {
    "id": "instagram:Dg_di3Rui_e",
    "platform": "instagram",
    "post_id": "Dg_di3Rui_e",
@@ -880,6 +599,152 @@
      "posted_at": "2026-12-11T20:19:25+00:00",
      "is_reel": false,
      "image": "data/posters/bb66bded8d90.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhT2MPkmD3L",
+   "platform": "instagram",
+   "post_id": "DhT2MPkmD3L",
+   "post_url": "https://www.instagram.com/p/DhT2MPkmD3L/",
+   "posted_at": "2026-12-23T23:49:48+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual",
+    "social",
+    "sports"
+   ],
+   "tags": [
+    "spiritual",
+    "social",
+    "sports"
+   ],
+   "category_src": "llm",
+   "category_v": "v2",
+   "title": {
+    "en": "As-salamu alaykum,",
+    "fr": "SPOTS LIMITED"
+   },
+   "description": {
+    "en": "As-salamu alaykum, \n⛸️ SISTERS SKATING EVENT! 💕 \nReady for some winter fun? Join us for skating, hot cocoa, beavertails, and new friendships! 🥰\n✨ Register through the link in our bio, \nSPOTS LIMITED. ⬇️\nSee you there InshaAllah!\nAs-salamu alaykum,",
+    "fr": "SPOTS LIMITED. ⬇️\n⛸️ ÉVÉNEMENT DE PATINAGE ENTRE SŒURS! 💕\nEnvie de profiter de l’hiver? Joignez-vous à nous pour du patinage, du chocolat chaud, des queues de castor et de nouvelles rencontres! 🥰\n✨ Inscrivez-vous grâce au lien dans notre bio. \nPLACES LIMITÉS! ⬇️\nOn vous attend InshaAllah!"
+   },
+   "start": "2026-12-28T14:00:00-05:00",
+   "end": "2026-12-28T16:00:00-05:00",
+   "end_date": null,
+   "date_only": false,
+   "duration_min": 120,
+   "location": {
+    "text": "Rink of Dreams, 110 Laurier Ave W",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/5c983cef21e9.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhT2MPkmD3L",
+     "url": "https://www.instagram.com/p/DhT2MPkmD3L/",
+     "posted_at": "2026-12-23T23:49:48+00:00",
+     "is_reel": false,
+     "image": "data/posters/5c983cef21e9.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhMNgJhpYSG",
+   "platform": "instagram",
+   "post_id": "DhMNgJhpYSG",
+   "post_url": "https://www.instagram.com/p/DhMNgJhpYSG/",
+   "posted_at": "2026-12-21T00:39:34+00:00",
+   "club": {
+    "handle": "uomsa.aemuo",
+    "name": {
+     "en": "uOttawa Muslim Students Association",
+     "fr": "Association des étudiant(e)s musulman(ne)s de l’Université d’Ottawa"
+    },
+    "acronym": {
+     "en": "uOMSA",
+     "fr": "AÉMuO"
+    },
+    "avatar": null
+   },
+   "category": "spiritual",
+   "categories": [
+    "spiritual"
+   ],
+   "tags": [
+    "spiritual"
+   ],
+   "category_src": "llm",
+   "category_v": "v2",
+   "title": {
+    "en": "Islamic Manners from the Quran - Winter Knowledge Intensive",
+    "fr": "Featuring: Sh. Ismail, Sh. Munir, Sh. Isa, Ustadh Abdul Hay"
+   },
+   "description": {
+    "en": "Islamic Manners from the Quran - Winter Knowledge Intensive ❄️\nJoin us for a three-day intensive exploring Islamic manners and character through selected ayaat and stories from the Quran, with practical lessons for everyday life.\nFeaturing: Sh. Ismail, Sh. Munir, Sh. Isa, Ustadh Abdul Hay\nWhat’s Included:\n- Learning booklets\n- Pop-up questions with prizes\n- Final assessment\n- Panel discussion with the mashayekh\n- Burgers, pizza & meat pies on separate days\n🏆 Top 3 on the final assessment win $700, $500 and $300!\n🎟️ $10\nRegister through the link in our bio.\n- Livrets d’apprentissage\n🎟️ 10 $",
+    "fr": "Featuring: Sh. Ismail, Sh. Munir, Sh. Isa, Ustadh Abdul Hay\n- Learning booklets\n- Final assessment\n- Burgers, pizza & meat pies on separate days\n🎟️ $10\nLes bonnes manières islamiques à travers le Coran - Intensif d’hiver ❄️\nRejoignez-nous pour trois jours consacrés aux bonnes manières et au caractère en Islam, à travers des versets et des histoires du Coran, avec des leçons concrètes pour le quotidien.\nAvec : Cheikh Ismail, Cheikh Munir, Cheikh Isa, Oustadh Abdul Hay\nAu programme :\n- Livrets d’apprentissage\n- Questions surprises avec des prix\n- Évaluation finale\n- Table ronde avec les machayikh\n- Burgers, pizza et chaussons à la viande selon les jours\n🏆 Les 3 meilleurs à l’évaluation gagnent 700 $, 500 $ et 300 $ !\n🎟️ 10 $\nInscription avec le lien dans notre bio."
+   },
+   "start": "2026-12-29T14:45:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "end_date": "2026-12-31",
+   "date_only": false,
+   "duration_min": 3434,
+   "location": {
+    "text": "AMA Community Centre, 1216 Hunt Club Rd",
+    "online": false
+   },
+   "rsvp_required": true,
+   "cost": {
+    "type": "paid",
+    "amount": "$10"
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/c3258d95f10f.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhMNgJhpYSG",
+     "url": "https://www.instagram.com/p/DhMNgJhpYSG/",
+     "posted_at": "2026-12-21T00:39:34+00:00",
+     "is_reel": false,
+     "image": "data/posters/c3258d95f10f.jpg"
     }
    ]
   },
@@ -1228,6 +1093,81 @@
      "posted_at": "2026-12-17T20:04:08+00:00",
      "is_reel": false,
      "image": "data/posters/d4e945c39809.jpg"
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhQw2P9mIDJ",
+   "platform": "instagram",
+   "post_id": "DhQw2P9mIDJ",
+   "post_url": "https://www.instagram.com/p/DhQw2P9mIDJ/",
+   "posted_at": "2026-12-22T19:05:28+00:00",
+   "club": {
+    "handle": "uottawacampus",
+    "name": {
+     "en": "uOttawa Campus Life",
+     "fr": "Vie sur le campus uOttawa"
+    },
+    "acronym": {
+     "en": "",
+     "fr": ""
+    },
+    "avatar": null
+   },
+   "category": "social",
+   "categories": [
+    "social",
+    "arts",
+    "food"
+   ],
+   "tags": [
+    "social",
+    "arts",
+    "food"
+   ],
+   "category_src": "llm",
+   "category_v": "v2",
+   "title": {
+    "en": "Don’t miss on uoShow! What better way to kick off the school year than with good vibes",
+    "fr": "Assistez à un événement incontournable!"
+   },
+   "description": {
+    "en": "Don’t miss on uoShow! What better way to kick off the school year than with good vibes, music and great food? ❄️🎉",
+    "fr": "Assistez à un événement incontournable! Quoi de mieux pour entamer l’année universitaire que de la musique et de la bonne nourriture? ❄️🎉"
+   },
+   "start": "2027-01-14T19:00:00-05:00",
+   "end": null,
+   "end_date": null,
+   "date_only": false,
+   "duration_min": null,
+   "location": {
+    "text": "Tabaret",
+    "online": false
+   },
+   "rsvp_required": false,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "language_note": null,
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": null,
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/ee2e18672188.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhQw2P9mIDJ",
+     "url": "https://www.instagram.com/p/DhQw2P9mIDJ/",
+     "posted_at": "2026-12-22T19:05:28+00:00",
+     "is_reel": false,
+     "image": "data/posters/ee2e18672188.jpg"
     }
    ]
   },
@@ -1663,6 +1603,13 @@
      "posted_at": "2026-12-12T04:25:12+00:00",
      "is_reel": false,
      "image": "data/posters/6dd84495debb.jpg"
+    },
+    {
+     "id": "instagram:DhYssW1Nrv5",
+     "url": "https://www.instagram.com/p/DhYssW1Nrv5/",
+     "posted_at": "2026-12-25T21:03:23+00:00",
+     "is_reel": true,
+     "image": null
     }
    ]
   },
@@ -1803,6 +1750,82 @@
      "posted_at": "2026-12-08T17:27:55+00:00",
      "is_reel": false,
      "image": "data/posters/7284b35e55e7.jpg"
+    },
+    {
+     "id": "instagram:DhRtn7Eu40k",
+     "url": "https://www.instagram.com/p/DhRtn7Eu40k/",
+     "posted_at": "2026-12-23T03:59:06+00:00",
+     "is_reel": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "instagram:DhIvDtcvZ7k",
+   "platform": "instagram",
+   "post_id": "DhIvDtcvZ7k",
+   "post_url": "https://www.instagram.com/p/DhIvDtcvZ7k/",
+   "posted_at": "2026-12-19T16:15:53+00:00",
+   "club": {
+    "handle": "wiis.uo",
+    "name": {
+     "en": "Women in International Security uOttawa",
+     "fr": "Femmes en sécurité internationale uOttawa"
+    },
+    "acronym": {
+     "en": "WIIS",
+     "fr": "WIIS"
+    },
+    "avatar": null
+   },
+   "category": "academic",
+   "categories": [
+    "academic"
+   ],
+   "tags": [
+    "academic"
+   ],
+   "category_src": "llm",
+   "category_v": "v2",
+   "title": {
+    "en": "Une occasion exceptionnelle pour les membres de WIIS Canada !",
+    "fr": "Une occasion exceptionnelle pour les membres de WIIS Canada !"
+   },
+   "description": {
+    "en": "Une occasion exceptionnelle pour les membres de WIIS Canada !\n\nDans le cadre de notre engagement à offrir des avantages concrets et enrichissants à nos membres, WIIS Canada est heureuse d’offrir une inscription entièrement prise en charge au cours intensif de l’École nationale d’administration publique (ENAP), Gouverner la défense : politiques publiques, alliances et sécurité régionale, qui se tiendra du 1er au 5 mars 2027, à Gatineau.\n\nOrganisée en collaboration avec notre partenaire de longue date, le Forum de défense et de stratégie (FDS), cette formation en français réunira des spécialistes et des professionnels de renom pour une semaine d’échanges et de réflexion sur l’OTAN, la sécurité dans l’Arctique, la défense européenne et l’évolution du contexte international de sécurité. Pour en savoir plus sur le cours, consultez le lien dans notre bio!\n\nCette occasion vous intéresse ?\n✅ Être membre de WIIS Canada\n✅ Maîtriser le français\n✅ Soumettre une lettre de motivation (250 mots maximum)\n✅ Présenter sa candidature au plus tard le 15 janvier 2027\n\nWIIS Canada prendra en charge les frais d’inscription à la formation. Les frais de déplacement, d’hébergement et toute autre dépense demeurent à la charge de la personne sélectionnée.\n📩 Pour postuler : contact@wiiscanada.org\n\nNous sommes convaincues qu’un réseau professionnel solide est un réseau qui investit dans ses membres. C’est avec grand plaisir que nous offrons cette occasion de perfectionnement à la communauté de WIIS Canada!",
+    "fr": "Une occasion exceptionnelle pour les membres de WIIS Canada !\n\nDans le cadre de notre engagement à offrir des avantages concrets et enrichissants à nos membres, WIIS Canada est heureuse d’offrir une inscription entièrement prise en charge au cours intensif de l’École nationale d’administration publique (ENAP), Gouverner la défense : politiques publiques, alliances et sécurité régionale, qui se tiendra du 1er au 5 mars 2027, à Gatineau.\n\nOrganisée en collaboration avec notre partenaire de longue date, le Forum de défense et de stratégie (FDS), cette formation en français réunira des spécialistes et des professionnels de renom pour une semaine d’échanges et de réflexion sur l’OTAN, la sécurité dans l’Arctique, la défense européenne et l’évolution du contexte international de sécurité. Pour en savoir plus sur le cours, consultez le lien dans notre bio!\n\nCette occasion vous intéresse ?\n✅ Être membre de WIIS Canada\n✅ Maîtriser le français\n✅ Soumettre une lettre de motivation (250 mots maximum)\n✅ Présenter sa candidature au plus tard le 15 janvier 2027\n\nWIIS Canada prendra en charge les frais d’inscription à la formation. Les frais de déplacement, d’hébergement et toute autre dépense demeurent à la charge de la personne sélectionnée.\n📩 Pour postuler : contact@wiiscanada.org\n\nNous sommes convaincues qu’un réseau professionnel solide est un réseau qui investit dans ses membres. C’est avec grand plaisir que nous offrons cette occasion de perfectionnement à la communauté de WIIS Canada!"
+   },
+   "start": "2027-03-01T00:00:00-05:00",
+   "end": "2027-03-05T23:59:00-05:00",
+   "end_date": "2027-03-05",
+   "date_only": true,
+   "duration_min": null,
+   "location": null,
+   "rsvp_required": true,
+   "cost": {
+    "type": "unknown",
+    "amount": null
+   },
+   "languages": [
+    "fr"
+   ],
+   "language_note": "maybe_fr",
+   "translated_from": null,
+   "recurrence": null,
+   "dependency": {
+    "deadline": "2027-01-15"
+   },
+   "updates": [],
+   "status": "active",
+   "image": "data/posters/00d9eb3b1083.jpg",
+   "is_reel": false,
+   "posts": [
+    {
+     "id": "instagram:DhIvDtcvZ7k",
+     "url": "https://www.instagram.com/p/DhIvDtcvZ7k/",
+     "posted_at": "2026-12-19T16:15:53+00:00",
+     "is_reel": false,
+     "image": "data/posters/00d9eb3b1083.jpg"
     }
    ]
   },
