@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:22:23.709984-05:00",
+ "generated_at": "2026-12-28T16:29:18.537847-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -529,76 +529,6 @@
      "posted_at": "2026-12-16T23:57:10+00:00",
      "is_reel": false,
      "image": "data/posters/b391f1d9acc1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dg0kYbOSRz7",
-   "platform": "instagram",
-   "post_id": "Dg0kYbOSRz7",
-   "post_url": "https://www.instagram.com/p/Dg0kYbOSRz7/",
-   "posted_at": "2026-12-11T20:19:25+00:00",
-   "club": {
-    "handle": "aeeippssa.uo",
-    "name": {
-     "en": "Student Association for Political Science, Public Administration, and International Studies & Languages at uOttawa",
-     "fr": "Association étudiante de science politique, d’administration publique et d’études internationales et langues de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "IPPSSA",
-     "fr": "AÉÉIP"
-    },
-    "avatar": null
-   },
-   "category": "career",
-   "categories": [
-    "career"
-   ],
-   "tags": [
-    "career"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Internship applications are now open!",
-    "fr": "Les candidatures pour le programme de stages sont maintenant ouvertes !"
-   },
-   "description": {
-    "en": "💼 Internship applications are now open! Apply by December 27. The application form is available on our bio. For more information, send an email to internship@aeeippssa.net",
-    "fr": "💼 Les candidatures pour le programme de stages sont maintenant ouvertes ! Postulez d’ici le 27 décembre. Le formulaire de candidature est disponible via le lien dans la bio. Pour plus d’informations, envoyez-nous un courriel à internship@aeeippssa.net"
-   },
-   "start": "2026-12-27T00:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": true,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": {
-    "deadline": "2026-12-27"
-   },
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/bb66bded8d90.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg0kYbOSRz7",
-     "url": "https://www.instagram.com/p/Dg0kYbOSRz7/",
-     "posted_at": "2026-12-11T20:19:25+00:00",
-     "is_reel": false,
-     "image": "data/posters/bb66bded8d90.jpg"
     }
    ]
   },
