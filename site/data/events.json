@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:47:55.870120-05:00",
+ "generated_at": "2026-12-30T18:03:45.168380-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -389,77 +389,6 @@
    ],
    "category_src": "llm",
    "category_v": "v2"
-  },
-  {
-   "id": "instagram:Dg_di3Rui_e",
-   "platform": "instagram",
-   "post_id": "Dg_di3Rui_e",
-   "post_url": "https://www.instagram.com/p/Dg_di3Rui_e/",
-   "posted_at": "2026-12-16T01:49:40+00:00",
-   "club": {
-    "handle": "uottawa_essaeg",
-    "name": {
-     "en": "uOttawa Engineering Student Society",
-     "fr": "Association des étudiant(e)s en génie d’uOttawa"
-    },
-    "acronym": {
-     "en": "ESS",
-     "fr": "AÉG"
-    },
-    "avatar": null
-   },
-   "category": "social",
-   "categories": [
-    "social"
-   ],
-   "tags": [
-    "social"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Exam season is almost over and you survived",
-    "fr": "La période des examens touche à sa fin et vous avez tenu le coup"
-   },
-   "description": {
-    "en": "Exam season is almost over and you survived, which means it's time to Go Out Après Tes Examens! (GOAT)\nCome celebrate the end of the semester with us.",
-    "fr": "La période des examens touche à sa fin et vous avez tenu le coup, ce qui veut dire qu’il est temps de Go Out Après Tes Examens! (GOAT)\nVenir célébrer la fin du semestre avec nous."
-   },
-   "start": "2026-12-22T21:00:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": {
-    "text": "Au Nelson",
-    "online": false
-   },
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": null,
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/bf9dc69013df.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dg_di3Rui_e",
-     "url": "https://www.instagram.com/p/Dg_di3Rui_e/",
-     "posted_at": "2026-12-16T01:49:40+00:00",
-     "is_reel": false,
-     "image": "data/posters/bf9dc69013df.jpg"
-    }
-   ]
   },
   {
    "id": "instagram:DhB1eCZmJgR",
