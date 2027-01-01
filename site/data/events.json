@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:41:12.428857-05:00",
+ "generated_at": "2027-01-01T13:51:23.228397-05:00",
  "timezone": "America/Toronto",
  "categories": [
   {
@@ -672,76 +672,6 @@
      "posted_at": "2026-12-17T14:03:37+00:00",
      "is_reel": true,
      "image": "data/posters/f8e4d2711131.jpg"
-    }
-   ]
-  },
-  {
-   "id": "instagram:Dgc-nsRFsnU",
-   "platform": "instagram",
-   "post_id": "Dgc-nsRFsnU",
-   "post_url": "https://www.instagram.com/p/Dgc-nsRFsnU/",
-   "posted_at": "2026-12-02T16:25:02+00:00",
-   "club": {
-    "handle": "uo.bsa",
-    "name": {
-     "en": "uOttawa Balkan Students’ Association",
-     "fr": "Association des étudiants des Balkans de l’Université d’Ottawa"
-    },
-    "acronym": {
-     "en": "UOBSA",
-     "fr": "UOBSA"
-    },
-    "avatar": null
-   },
-   "category": "other",
-   "categories": [
-    "other"
-   ],
-   "tags": [
-    "other"
-   ],
-   "category_src": "llm",
-   "category_v": "v2",
-   "title": {
-    "en": "Join our executive team!",
-    "fr": "Rejoignez notre équipe de direction !"
-   },
-   "description": {
-    "en": "Join our executive team! 🌟\nWe’re recruiting for the Winter 2027 semester, and would love to have you on board!\n🔗 Application and position descriptions in our bio!",
-    "fr": "Rejoignez notre équipe de direction ! 🌟 \nNous recrutons pour l’hiver 2027 et nous serions ravis de vous avoir à bord ! \n🔗Descriptions des candidatures et des postes dans notre bio !"
-   },
-   "start": "2026-12-31T23:59:00-05:00",
-   "end": null,
-   "end_date": null,
-   "date_only": false,
-   "duration_min": null,
-   "location": null,
-   "rsvp_required": false,
-   "cost": {
-    "type": "unknown",
-    "amount": null
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "language_note": null,
-   "translated_from": null,
-   "recurrence": null,
-   "dependency": {
-    "deadline": "2026-12-31"
-   },
-   "updates": [],
-   "status": "active",
-   "image": "data/posters/95e457529cc1.jpg",
-   "is_reel": false,
-   "posts": [
-    {
-     "id": "instagram:Dgc-nsRFsnU",
-     "url": "https://www.instagram.com/p/Dgc-nsRFsnU/",
-     "posted_at": "2026-12-02T16:25:02+00:00",
-     "is_reel": false,
-     "image": "data/posters/95e457529cc1.jpg"
     }
    ]
   },
